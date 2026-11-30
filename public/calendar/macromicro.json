@@ -6,11 +6,11 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-11-29T18:06:24.900Z",
-  "lastSuccessAt": "2026-11-29T18:06:24.900Z",
+  "lastAttemptAt": "2026-11-30T04:00:33.513Z",
+  "lastSuccessAt": "2026-11-30T04:00:33.513Z",
   "status": "success",
   "message": null,
-  "rawHash": "357500592f5c2d5c36951d7fed502b0cdcddd0bc32ddf93a093865e6baa306d7",
+  "rawHash": "8318ecdffe5f6b322698dfff9242d1e890f11af3cf36657b0d6db7852bb4d47a",
   "coverage": {
     "start": "2026-09-01",
     "end": "2027-12-01"
@@ -2016,7 +2016,7 @@
       "id": "punvftbi0iq46iujoalnci07ao@google.com:2026-11-30T01:30:00.000Z",
       "uid": "punvftbi0iq46iujoalnci07ao@google.com",
       "title": "中國-官方製造業採購經理人指數[PMI]",
-      "description": "市場預期: 49.5\n前值:  49.3\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "description": "市場預期: 49.4\n前值:  49.3\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
       "date": "2026-11-30",
       "allDay": false,
       "startAt": "2026-11-30T01:30:00.000Z",
@@ -2024,7 +2024,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-27T19:39:51.000Z",
+      "updatedAt": "2026-11-29T19:39:38.000Z",
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
     },
     {
@@ -2091,7 +2091,7 @@
       "id": "rcl4din5be18sgak4huqh68k1c@google.com:2026-12-02T13:15:00.000Z",
       "uid": "rcl4din5be18sgak4huqh68k1c@google.com",
       "title": "美國-ADP非農就業人口 (月變動)",
-      "description": "前值:  86000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar",
+      "description": "市場預期: 80000.0\n前值:  86000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar",
       "date": "2026-12-02",
       "allDay": false,
       "startAt": "2026-12-02T13:15:00.000Z",
@@ -2099,14 +2099,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-19T19:39:13.000Z",
+      "updatedAt": "2026-11-29T19:39:08.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar"
     },
     {
       "id": "1pjcpsjari28b2a2u29c1co77s@google.com:2026-12-03T13:30:00.000Z",
       "uid": "1pjcpsjari28b2a2u29c1co77s@google.com",
       "title": "美國-初次申請失業救濟金人數",
-      "description": "前值:  189000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
+      "description": "市場預期: 188000.0\n前值:  189000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
       "date": "2026-12-03",
       "allDay": false,
       "startAt": "2026-12-03T13:30:00.000Z",
@@ -2114,7 +2114,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-26T19:39:14.000Z",
+      "updatedAt": "2026-11-29T19:39:16.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
@@ -2136,7 +2136,7 @@
       "id": "77mic3ejebrc3i57t7qq6r858s@google.com:2026-12-04T13:30:00.000Z",
       "uid": "77mic3ejebrc3i57t7qq6r858s@google.com",
       "title": "美國-非農就業人數(月變動)",
-      "description": "市場預期: 90.0\n前值:  165.0k\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar",
+      "description": "市場預期: 92.0\n前值:  165.0k\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar",
       "date": "2026-12-04",
       "allDay": false,
       "startAt": "2026-12-04T13:30:00.000Z",
@@ -2144,14 +2144,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-28T19:39:21.000Z",
+      "updatedAt": "2026-11-29T19:39:23.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
     },
     {
       "id": "8r9o00h7qouokh1o5c7h4nk3i0@google.com:2026-12-04T15:00:00.000Z",
       "uid": "8r9o00h7qouokh1o5c7h4nk3i0@google.com",
       "title": "美國-密大消費者信心指數",
-      "description": "市場預期: 51.8\n前值:  51.5\nMM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar",
+      "description": "市場預期: 53.1\n前值:  51.5\nMM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar",
       "date": "2026-12-04",
       "allDay": false,
       "startAt": "2026-12-04T15:00:00.000Z",
@@ -2159,7 +2159,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-28T19:39:11.000Z",
+      "updatedAt": "2026-11-29T19:39:12.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar"
     },
     {
