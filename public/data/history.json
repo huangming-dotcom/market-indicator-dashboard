@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T22:51:02.512Z",
+  "generatedAt": "2026-12-01T11:35:21.534Z",
   "observations": [
     {
       "metricId": "brent",
@@ -90265,6 +90265,44 @@
       }
     },
     {
+      "metricId": "advancers",
+      "date": "2026-11-30",
+      "value": 788,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=MS&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:20.628Z",
+      "publishedAt": null,
+      "unit": "家",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:20.628Z",
+      "method": "official-api",
+      "rawHash": "e525f42f9a1fb03c7fe03d8222a1d1587f6a592cadb9fa99c865018b40886ff0"
+    },
+    {
+      "metricId": "advancersOtc",
+      "date": "2026-11-30",
+      "value": 693,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026/11/30&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:35:17.171Z",
+      "publishedAt": null,
+      "unit": "家",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:35:17.171Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "上櫃四碼股票之數字漲跌欄統計；排除 ETF、權證與除權息等無數字比價列",
+      "rawHash": "b9ff478904d7b0ef919555e18012e57b898b40350c25a5f7cf8fc7cabf292747"
+    },
+    {
       "metricId": "brentFutures",
       "date": "2026-11-30",
       "value": 95.82,
@@ -90292,6 +90330,89 @@
       }
     },
     {
+      "metricId": "brentFutures",
+      "date": "2026-11-30",
+      "value": 95.82,
+      "status": "verified",
+      "source": {
+        "name": "Google Finance · BZW00:NYMEX",
+        "url": "https://www.google.com/finance/quote/BZW00:NYMEX"
+      },
+      "retrievedAt": "2026-12-01T11:34:22.380Z",
+      "publishedAt": null,
+      "unit": "USD／桶",
+      "market": "US-FUTURES",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-01T11:34:22.380Z",
+      "method": "market-data-api",
+      "sessionStatus": "snapshot",
+      "evidence": "Google Finance 主報價與嵌入資料核對；最新／延遲期貨報價快照，非現貨、非官方結算；1D 依來源比較基準，不代表前一筆保存快照",
+      "rawHash": "35e6a2abf6707f4aeba7811f5863f9c852c006c7e3d8c72b880b8acb05ce5e15",
+      "quote": {
+        "symbol": "BZW00:NYMEX",
+        "quotedAt": "2026-12-01T01:24:11.000Z",
+        "referencePrice": 95.66,
+        "change": 0.16,
+        "changePct": 0.17
+      }
+    },
+    {
+      "metricId": "dealer",
+      "date": "2026-11-30",
+      "value": 69.93378522,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261130&type=day&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:19.405Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:19.405Z",
+      "method": "official-api",
+      "rawHash": "2d07de5dbf35dda87d715b0379cfad442a9fb7d3e2c20cc2a32639d0fa1016f1"
+    },
+    {
+      "metricId": "decliners",
+      "date": "2026-11-30",
+      "value": 235,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=MS&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:20.628Z",
+      "publishedAt": null,
+      "unit": "家",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:20.628Z",
+      "method": "official-api",
+      "rawHash": "e525f42f9a1fb03c7fe03d8222a1d1587f6a592cadb9fa99c865018b40886ff0"
+    },
+    {
+      "metricId": "declinersOtc",
+      "date": "2026-11-30",
+      "value": 138,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026/11/30&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:35:17.171Z",
+      "publishedAt": null,
+      "unit": "家",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:35:17.171Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "上櫃四碼股票之數字漲跌欄統計；排除 ETF、權證與除權息等無數字比價列",
+      "rawHash": "b9ff478904d7b0ef919555e18012e57b898b40350c25a5f7cf8fc7cabf292747"
+    },
+    {
       "metricId": "fearGreed",
       "date": "2026-11-30",
       "value": 29.0857142857143,
@@ -90317,6 +90438,47 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-11-30",
+      "value": 28.8285714285714,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-01T11:34:22.115Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-01T11:34:22.115Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "12c08ab576b8d4e3b887f75df76177f3eae38e92081b26433af3543fb2493d39",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
+      "metricId": "foreign",
+      "date": "2026-11-30",
+      "value": 342.5463083,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261130&type=day&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:19.405Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:19.405Z",
+      "method": "official-api",
+      "rawHash": "2d07de5dbf35dda87d715b0379cfad442a9fb7d3e2c20cc2a32639d0fa1016f1"
+    },
+    {
       "metricId": "foreignOtc",
       "date": "2026-11-30",
       "value": 72.91078945,
@@ -90334,6 +90496,45 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c3fe87b0f7b620579dc0190b13954343a22ac329cae323fd4402a79882464cf"
+    },
+    {
+      "metricId": "foreignOtc",
+      "date": "2026-11-30",
+      "value": 72.91078945,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/zh-tw/insti/summary?date=2026/11/30&type=Daily&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:24.928Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:24.928Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "1d9d5db0adf02d6c595ec3312b7e8b9075e5eb48ebbc2da85092f24960907608"
+    },
+    {
+      "metricId": "futures",
+      "date": "2026-11-30",
+      "value": -109983,
+      "status": "verified",
+      "source": {
+        "name": "臺灣期貨交易所",
+        "url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate"
+      },
+      "retrievedAt": "2026-12-01T11:34:22.017Z",
+      "publishedAt": null,
+      "unit": "口",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:22.017Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "臺股期貨（TX）外資及陸資；未平倉多方減空方，不含交易量多空淨額",
+      "rawHash": "4611ce54f72144574bd0310c31db44631b8307029cb3889743310a0a7321d298"
     },
     {
       "metricId": "kospi",
@@ -90355,6 +90556,26 @@
       "sessionStatus": "close",
       "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
       "rawHash": "29a5538e7915fe4ed667c827facfd10407fab3810d727a2930378811efdf0d04"
+    },
+    {
+      "metricId": "kospi",
+      "date": "2026-11-30",
+      "value": 5221.17,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^KS11",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1783036800&period2=1796256000&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-01T11:34:21.924Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "KR",
+      "timezone": "Asia/Seoul",
+      "vintage": "2026-12-01T11:34:21.924Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "042fd9ef4cc6acc8d8da4d2629dee5d44ad8313f04cb70b03bc58b98b47d66fa"
     },
     {
       "metricId": "marginOtc",
@@ -90418,6 +90639,26 @@
       "rawHash": "54301604b9935927a8fe2431da04e8b18ce9bcb89b1b471b29880c8f7d12a3c9"
     },
     {
+      "metricId": "nikkei",
+      "date": "2026-11-30",
+      "value": 60070.75,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^N225",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1783036800&period2=1796256000&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-01T11:34:21.925Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "JP",
+      "timezone": "Asia/Tokyo",
+      "vintage": "2026-12-01T11:34:21.925Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "57fffe05bcf8aad2ef9dcf9952582aafbbcbaa0bed169002903d72bba644d42f"
+    },
+    {
       "metricId": "sox",
       "date": "2026-11-30",
       "value": 9438.71,
@@ -90458,6 +90699,24 @@
       "rawHash": "80e09360a11e7e9042c335f221699c552a2ce0aba7ceaabfa765f81f0008033a"
     },
     {
+      "metricId": "taiex",
+      "date": "2026-11-30",
+      "value": 41119.55,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261101&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:18.313Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:18.313Z",
+      "method": "official-api",
+      "rawHash": "a2586972788a2a9c73788dd121562a13e806545ca45e7006bb92722a99b57d51"
+    },
+    {
       "metricId": "tpex",
       "date": "2026-11-30",
       "value": 303.09,
@@ -90475,6 +90734,42 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "138dc0f2c8529eba045ac8f0717df16d37eadbcad48e4676739461ae7f963f1f"
+    },
+    {
+      "metricId": "trust",
+      "date": "2026-11-30",
+      "value": 124.36723277,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261130&type=day&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:19.405Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:19.405Z",
+      "method": "official-api",
+      "rawHash": "2d07de5dbf35dda87d715b0379cfad442a9fb7d3e2c20cc2a32639d0fa1016f1"
+    },
+    {
+      "metricId": "turnover",
+      "date": "2026-11-30",
+      "value": 10444.32522234,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261101&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:18.313Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:18.313Z",
+      "method": "official-api",
+      "rawHash": "a2586972788a2a9c73788dd121562a13e806545ca45e7006bb92722a99b57d51"
     },
     {
       "metricId": "us10y",
@@ -90531,6 +90826,26 @@
       "rawHash": "08aa4090768049bc310ddfb995ae491e5d4ae9c1956d247d8794674d96308f0e"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-11-30",
+      "value": 32.9871,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783036800&period2=1796256000&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-01T11:34:21.915Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-01T11:34:21.915Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "d874247a3060203b32cc98c2f8f5e5ac0df37c90619d631b1230dfd27924b4ec"
+    },
+    {
       "metricId": "usdtwdQuote",
       "date": "2026-11-30",
       "value": 32.941,
@@ -90585,6 +90900,24 @@
       }
     },
     {
+      "metricId": "volume",
+      "date": "2026-11-30",
+      "value": 122.58192143,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261101&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:18.313Z",
+      "publishedAt": null,
+      "unit": "億股",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:18.313Z",
+      "method": "official-api",
+      "rawHash": "a2586972788a2a9c73788dd121562a13e806545ca45e7006bb92722a99b57d51"
+    },
+    {
       "metricId": "wtiFutures",
       "date": "2026-11-30",
       "value": 82.51,
@@ -90610,6 +90943,301 @@
         "change": -0.57,
         "changePct": -0.69
       }
+    },
+    {
+      "metricId": "advancers",
+      "date": "2026-12-01",
+      "value": 676,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261201&type=MS&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:20.766Z",
+      "publishedAt": null,
+      "unit": "家",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:20.766Z",
+      "method": "official-api",
+      "rawHash": "a7bddbcb801e0cb70571e05118c1f452972b1e2c2527fdc3db82960a3d648557"
+    },
+    {
+      "metricId": "advancersOtc",
+      "date": "2026-12-01",
+      "value": 634,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026/12/01&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:35:20.112Z",
+      "publishedAt": null,
+      "unit": "家",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:35:20.112Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "上櫃四碼股票之數字漲跌欄統計；排除 ETF、權證與除權息等無數字比價列",
+      "rawHash": "1db5115b3885fe5947513b127c859deec2ad7618c6be2f6976c1e0e4539e448d"
+    },
+    {
+      "metricId": "dealer",
+      "date": "2026-12-01",
+      "value": 1.9973165,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261201&type=day&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:19.543Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:19.543Z",
+      "method": "official-api",
+      "rawHash": "8924d1d69187d6a846cc60383c421f90a677b1d505610503d37179c32d5dacb2"
+    },
+    {
+      "metricId": "decliners",
+      "date": "2026-12-01",
+      "value": 323,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261201&type=MS&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:20.766Z",
+      "publishedAt": null,
+      "unit": "家",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:20.766Z",
+      "method": "official-api",
+      "rawHash": "a7bddbcb801e0cb70571e05118c1f452972b1e2c2527fdc3db82960a3d648557"
+    },
+    {
+      "metricId": "declinersOtc",
+      "date": "2026-12-01",
+      "value": 181,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026/12/01&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:35:20.112Z",
+      "publishedAt": null,
+      "unit": "家",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:35:20.112Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "上櫃四碼股票之數字漲跌欄統計；排除 ETF、權證與除權息等無數字比價列",
+      "rawHash": "1db5115b3885fe5947513b127c859deec2ad7618c6be2f6976c1e0e4539e448d"
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-12-01",
+      "value": 28.8285714285714,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-01T11:34:22.115Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-01T11:34:22.115Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "12c08ab576b8d4e3b887f75df76177f3eae38e92081b26433af3543fb2493d39",
+      "sentiment": {
+        "rating": "fear",
+        "updatedAt": "2026-12-01T11:15:16.000Z",
+        "previousClose": 29.0857142857143
+      }
+    },
+    {
+      "metricId": "foreign",
+      "date": "2026-12-01",
+      "value": 16.98185646,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261201&type=day&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:19.543Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:19.543Z",
+      "method": "official-api",
+      "rawHash": "8924d1d69187d6a846cc60383c421f90a677b1d505610503d37179c32d5dacb2"
+    },
+    {
+      "metricId": "foreignOtc",
+      "date": "2026-12-01",
+      "value": 79.80382705,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/zh-tw/insti/summary?date=2026/12/01&type=Daily&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:25.072Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:25.072Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "c6609752778ff65d28ad42953fd70d55cbef4f4567293fb4452ff62801e53238"
+    },
+    {
+      "metricId": "kospi",
+      "date": "2026-12-01",
+      "value": 5284.58,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^KS11",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1783036800&period2=1796256000&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-01T11:34:21.924Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "KR",
+      "timezone": "Asia/Seoul",
+      "vintage": "2026-12-01T11:34:21.924Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "042fd9ef4cc6acc8d8da4d2629dee5d44ad8313f04cb70b03bc58b98b47d66fa"
+    },
+    {
+      "metricId": "nikkei",
+      "date": "2026-12-01",
+      "value": 60355.85,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^N225",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1783036800&period2=1796256000&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-01T11:34:21.925Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "JP",
+      "timezone": "Asia/Tokyo",
+      "vintage": "2026-12-01T11:34:21.925Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "57fffe05bcf8aad2ef9dcf9952582aafbbcbaa0bed169002903d72bba644d42f"
+    },
+    {
+      "metricId": "taiex",
+      "date": "2026-12-01",
+      "value": 41540.04,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:18.451Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:18.451Z",
+      "method": "official-api",
+      "rawHash": "70c4e75124eb5af1a320a94cde158448341b16ff98ebe4807f32de2f70d07dd9"
+    },
+    {
+      "metricId": "trust",
+      "date": "2026-12-01",
+      "value": 238.328505,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261201&type=day&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:19.543Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:19.543Z",
+      "method": "official-api",
+      "rawHash": "8924d1d69187d6a846cc60383c421f90a677b1d505610503d37179c32d5dacb2"
+    },
+    {
+      "metricId": "turnover",
+      "date": "2026-12-01",
+      "value": 10428.3312243,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:18.451Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:18.451Z",
+      "method": "official-api",
+      "rawHash": "70c4e75124eb5af1a320a94cde158448341b16ff98ebe4807f32de2f70d07dd9"
+    },
+    {
+      "metricId": "usdtwdQuote",
+      "date": "2026-12-01",
+      "value": 32.898,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · USD/TWD 主報價",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/USDTWD%3DX?range=5d&interval=1d"
+      },
+      "retrievedAt": "2026-12-01T11:34:22.069Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-01T11:34:22.069Z",
+      "method": "market-data-api",
+      "sessionStatus": "snapshot",
+      "evidence": "採 regularMarketPrice／regularMarketTime／regularMarketChangePercent；漲跌採同源 regularMarketChange 或與主報價相符的 fulldayChange；比較基準由主報價減同源漲跌計算。不使用日線 close 或依查詢範圍改變的 chartPreviousClose。非台北外匯收盤。",
+      "rawHash": "376fa901f70ad820f28ac5ec90d9234f89d5eb1e3dfaff74bdb2797745cd55da",
+      "quote": {
+        "symbol": "USDTWD=X",
+        "quotedAt": "2026-12-01T11:33:32.000Z",
+        "referencePrice": 32.874,
+        "change": 0.024,
+        "changePct": 0.073
+      }
+    },
+    {
+      "metricId": "volume",
+      "date": "2026-12-01",
+      "value": 126.04360605,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json"
+      },
+      "retrievedAt": "2026-12-01T11:34:18.451Z",
+      "publishedAt": null,
+      "unit": "億股",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-01T11:34:18.451Z",
+      "method": "official-api",
+      "rawHash": "70c4e75124eb5af1a320a94cde158448341b16ff98ebe4807f32de2f70d07dd9"
     }
   ],
   "events": [],
@@ -90625,7 +91253,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
       },
       "publishedAt": "2026-11-18T19:00:00.000Z",
-      "retrievedAt": "2026-11-30T22:51:01.737Z",
+      "retrievedAt": "2026-12-01T11:35:20.327Z",
       "confidence": "official"
     },
     {
@@ -90655,7 +91283,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
       },
       "publishedAt": "2026-11-12T17:45:00.000Z",
-      "retrievedAt": "2026-11-30T22:51:01.737Z",
+      "retrievedAt": "2026-12-01T11:35:20.327Z",
       "confidence": "official"
     },
     {
@@ -90669,7 +91297,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
       },
       "publishedAt": "2026-10-28T18:00:00.000Z",
-      "retrievedAt": "2026-11-30T22:51:01.737Z",
+      "retrievedAt": "2026-12-01T11:35:20.327Z",
       "confidence": "official"
     },
     {
@@ -90683,7 +91311,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm"
       },
       "publishedAt": "2026-10-07T18:00:00.000Z",
-      "retrievedAt": "2026-11-30T22:51:01.737Z",
+      "retrievedAt": "2026-12-01T11:35:20.327Z",
       "confidence": "official"
     },
     {
@@ -90697,7 +91325,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
       },
       "publishedAt": "2026-09-16T18:00:00.000Z",
-      "retrievedAt": "2026-11-30T22:51:01.737Z",
+      "retrievedAt": "2026-12-01T11:35:20.327Z",
       "confidence": "official"
     },
     {
@@ -90711,7 +91339,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm"
       },
       "publishedAt": "2026-09-16T18:00:00.000Z",
-      "retrievedAt": "2026-11-30T22:51:01.737Z",
+      "retrievedAt": "2026-12-01T11:35:20.327Z",
       "confidence": "official"
     },
     {
@@ -90725,7 +91353,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm"
       },
       "publishedAt": "2026-08-19T18:00:00.000Z",
-      "retrievedAt": "2026-11-30T22:51:01.737Z",
+      "retrievedAt": "2026-12-01T11:35:20.327Z",
       "confidence": "official"
     },
     {
@@ -90739,7 +91367,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm"
       },
       "publishedAt": "2026-07-29T18:00:00.000Z",
-      "retrievedAt": "2026-11-30T22:51:01.737Z",
+      "retrievedAt": "2026-12-01T11:35:20.327Z",
       "confidence": "official"
     },
     {
@@ -90753,7 +91381,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm"
       },
       "publishedAt": "2026-07-08T18:00:00.000Z",
-      "retrievedAt": "2026-11-30T22:51:01.737Z",
+      "retrievedAt": "2026-12-01T11:35:20.327Z",
       "confidence": "official"
     },
     {
@@ -90767,7 +91395,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm"
       },
       "publishedAt": "2026-06-17T18:00:00.000Z",
-      "retrievedAt": "2026-11-30T22:51:01.737Z",
+      "retrievedAt": "2026-12-01T11:35:20.327Z",
       "confidence": "official"
     },
     {
@@ -95297,6 +95925,158 @@
           "name": "TPEX 外資買賣超",
           "status": "success",
           "count": 1
+        },
+        {
+          "name": "TPEX 儀表板融資與指數",
+          "status": "success",
+          "count": 82
+        },
+        {
+          "name": "CME FedWatch 精確快照",
+          "status": "failed",
+          "count": 0,
+          "message": "精確機率尚未串接：需官方完整快照。政策報導與 FOMC 公告已另列，不補估百分比。"
+        },
+        {
+          "name": "Fed 官方 FOMC 公告",
+          "status": "success",
+          "count": 10
+        },
+        {
+          "name": "每日雷達核對補充",
+          "status": "success",
+          "count": 0
+        },
+        {
+          "name": "Reuters 政策補充 2026-11-18",
+          "status": "failed",
+          "count": 0,
+          "message": "政策補充報導原文核對失敗"
+        }
+      ]
+    },
+    {
+      "id": "2b807c3b-2a1a-4401-a454-b3658ad1f494",
+      "startedAt": "2026-12-01T11:34:14.759Z",
+      "finishedAt": "2026-12-01T11:35:21.534Z",
+      "status": "partial",
+      "providers": [
+        {
+          "name": "Treasury",
+          "status": "success",
+          "count": 306
+        },
+        {
+          "name": "FRED DEXTAUS",
+          "status": "success",
+          "count": 98
+        },
+        {
+          "name": "FRED DCOILWTICO",
+          "status": "success",
+          "count": 101
+        },
+        {
+          "name": "FRED DCOILBRENTEU",
+          "status": "success",
+          "count": 101
+        },
+        {
+          "name": "FRED SP500",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "FRED NASDAQCOM",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "TWSE 月成交",
+          "status": "success",
+          "count": 303
+        },
+        {
+          "name": "TWSE flow",
+          "status": "success",
+          "count": 18
+        },
+        {
+          "name": "TWSE breadth",
+          "status": "success",
+          "count": 12
+        },
+        {
+          "name": "TWSE margin",
+          "status": "failed",
+          "count": 0,
+          "message": "TWSE 未發布指定日期或回傳其他日期"
+        },
+        {
+          "name": "Yahoo 收盤 usdtwd",
+          "status": "success",
+          "count": 106
+        },
+        {
+          "name": "Yahoo 收盤 sox",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "Yahoo 收盤 sp500",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "Yahoo 收盤 kospi",
+          "status": "success",
+          "count": 101
+        },
+        {
+          "name": "Yahoo 收盤 nikkei",
+          "status": "success",
+          "count": 99
+        },
+        {
+          "name": "Yahoo 收盤 nasdaq",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "TAIFEX TX 外資未平倉",
+          "status": "success",
+          "count": 1
+        },
+        {
+          "name": "Yahoo USD/TWD 主報價",
+          "status": "success",
+          "count": 1
+        },
+        {
+          "name": "CNN Fear & Greed Index",
+          "status": "success",
+          "count": 106
+        },
+        {
+          "name": "Google 期貨報價 brentFutures",
+          "status": "success",
+          "count": 1
+        },
+        {
+          "name": "Google 期貨報價 wtiFutures",
+          "status": "failed",
+          "count": 0,
+          "message": "Google 期貨報價缺少或相互矛盾"
+        },
+        {
+          "name": "TPEX 外資買賣超",
+          "status": "success",
+          "count": 6
+        },
+        {
+          "name": "TPEX 股票市場廣度",
+          "status": "success",
+          "count": 12
         },
         {
           "name": "TPEX 儀表板融資與指數",
