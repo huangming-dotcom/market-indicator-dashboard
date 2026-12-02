@@ -6,62 +6,17 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-02T07:10:11.407Z",
-  "lastSuccessAt": "2026-12-02T07:10:11.407Z",
+  "lastAttemptAt": "2026-12-02T18:03:15.411Z",
+  "lastSuccessAt": "2026-12-02T18:03:15.411Z",
   "status": "success",
   "message": null,
-  "rawHash": "52194ae03480cfedb8c060c10c5e9ed6c55229d14a76fc2cec5496669c69349b",
+  "rawHash": "1c63d8bf020d26a91d726eac35c0986daafbeaaee7f049742b780b0719c640aa",
   "coverage": {
-    "start": "2026-09-03",
-    "end": "2027-12-03"
+    "start": "2026-09-04",
+    "end": "2027-12-04"
   },
   "sourceEventCount": 2588,
   "events": [
-    {
-      "id": "1dc3e8a70c59nsnuuhe5dou9vs@google.com:2026-09-03T14:00:00.000Z",
-      "uid": "1dc3e8a70c59nsnuuhe5dou9vs@google.com",
-      "title": "美國-ISM服務業指數[Services PMI]",
-      "description": "市場預期: 54.1\n前值:  54.1\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar",
-      "date": "2026-09-03",
-      "allDay": false,
-      "startAt": "2026-09-03T14:00:00.000Z",
-      "endAt": "2026-09-03T14:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-03T19:39:06.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar"
-    },
-    {
-      "id": "9kmlr174eina13qfroice6ple0@google.com:2026-09-03T12:30:00.000Z",
-      "uid": "9kmlr174eina13qfroice6ple0@google.com",
-      "title": "美國-初次申請失業救濟金人數",
-      "description": "市場預期: 205000.0\n前值:  204000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
-      "date": "2026-09-03",
-      "allDay": false,
-      "startAt": "2026-09-03T12:30:00.000Z",
-      "endAt": "2026-09-03T13:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-03T19:39:13.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
-    },
-    {
-      "id": "hf5783l6uq4a2j4euhdfj7mnmc@google.com:2026-09-02T18:00:00.000Z",
-      "uid": "hf5783l6uq4a2j4euhdfj7mnmc@google.com",
-      "title": "美國聯準會褐皮書",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/2/us-gdp-relative?utm_medium=calendar",
-      "date": "2026-09-03",
-      "allDay": false,
-      "startAt": "2026-09-02T18:00:00.000Z",
-      "endAt": "2026-09-02T18:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2025-12-15T19:44:19.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative?utm_medium=calendar"
-    },
     {
       "id": "23obrvt0iruaqvkh7puta2v3r4@google.com:2026-09-04T12:30:00.000Z",
       "uid": "23obrvt0iruaqvkh7puta2v3r4@google.com",
@@ -6136,6 +6091,51 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:48:36.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "1ddbornk9ckiokf2icilbbqec4@google.com:2027-12-03T13:30:00.000Z",
+      "uid": "1ddbornk9ckiokf2icilbbqec4@google.com",
+      "title": "美國-非農就業人數(月變動)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar",
+      "date": "2027-12-03",
+      "allDay": false,
+      "startAt": "2027-12-03T13:30:00.000Z",
+      "endAt": "2027-12-03T14:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-11-11T19:40:38.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
+    },
+    {
+      "id": "8jl30775sgjegi2rro6i1ptak8@google.com:2027-12-03T13:30:00.000Z",
+      "uid": "8jl30775sgjegi2rro6i1ptak8@google.com",
+      "title": "美國-失業率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar",
+      "date": "2027-12-03",
+      "allDay": false,
+      "startAt": "2027-12-03T13:30:00.000Z",
+      "endAt": "2027-12-03T14:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-11-11T19:41:10.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
+    },
+    {
+      "id": "aobtbo533o5c5e8ufu4kripmeg@google.com:2027-12-03T15:00:00.000Z",
+      "uid": "aobtbo533o5c5e8ufu4kripmeg@google.com",
+      "title": "美國-密大消費者信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar",
+      "date": "2027-12-03",
+      "allDay": false,
+      "startAt": "2027-12-03T15:00:00.000Z",
+      "endAt": "2027-12-03T15:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-11-11T19:42:45.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar"
     }
   ]
 }
