@@ -6,47 +6,17 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-01T11:35:22.056Z",
-  "lastSuccessAt": "2026-12-01T11:35:22.056Z",
+  "lastAttemptAt": "2026-12-02T07:10:11.407Z",
+  "lastSuccessAt": "2026-12-02T07:10:11.407Z",
   "status": "success",
   "message": null,
-  "rawHash": "c7fa98f33e8bba76d68ed30465a14709a8ffe8a3d7c590de7545a317e46287d5",
+  "rawHash": "52194ae03480cfedb8c060c10c5e9ed6c55229d14a76fc2cec5496669c69349b",
   "coverage": {
-    "start": "2026-09-02",
-    "end": "2027-12-02"
+    "start": "2026-09-03",
+    "end": "2027-12-03"
   },
   "sourceEventCount": 2588,
   "events": [
-    {
-      "id": "dce20620l4j9af8cldl9q1h2ig@google.com:2026-09-02T13:45:00.000Z",
-      "uid": "dce20620l4j9af8cldl9q1h2ig@google.com",
-      "title": "加拿大-基準利率",
-      "description": "前值:  2.25%\nMM圖表連結: https://www.macromicro.me/collections/400/mm-cad/4331/ca-overnight-interest-rate?utm_medium=calendar",
-      "date": "2026-09-02",
-      "allDay": false,
-      "startAt": "2026-09-02T13:45:00.000Z",
-      "endAt": "2026-09-02T14:15:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-08-20T19:40:23.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/400/mm-cad/4331/ca-overnight-interest-rate?utm_medium=calendar"
-    },
-    {
-      "id": "jp0h7ppj0q0j646rutl3qm9vvc@google.com:2026-09-02T12:15:00.000Z",
-      "uid": "jp0h7ppj0q0j646rutl3qm9vvc@google.com",
-      "title": "美國-ADP非農就業人口 (月變動)",
-      "description": "市場預期: 47000.0\n前值:  46000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar",
-      "date": "2026-09-02",
-      "allDay": false,
-      "startAt": "2026-09-02T12:15:00.000Z",
-      "endAt": "2026-09-02T12:45:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-02T19:39:52.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar"
-    },
     {
       "id": "1dc3e8a70c59nsnuuhe5dou9vs@google.com:2026-09-03T14:00:00.000Z",
       "uid": "1dc3e8a70c59nsnuuhe5dou9vs@google.com",
@@ -2016,7 +1986,7 @@
       "id": "5peg28vktc02shj2rfq7r5vr2s@google.com:2026-12-01T15:00:00.000Z",
       "uid": "5peg28vktc02shj2rfq7r5vr2s@google.com",
       "title": "美國-ISM製造業指數[PMI]",
-      "description": "市場預期: 55.2\n前值:  55.5\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar",
+      "description": "市場預期: 55.0\n前值:  55.5\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar",
       "date": "2026-12-01",
       "allDay": false,
       "startAt": "2026-12-01T15:00:00.000Z",
@@ -2024,7 +1994,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-27T19:39:06.000Z",
+      "updatedAt": "2026-12-01T19:39:20.000Z",
       "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar"
     },
     {
@@ -2196,7 +2166,7 @@
       "id": "7ogavd2rbc3pi4f4srlu7bbi9g@google.com:2026-12-09T14:45:00.000Z",
       "uid": "7ogavd2rbc3pi4f4srlu7bbi9g@google.com",
       "title": "加拿大-基準利率",
-      "description": "前值: 2.5000%\nMM圖表連結: https://www.macromicro.me/collections/400/mm-cad/4331/ca-overnight-interest-rate?utm_medium=calendar",
+      "description": "前值:  2.50%\nMM圖表連結: https://www.macromicro.me/collections/400/mm-cad/4331/ca-overnight-interest-rate?utm_medium=calendar",
       "date": "2026-12-09",
       "allDay": false,
       "startAt": "2026-12-09T14:45:00.000Z",
@@ -2204,7 +2174,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-12T19:48:50.000Z",
+      "updatedAt": "2026-12-01T19:40:07.000Z",
       "chartUrl": "https://www.macromicro.me/collections/400/mm-cad/4331/ca-overnight-interest-rate?utm_medium=calendar"
     },
     {
@@ -2391,7 +2361,7 @@
       "id": "5a1v26cpldskopldo516hbuopc@google.com:2026-12-15T02:00:00.000Z",
       "uid": "5a1v26cpldskopldo516hbuopc@google.com",
       "title": "中國-社會消費品零售總額 (年增率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
+      "description": "前值:  0.40%\nMM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
       "date": "2026-12-15",
       "allDay": false,
       "startAt": "2026-12-15T02:00:00.000Z",
@@ -2399,14 +2369,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-05-22T19:40:12.000Z",
+      "updatedAt": "2026-12-01T19:39:52.000Z",
       "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
     },
     {
       "id": "8hqk4dt2eqe5mp1og525gljn7s@google.com:2026-12-15T13:30:00.000Z",
       "uid": "8hqk4dt2eqe5mp1og525gljn7s@google.com",
       "title": "美國-生產者物價指數[PPI] (NSA,年增率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar",
+      "description": "前值: 6.52%\nMM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar",
       "date": "2026-12-15",
       "allDay": false,
       "startAt": "2026-12-15T13:30:00.000Z",
@@ -2414,7 +2384,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-12-08T19:42:47.000Z",
+      "updatedAt": "2026-12-01T19:39:43.000Z",
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar"
     },
     {
@@ -2436,7 +2406,7 @@
       "id": "sp4o39cdqrnetk9kr0cus4pd60@google.com:2026-12-15T02:00:00.000Z",
       "uid": "sp4o39cdqrnetk9kr0cus4pd60@google.com",
       "title": "中國-工業增加值 (年增率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
+      "description": "前值:  4.80%\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
       "date": "2026-12-15",
       "allDay": false,
       "startAt": "2026-12-15T02:00:00.000Z",
@@ -2444,7 +2414,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-05-22T19:40:37.000Z",
+      "updatedAt": "2026-12-01T19:39:56.000Z",
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
     },
     {
@@ -6151,6 +6121,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:43:16.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar"
+    },
+    {
+      "id": "b1j8mh5cd19aj3uje8uvheqh0k@google.com:2027-12-02T13:30:00.000Z",
+      "uid": "b1j8mh5cd19aj3uje8uvheqh0k@google.com",
+      "title": "美國-初次申請失業救濟金人數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
+      "date": "2027-12-02",
+      "allDay": false,
+      "startAt": "2027-12-02T13:30:00.000Z",
+      "endAt": "2027-12-02T14:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-11-12T19:48:36.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     }
   ]
 }
