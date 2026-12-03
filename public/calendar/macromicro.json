@@ -6,16 +6,16 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-02T18:03:15.411Z",
-  "lastSuccessAt": "2026-12-02T18:03:15.411Z",
+  "lastAttemptAt": "2026-12-03T11:57:21.941Z",
+  "lastSuccessAt": "2026-12-03T11:57:21.941Z",
   "status": "success",
   "message": null,
-  "rawHash": "1c63d8bf020d26a91d726eac35c0986daafbeaaee7f049742b780b0719c640aa",
+  "rawHash": "6a95af69f23fe7ad789fd5efaea686407a8841d448b96dd3fc22408c50b3698b",
   "coverage": {
     "start": "2026-09-04",
     "end": "2027-12-04"
   },
-  "sourceEventCount": 2588,
+  "sourceEventCount": 2587,
   "events": [
     {
       "id": "23obrvt0iruaqvkh7puta2v3r4@google.com:2026-09-04T12:30:00.000Z",
@@ -1971,7 +1971,7 @@
       "id": "k78einug4soi7sh14tfqh8jrac@google.com:2026-12-02T15:30:00.000Z",
       "uid": "k78einug4soi7sh14tfqh8jrac@google.com",
       "title": "美國-原油庫存(週變動)",
-      "description": "前值:  1109.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
+      "description": "市場預期: 1000.0k\n前值:  1109.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
       "date": "2026-12-02",
       "allDay": false,
       "startAt": "2026-12-02T15:30:00.000Z",
@@ -1979,14 +1979,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-26T19:39:31.000Z",
+      "updatedAt": "2026-12-02T19:39:45.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
       "id": "rcl4din5be18sgak4huqh68k1c@google.com:2026-12-02T13:15:00.000Z",
       "uid": "rcl4din5be18sgak4huqh68k1c@google.com",
       "title": "美國-ADP非農就業人口 (月變動)",
-      "description": "市場預期: 80000.0\n前值:  86000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar",
+      "description": "市場預期: 80000.0\n前值:  67000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar",
       "date": "2026-12-02",
       "allDay": false,
       "startAt": "2026-12-02T13:15:00.000Z",
@@ -1994,7 +1994,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-29T19:39:08.000Z",
+      "updatedAt": "2026-12-02T19:39:06.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar"
     },
     {
@@ -2181,7 +2181,7 @@
       "id": "r4k2mtvq9b6g293p3ih7dro1d0@google.com:2026-12-08T23:00:00.000Z",
       "uid": "r4k2mtvq9b6g293p3ih7dro1d0@google.com",
       "title": "南韓-實質國內生產毛額[GDP]-(年增率)",
-      "description": "前值:  3.75%\nMM圖表連結: https://www.macromicro.me/collections/3280/world-gdp/26070/east-asia-real-gdp?utm_medium=calendar",
+      "description": "市場預期: 3.40%\n前值:  3.75%\nMM圖表連結: https://www.macromicro.me/collections/3280/world-gdp/26070/east-asia-real-gdp?utm_medium=calendar",
       "date": "2026-12-09",
       "allDay": false,
       "startAt": "2026-12-08T23:00:00.000Z",
@@ -2189,7 +2189,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-25T19:39:55.000Z",
+      "updatedAt": "2026-12-02T19:40:09.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3280/world-gdp/26070/east-asia-real-gdp?utm_medium=calendar"
     },
     {
@@ -2331,7 +2331,7 @@
       "id": "8hqk4dt2eqe5mp1og525gljn7s@google.com:2026-12-15T13:30:00.000Z",
       "uid": "8hqk4dt2eqe5mp1og525gljn7s@google.com",
       "title": "美國-生產者物價指數[PPI] (NSA,年增率)",
-      "description": "前值: 6.52%\nMM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar",
+      "description": "前值:  6.52%\nMM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar",
       "date": "2026-12-15",
       "allDay": false,
       "startAt": "2026-12-15T13:30:00.000Z",
@@ -2339,7 +2339,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-01T19:39:43.000Z",
+      "updatedAt": "2026-12-02T19:39:41.000Z",
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar"
     },
     {
@@ -2391,7 +2391,7 @@
       "id": "a66caoqdevqlurvs80m97gi04c@google.com:2026-12-16T07:00:00.000Z",
       "uid": "a66caoqdevqlurvs80m97gi04c@google.com",
       "title": "英國-消費者物價指數[CPI] (年增率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "description": "前值:  3.60%\nMM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
       "date": "2026-12-16",
       "allDay": false,
       "startAt": "2026-12-16T07:00:00.000Z",
@@ -2399,14 +2399,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-01-02T19:40:08.000Z",
+      "updatedAt": "2026-12-02T19:39:55.000Z",
       "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
     },
     {
       "id": "acq2asbmcfa9po30cojniifujo@google.com:2026-12-16T13:30:00.000Z",
       "uid": "acq2asbmcfa9po30cojniifujo@google.com",
       "title": "美國-零售銷售(年增率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar",
+      "description": "前值: 6.82%\nMM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar",
       "date": "2026-12-16",
       "allDay": false,
       "startAt": "2026-12-16T13:30:00.000Z",
@@ -2414,14 +2414,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-12-05T19:41:52.000Z",
+      "updatedAt": "2026-12-02T19:39:29.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
     },
     {
       "id": "c9o24sd8hld0gsr1avg0ttl284@google.com:2026-12-16T08:30:00.000Z",
       "uid": "c9o24sd8hld0gsr1avg0ttl284@google.com",
       "title": "德國-製造業採購經理人指數[PMI]",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "description": "前值: 55.1\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
       "date": "2026-12-16",
       "allDay": false,
       "startAt": "2026-12-16T08:30:00.000Z",
@@ -2429,14 +2429,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-11-21T19:41:01.000Z",
+      "updatedAt": "2026-12-02T19:39:15.000Z",
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
     },
     {
       "id": "l29qrbcg1tvkngv300odvhhkh4@google.com:2026-12-16T09:00:00.000Z",
       "uid": "l29qrbcg1tvkngv300odvhhkh4@google.com",
       "title": "歐元區-製造業採購經理人指數[PMI]",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "description": "前值: 53.0\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
       "date": "2026-12-16",
       "allDay": false,
       "startAt": "2026-12-16T09:00:00.000Z",
@@ -2444,14 +2444,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-11-21T19:41:33.000Z",
+      "updatedAt": "2026-12-02T19:39:19.000Z",
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
       "id": "s7moq29m3v1qc92h4igb2t9g3g@google.com:2026-12-16T09:00:00.000Z",
       "uid": "s7moq29m3v1qc92h4igb2t9g3g@google.com",
       "title": "歐元區-服務業採購經理人指數[NMI]",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "description": "前值: 51.2\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
       "date": "2026-12-16",
       "allDay": false,
       "startAt": "2026-12-16T09:00:00.000Z",
@@ -2459,14 +2459,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-11-21T19:42:06.000Z",
+      "updatedAt": "2026-12-02T19:39:23.000Z",
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
       "id": "u5jsp1i63ni62dshi8jb79hssk@google.com:2026-12-16T00:30:00.000Z",
       "uid": "u5jsp1i63ni62dshi8jb79hssk@google.com",
       "title": "日本-製造業採購經理人指數[PMI]",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/58/jp-manufacturing-service/797/jp-pmi?utm_medium=calendar",
+      "description": "前值:  53.6\nMM圖表連結: https://www.macromicro.me/collections/58/jp-manufacturing-service/797/jp-pmi?utm_medium=calendar",
       "date": "2026-12-16",
       "allDay": false,
       "startAt": "2026-12-16T00:30:00.000Z",
@@ -2474,7 +2474,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-12-18T19:43:12.000Z",
+      "updatedAt": "2026-12-02T19:39:49.000Z",
       "chartUrl": "https://www.macromicro.me/collections/58/jp-manufacturing-service/797/jp-pmi?utm_medium=calendar"
     },
     {
@@ -2536,21 +2536,6 @@
       "status": "CONFIRMED",
       "updatedAt": "2025-11-11T19:47:12.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
-    },
-    {
-      "id": "ugl1fv04jfi6gqvalqakprabn4@google.com:2026-12-18T03:00:00.000Z",
-      "uid": "ugl1fv04jfi6gqvalqakprabn4@google.com",
-      "title": "日本-基準利率",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar",
-      "date": "2026-12-18",
-      "allDay": false,
-      "startAt": "2026-12-18T03:00:00.000Z",
-      "endAt": "2026-12-18T03:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2025-11-11T19:47:44.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
     },
     {
       "id": "5ohuj6icr0htcts4u2n020riis@google.com:2026-12-21T01:15:00.000Z",
