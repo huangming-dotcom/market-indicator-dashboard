@@ -6,47 +6,17 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-03T11:57:21.941Z",
-  "lastSuccessAt": "2026-12-03T11:57:21.941Z",
+  "lastAttemptAt": "2026-12-03T22:00:44.605Z",
+  "lastSuccessAt": "2026-12-03T22:00:44.605Z",
   "status": "success",
   "message": null,
-  "rawHash": "6a95af69f23fe7ad789fd5efaea686407a8841d448b96dd3fc22408c50b3698b",
+  "rawHash": "38f803fdfb3be7a6d8b225cbab7d262ac4f6b4320778df0b48daacd63ef8c2eb",
   "coverage": {
-    "start": "2026-09-04",
-    "end": "2027-12-04"
+    "start": "2026-09-05",
+    "end": "2027-12-05"
   },
-  "sourceEventCount": 2587,
+  "sourceEventCount": 2646,
   "events": [
-    {
-      "id": "23obrvt0iruaqvkh7puta2v3r4@google.com:2026-09-04T12:30:00.000Z",
-      "uid": "23obrvt0iruaqvkh7puta2v3r4@google.com",
-      "title": "美國-失業率",
-      "description": "市場預期: 4.10%\n前值:  4.10%\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar",
-      "date": "2026-09-04",
-      "allDay": false,
-      "startAt": "2026-09-04T12:30:00.000Z",
-      "endAt": "2026-09-04T13:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-08-29T19:39:32.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
-    },
-    {
-      "id": "kfvj65jitqdu1k3vjmd78ji5j8@google.com:2026-09-04T12:30:00.000Z",
-      "uid": "kfvj65jitqdu1k3vjmd78ji5j8@google.com",
-      "title": "美國-非農就業人數(月變動)",
-      "description": "市場預期: 55.0\n前值:  21.0k\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar",
-      "date": "2026-09-04",
-      "allDay": false,
-      "startAt": "2026-09-04T12:30:00.000Z",
-      "endAt": "2026-09-04T13:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-04T19:39:21.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
-    },
     {
       "id": "je6hkqhu6lcqnpm61f1h10i3ec@google.com:2026-09-08T03:00:00.000Z",
       "uid": "je6hkqhu6lcqnpm61f1h10i3ec@google.com",
@@ -151,6 +121,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-09-10T19:39:41.000Z",
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar"
+    },
+    {
+      "id": "sf6alq7nir5gih8rmp0itd1f4o@google.com:2026-09-10T12:15:00.000Z",
+      "uid": "sf6alq7nir5gih8rmp0itd1f4o@google.com",
+      "title": "歐洲-主要再融資利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2026-09-10",
+      "allDay": false,
+      "startAt": "2026-09-10T12:15:00.000Z",
+      "endAt": "2026-09-10T12:45:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:47.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar"
     },
     {
       "id": "lecg81bkmeaum4s2vkbb122a38@google.com:2026-09-11T14:00:00.000Z",
@@ -363,6 +348,21 @@
       "chartUrl": "https://www.macromicro.me/collections/6509/uk-market-relative/593/uk-base-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "jmeupi9c68bblv1r9na6dcifi4@google.com:2026-09-18T03:00:00.000Z",
+      "uid": "jmeupi9c68bblv1r9na6dcifi4@google.com",
+      "title": "日本-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2026-09-18",
+      "allDay": false,
+      "startAt": "2026-09-18T03:00:00.000Z",
+      "endAt": "2026-09-18T03:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:25.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "oh2a8lloba1qnml4k6ok4o9gl0@google.com:2026-09-18T03:00:00.000Z",
       "uid": "oh2a8lloba1qnml4k6ok4o9gl0@google.com",
       "title": "日本-基準利率",
@@ -496,6 +496,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-09-14T19:39:54.000Z",
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
+    },
+    {
+      "id": "eqiqiaan0buav67cm6ptssmj7k@google.com:2026-09-29T09:00:00.000Z",
+      "uid": "eqiqiaan0buav67cm6ptssmj7k@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2026-09-29",
+      "allDay": false,
+      "startAt": "2026-09-29T09:00:00.000Z",
+      "endAt": "2026-09-29T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:40:57.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
       "id": "i3fto9eqbgoh9bmlurk34s1kts@google.com:2026-09-29T04:30:00.000Z",
@@ -1113,6 +1128,36 @@
       "chartUrl": "https://www.macromicro.me/collections/400/mm-cad/4331/ca-overnight-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "1bc6koi5jjf6fsos42vef39vak@google.com:2026-10-29T13:15:00.000Z",
+      "uid": "1bc6koi5jjf6fsos42vef39vak@google.com",
+      "title": "歐洲-主要再融資利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2026-10-29",
+      "allDay": false,
+      "startAt": "2026-10-29T13:15:00.000Z",
+      "endAt": "2026-10-29T13:45:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:49.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "1haq7oagqe701lsdauifrpb7jk@google.com:2026-10-29T10:00:00.000Z",
+      "uid": "1haq7oagqe701lsdauifrpb7jk@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2026-10-29",
+      "allDay": false,
+      "startAt": "2026-10-29T10:00:00.000Z",
+      "endAt": "2026-10-29T10:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:00.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
+    },
+    {
       "id": "ca0tq6nrenm4nhk9m3bd0o0dp0@google.com:2026-10-28T18:00:00.000Z",
       "uid": "ca0tq6nrenm4nhk9m3bd0o0dp0@google.com",
       "title": "美國聯準會利率決策",
@@ -1230,6 +1275,21 @@
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
       "updatedAt": "2026-10-23T19:39:29.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "kr0em4sdjso3mhgoom1e7hrn50@google.com:2026-10-30T03:00:00.000Z",
+      "uid": "kr0em4sdjso3mhgoom1e7hrn50@google.com",
+      "title": "日本-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2026-10-30",
+      "allDay": false,
+      "startAt": "2026-10-30T03:00:00.000Z",
+      "endAt": "2026-10-30T03:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:27.000Z",
       "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
     },
     {
@@ -1546,6 +1606,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:39:07.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "vrjrbhlu1a81oksbfpm5rb3ebs@google.com:2026-11-12T07:00:00.000Z",
+      "uid": "vrjrbhlu1a81oksbfpm5rb3ebs@google.com",
+      "title": "英國-實質國內生產毛額[GDP] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar",
+      "date": "2026-11-12",
+      "allDay": false,
+      "startAt": "2026-11-12T07:00:00.000Z",
+      "endAt": "2026-11-12T07:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:58.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar"
     },
     {
       "id": "2dda6r86ebscvu4ieg971u1rfg@google.com:2026-11-13T13:30:00.000Z",
@@ -1893,6 +1968,21 @@
       "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
     },
     {
+      "id": "vi5t3fjih9ancjrdlsaphd45n8@google.com:2026-11-27T10:00:00.000Z",
+      "uid": "vi5t3fjih9ancjrdlsaphd45n8@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2026-11-27",
+      "allDay": false,
+      "startAt": "2026-11-27T10:00:00.000Z",
+      "endAt": "2026-11-27T10:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:03.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
+    },
+    {
       "id": "4br75a69fgtj001gb6mte2gdns@google.com:2026-11-30T01:30:00.000Z",
       "uid": "4br75a69fgtj001gb6mte2gdns@google.com",
       "title": "中國-官方非製造業採購經理人指數[NMI]",
@@ -2001,7 +2091,7 @@
       "id": "1pjcpsjari28b2a2u29c1co77s@google.com:2026-12-03T13:30:00.000Z",
       "uid": "1pjcpsjari28b2a2u29c1co77s@google.com",
       "title": "美國-初次申請失業救濟金人數",
-      "description": "市場預期: 188000.0\n前值:  189000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
+      "description": "市場預期: 192000.0\n前值:  191000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
       "date": "2026-12-03",
       "allDay": false,
       "startAt": "2026-12-03T13:30:00.000Z",
@@ -2009,14 +2099,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-29T19:39:16.000Z",
+      "updatedAt": "2026-12-03T19:39:13.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
       "id": "cl3skkeq25d97sfs23gdqo3p9o@google.com:2026-12-03T15:00:00.000Z",
       "uid": "cl3skkeq25d97sfs23gdqo3p9o@google.com",
       "title": "美國-ISM服務業指數[Services PMI]",
-      "description": "市場預期: 54.5\n前值:  54.5\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar",
+      "description": "市場預期: 54.6\n前值:  54.5\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar",
       "date": "2026-12-03",
       "allDay": false,
       "startAt": "2026-12-03T15:00:00.000Z",
@@ -2024,7 +2114,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-27T19:39:03.000Z",
+      "updatedAt": "2026-12-03T19:39:07.000Z",
       "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar"
     },
     {
@@ -2166,7 +2256,7 @@
       "id": "p4it0utiv8up4uv7ikg8rtl66g@google.com:2026-12-09T15:30:00.000Z",
       "uid": "p4it0utiv8up4uv7ikg8rtl66g@google.com",
       "title": "美國-原油庫存(週變動)",
-      "description": "前值:  1109.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
+      "description": "前值:  3288.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
       "date": "2026-12-09",
       "allDay": false,
       "startAt": "2026-12-09T15:30:00.000Z",
@@ -2174,7 +2264,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-27T19:39:41.000Z",
+      "updatedAt": "2026-12-03T19:39:47.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
@@ -2241,7 +2331,7 @@
       "id": "k0pv5c4vgo1tnjpifloffp1ro8@google.com:2026-12-10T13:30:00.000Z",
       "uid": "k0pv5c4vgo1tnjpifloffp1ro8@google.com",
       "title": "美國-初次申請失業救濟金人數",
-      "description": "前值:  189000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
+      "description": "前值:  181000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
       "date": "2026-12-10",
       "allDay": false,
       "startAt": "2026-12-10T13:30:00.000Z",
@@ -2249,7 +2339,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-27T19:39:23.000Z",
+      "updatedAt": "2026-12-03T19:39:17.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
@@ -2406,7 +2496,7 @@
       "id": "acq2asbmcfa9po30cojniifujo@google.com:2026-12-16T13:30:00.000Z",
       "uid": "acq2asbmcfa9po30cojniifujo@google.com",
       "title": "美國-零售銷售(年增率)",
-      "description": "前值: 6.82%\nMM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar",
+      "description": "前值:  6.82%\nMM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar",
       "date": "2026-12-16",
       "allDay": false,
       "startAt": "2026-12-16T13:30:00.000Z",
@@ -2414,14 +2504,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-02T19:39:29.000Z",
+      "updatedAt": "2026-12-03T19:39:32.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
     },
     {
       "id": "c9o24sd8hld0gsr1avg0ttl284@google.com:2026-12-16T08:30:00.000Z",
       "uid": "c9o24sd8hld0gsr1avg0ttl284@google.com",
       "title": "德國-製造業採購經理人指數[PMI]",
-      "description": "前值: 55.1\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "description": "前值:  55.1\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
       "date": "2026-12-16",
       "allDay": false,
       "startAt": "2026-12-16T08:30:00.000Z",
@@ -2429,14 +2519,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-02T19:39:15.000Z",
+      "updatedAt": "2026-12-03T19:39:20.000Z",
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
     },
     {
       "id": "l29qrbcg1tvkngv300odvhhkh4@google.com:2026-12-16T09:00:00.000Z",
       "uid": "l29qrbcg1tvkngv300odvhhkh4@google.com",
       "title": "歐元區-製造業採購經理人指數[PMI]",
-      "description": "前值: 53.0\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "description": "前值:  53.0\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
       "date": "2026-12-16",
       "allDay": false,
       "startAt": "2026-12-16T09:00:00.000Z",
@@ -2444,14 +2534,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-02T19:39:19.000Z",
+      "updatedAt": "2026-12-03T19:39:24.000Z",
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
       "id": "s7moq29m3v1qc92h4igb2t9g3g@google.com:2026-12-16T09:00:00.000Z",
       "uid": "s7moq29m3v1qc92h4igb2t9g3g@google.com",
       "title": "歐元區-服務業採購經理人指數[NMI]",
-      "description": "前值: 51.2\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "description": "前值:  51.4\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
       "date": "2026-12-16",
       "allDay": false,
       "startAt": "2026-12-16T09:00:00.000Z",
@@ -2459,7 +2549,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-02T19:39:23.000Z",
+      "updatedAt": "2026-12-03T19:39:27.000Z",
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
@@ -2481,7 +2571,7 @@
       "id": "4673b6gaelt538d33f6u87a8gc@google.com:2026-12-17T06:00:00.000Z",
       "uid": "4673b6gaelt538d33f6u87a8gc@google.com",
       "title": "台灣-重貼現率",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/18/tw-market-relative/166/tw-target-rate?utm_medium=calendar",
+      "description": "前值:  2.00%\nMM圖表連結: https://www.macromicro.me/collections/18/tw-market-relative/166/tw-target-rate?utm_medium=calendar",
       "date": "2026-12-17",
       "allDay": false,
       "startAt": "2026-12-17T06:00:00.000Z",
@@ -2489,14 +2579,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-12-20T19:40:15.000Z",
+      "updatedAt": "2026-12-03T19:40:01.000Z",
       "chartUrl": "https://www.macromicro.me/collections/18/tw-market-relative/166/tw-target-rate?utm_medium=calendar"
     },
     {
       "id": "c9b2jp8dajiq3b9llr92j4k4hs@google.com:2026-12-17T12:00:00.000Z",
       "uid": "c9b2jp8dajiq3b9llr92j4k4hs@google.com",
       "title": "英國-基準利率",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/6509/uk-market-relative/593/uk-base-interest-rate?utm_medium=calendar",
+      "description": "前值: 4.00%\nMM圖表連結: https://www.macromicro.me/collections/6509/uk-market-relative/593/uk-base-interest-rate?utm_medium=calendar",
       "date": "2026-12-17",
       "allDay": false,
       "startAt": "2026-12-17T12:00:00.000Z",
@@ -2504,14 +2594,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-12-18T19:42:20.000Z",
+      "updatedAt": "2026-12-03T19:39:51.000Z",
       "chartUrl": "https://www.macromicro.me/collections/6509/uk-market-relative/593/uk-base-interest-rate?utm_medium=calendar"
     },
     {
       "id": "jtd1qiutl3pknkhk9r3gk2ei88@google.com:2026-12-17T13:15:00.000Z",
       "uid": "jtd1qiutl3pknkhk9r3gk2ei88@google.com",
       "title": "歐洲-主要再融資利率",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
+      "description": "前值: 2.65%\nMM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
       "date": "2026-12-17",
       "allDay": false,
       "startAt": "2026-12-17T13:15:00.000Z",
@@ -2519,7 +2609,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-01-09T19:41:42.000Z",
+      "updatedAt": "2026-12-03T19:39:03.000Z",
       "chartUrl": "https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar"
     },
     {
@@ -2536,6 +2626,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2025-11-11T19:47:12.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "4odn2mq05fqel4qnmnmr8avlj4@google.com:2026-12-18T03:00:00.000Z",
+      "uid": "4odn2mq05fqel4qnmnmr8avlj4@google.com",
+      "title": "日本-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2026-12-18",
+      "allDay": false,
+      "startAt": "2026-12-18T03:00:00.000Z",
+      "endAt": "2026-12-18T03:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:30.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
     },
     {
       "id": "5ohuj6icr0htcts4u2n020riis@google.com:2026-12-21T01:15:00.000Z",
@@ -2766,7 +2871,7 @@
       "id": "crmlgucub71mv06i6gsi8118pg@google.com:2027-01-07T10:00:00.000Z",
       "uid": "crmlgucub71mv06i6gsi8118pg@google.com",
       "title": "歐元區-經濟信心指數",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "description": "前值: 95.8000\nMM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
       "date": "2027-01-07",
       "allDay": false,
       "startAt": "2027-01-07T10:00:00.000Z",
@@ -2774,7 +2879,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-01-02T19:40:53.000Z",
+      "updatedAt": "2026-12-03T19:40:10.000Z",
       "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
@@ -2988,6 +3093,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
+      "id": "ovb7ulschgofg4c1sqi756m24s@google.com:2027-01-22T03:00:00.000Z",
+      "uid": "ovb7ulschgofg4c1sqi756m24s@google.com",
+      "title": "日本-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-01-22",
+      "allDay": false,
+      "startAt": "2027-01-22T03:00:00.000Z",
+      "endAt": "2027-01-22T03:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:32.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "nirdefjt4vdcrmnlo0oo80uh58@google.com:2027-01-27T14:45:00.000Z",
       "uid": "nirdefjt4vdcrmnlo0oo80uh58@google.com",
       "title": "加拿大-基準利率",
@@ -3063,6 +3183,21 @@
       "chartUrl": "https://www.macromicro.me/collections/5467/brazil/14660/brazil-benchmark-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "ggl2agbcc1tr2656566mp28bfc@google.com:2027-01-28T10:00:00.000Z",
+      "uid": "ggl2agbcc1tr2656566mp28bfc@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2027-01-28",
+      "allDay": false,
+      "startAt": "2027-01-28T10:00:00.000Z",
+      "endAt": "2027-01-28T10:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:05.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
+    },
+    {
       "id": "t9ntupcjtukaj9afvak3gubnsg@google.com:2027-01-28T13:30:00.000Z",
       "uid": "t9ntupcjtukaj9afvak3gubnsg@google.com",
       "title": "美國-實質國內生產毛額[GDP]-(SAAR, 季增年率)",
@@ -3121,6 +3256,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2025-12-18T19:42:23.000Z",
       "chartUrl": "https://www.macromicro.me/collections/6509/uk-market-relative/593/uk-base-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "plgd3e5kqi2kesq8si6ks57e80@google.com:2027-02-04T13:15:00.000Z",
+      "uid": "plgd3e5kqi2kesq8si6ks57e80@google.com",
+      "title": "歐洲-主要再融資利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-02-04",
+      "allDay": false,
+      "startAt": "2027-02-04T13:15:00.000Z",
+      "endAt": "2027-02-04T13:45:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:52.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar"
     },
     {
       "id": "85f5vmqjlusp88n3eb9uapramg@google.com:2027-02-05T13:30:00.000Z",
@@ -3261,7 +3411,7 @@
       "id": "rlpn24pb0ficb5fu65k54km6kg@google.com:2027-02-12T07:00:00.000Z",
       "uid": "rlpn24pb0ficb5fu65k54km6kg@google.com",
       "title": "英國-實質國內生產毛額[GDP] (年增率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar",
+      "description": "前值: 1.9000%\nMM圖表連結: https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar",
       "date": "2027-02-12",
       "allDay": false,
       "startAt": "2027-02-12T07:00:00.000Z",
@@ -3269,7 +3419,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-01-02T19:40:21.000Z",
+      "updatedAt": "2026-12-03T19:40:07.000Z",
       "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar"
     },
     {
@@ -3361,6 +3511,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:44:58.000Z",
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
+    },
+    {
+      "id": "cvvcgpvr73r3tjd1us6hg3g4c4@google.com:2027-02-25T10:00:00.000Z",
+      "uid": "cvvcgpvr73r3tjd1us6hg3g4c4@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2027-02-25",
+      "allDay": false,
+      "startAt": "2027-02-25T10:00:00.000Z",
+      "endAt": "2027-02-25T10:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:08.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
       "id": "mmoae3ttkijf77d8vb085i9l6k@google.com:2027-02-25T13:30:00.000Z",
@@ -3603,6 +3768,21 @@
       "chartUrl": "https://www.macromicro.me/collections/6509/uk-market-relative/593/uk-base-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "4ocik41de5spagh35srfama4ec@google.com:2027-03-18T13:15:00.000Z",
+      "uid": "4ocik41de5spagh35srfama4ec@google.com",
+      "title": "歐洲-主要再融資利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-03-18",
+      "allDay": false,
+      "startAt": "2027-03-18T13:15:00.000Z",
+      "endAt": "2027-03-18T13:45:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:54.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "cjrq1ms5e4ii7qkut8lbgrupr4@google.com:2027-03-18T09:30:00.000Z",
       "uid": "cjrq1ms5e4ii7qkut8lbgrupr4@google.com",
       "title": "巴西-基準利率",
@@ -3648,6 +3828,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4238/us-federal/17668/us-fed-fund-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "v3r82vru9qhn4gu5o4vbnrj1gg@google.com:2027-03-18T03:00:00.000Z",
+      "uid": "v3r82vru9qhn4gu5o4vbnrj1gg@google.com",
+      "title": "日本-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-03-18",
+      "allDay": false,
+      "startAt": "2027-03-18T03:00:00.000Z",
+      "endAt": "2027-03-18T03:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:35.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "02435gojcn4tkh4ouq355o3plg@google.com:2027-03-25T12:30:00.000Z",
       "uid": "02435gojcn4tkh4ouq355o3plg@google.com",
       "title": "美國-初次申請失業救濟金人數",
@@ -3661,6 +3856,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:46:58.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "vftt4s0djo5j2uaeoe6v7hgls8@google.com:2027-03-30T09:00:00.000Z",
+      "uid": "vftt4s0djo5j2uaeoe6v7hgls8@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2027-03-30",
+      "allDay": false,
+      "startAt": "2027-03-30T09:00:00.000Z",
+      "endAt": "2027-03-30T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:10.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
       "id": "39tgv09rcj0lve3ok2ku9s8v6s@google.com:2027-03-31T12:30:00.000Z",
@@ -3948,6 +4158,21 @@
       "chartUrl": "https://www.macromicro.me/collections/400/mm-cad/4331/ca-overnight-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "qfdijcttfqnohoo44k1ikunakk@google.com:2027-04-28T03:00:00.000Z",
+      "uid": "qfdijcttfqnohoo44k1ikunakk@google.com",
+      "title": "日本-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-04-28",
+      "allDay": false,
+      "startAt": "2027-04-28T03:00:00.000Z",
+      "endAt": "2027-04-28T03:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:38.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "15hmphavnogjqp0gp5d9fkpqe0@google.com:2027-04-29T12:30:00.000Z",
       "uid": "15hmphavnogjqp0gp5d9fkpqe0@google.com",
       "title": "美國-個人消費支出物價指數[PCE]-(年增率)",
@@ -3978,6 +4203,21 @@
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
     },
     {
+      "id": "7cfes38e2126df27k40d8q9jvg@google.com:2027-04-29T12:15:00.000Z",
+      "uid": "7cfes38e2126df27k40d8q9jvg@google.com",
+      "title": "歐洲-主要再融資利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-04-29",
+      "allDay": false,
+      "startAt": "2027-04-29T12:15:00.000Z",
+      "endAt": "2027-04-29T12:45:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:57.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "9s4dkaeoikh2o52okbma286g74@google.com:2027-04-29T11:00:00.000Z",
       "uid": "9s4dkaeoikh2o52okbma286g74@google.com",
       "title": "英國-基準利率",
@@ -3991,6 +4231,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2025-12-18T19:42:28.000Z",
       "chartUrl": "https://www.macromicro.me/collections/6509/uk-market-relative/593/uk-base-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "bjbh6ik59dar069u6vnje8komk@google.com:2027-04-29T09:00:00.000Z",
+      "uid": "bjbh6ik59dar069u6vnje8komk@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2027-04-29",
+      "allDay": false,
+      "startAt": "2027-04-29T09:00:00.000Z",
+      "endAt": "2027-04-29T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:13.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
       "id": "bu5dat12u4von3h5ubmks5t6ao@google.com:2027-04-28T18:00:00.000Z",
@@ -4203,6 +4458,21 @@
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
     },
     {
+      "id": "tnf3ija1aiqoe0877r1g4nk8jg@google.com:2027-05-14T06:00:00.000Z",
+      "uid": "tnf3ija1aiqoe0877r1g4nk8jg@google.com",
+      "title": "英國-實質國內生產毛額[GDP] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar",
+      "date": "2027-05-14",
+      "allDay": false,
+      "startAt": "2027-05-14T06:00:00.000Z",
+      "endAt": "2027-05-14T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:43:01.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar"
+    },
+    {
       "id": "5niclr51cdvme3htar9bcdns3o@google.com:2027-05-15T09:00:00.000Z",
       "uid": "5niclr51cdvme3htar9bcdns3o@google.com",
       "title": "IEA月報",
@@ -4308,6 +4578,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
+      "id": "j8thte201740m2vn5ijlplm3uc@google.com:2027-05-28T09:00:00.000Z",
+      "uid": "j8thte201740m2vn5ijlplm3uc@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2027-05-28",
+      "allDay": false,
+      "startAt": "2027-05-28T09:00:00.000Z",
+      "endAt": "2027-05-28T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:15.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
+    },
+    {
       "id": "m1b7kscqhas72spe3bne9d6fk4@google.com:2027-06-02T13:45:00.000Z",
       "uid": "m1b7kscqhas72spe3bne9d6fk4@google.com",
       "title": "加拿大-基準利率",
@@ -4398,6 +4683,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/125269/major-economies-petroleum-and-liquid-fuels-supply-annual-chg-eia-estimate?utm_medium=calendar"
     },
     {
+      "id": "1c1fb4vb9nvrjfd8qt6q23ihh0@google.com:2027-06-10T12:15:00.000Z",
+      "uid": "1c1fb4vb9nvrjfd8qt6q23ihh0@google.com",
+      "title": "歐洲-主要再融資利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-06-10",
+      "allDay": false,
+      "startAt": "2027-06-10T12:15:00.000Z",
+      "endAt": "2027-06-10T12:45:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:00.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "amj9iddks2j55euud8s58ssh58@google.com:2027-06-10T10:00:00.000Z",
       "uid": "amj9iddks2j55euud8s58ssh58@google.com",
       "title": "OPEC 月報",
@@ -4456,6 +4756,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:47:28.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "7daisk1r4rk03tjgiifai1bvmg@google.com:2027-06-11T03:00:00.000Z",
+      "uid": "7daisk1r4rk03tjgiifai1bvmg@google.com",
+      "title": "日本-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-06-11",
+      "allDay": false,
+      "startAt": "2027-06-11T03:00:00.000Z",
+      "endAt": "2027-06-11T03:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:40.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
     },
     {
       "id": "7dl14j8gjs7i51jminchg5ais4@google.com:2027-06-11T14:00:00.000Z",
@@ -4591,6 +4906,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:44:48.000Z",
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
+    },
+    {
+      "id": "8s2gnv453uhk7b7hschua5e0gg@google.com:2027-06-29T09:00:00.000Z",
+      "uid": "8s2gnv453uhk7b7hschua5e0gg@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2027-06-29",
+      "allDay": false,
+      "startAt": "2027-06-29T09:00:00.000Z",
+      "endAt": "2027-06-29T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:18.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
       "id": "am5egnqfeidms1s8njgg0vlq0k@google.com:2027-06-30T12:15:00.000Z",
@@ -4818,6 +5148,21 @@
       "chartUrl": "https://www.macromicro.me/collections/400/mm-cad/4331/ca-overnight-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "agf16v34b7k0fu7icsuec79so4@google.com:2027-07-22T12:15:00.000Z",
+      "uid": "agf16v34b7k0fu7icsuec79so4@google.com",
+      "title": "歐洲-主要再融資利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-07-22",
+      "allDay": false,
+      "startAt": "2027-07-22T12:15:00.000Z",
+      "endAt": "2027-07-22T12:45:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:04.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "gav8vrgq74ns5loek147c13p1c@google.com:2027-07-22T12:30:00.000Z",
       "uid": "gav8vrgq74ns5loek147c13p1c@google.com",
       "title": "美國-初次申請失業救濟金人數",
@@ -4831,6 +5176,36 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:47:44.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "gce3nqta4ede0n17m1c2dssr3g@google.com:2027-07-22T03:00:00.000Z",
+      "uid": "gce3nqta4ede0n17m1c2dssr3g@google.com",
+      "title": "日本-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-07-22",
+      "allDay": false,
+      "startAt": "2027-07-22T03:00:00.000Z",
+      "endAt": "2027-07-22T03:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:43.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "46h1tfqkflbi4j0cb53u2kmt4c@google.com:2027-07-29T09:00:00.000Z",
+      "uid": "46h1tfqkflbi4j0cb53u2kmt4c@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2027-07-29",
+      "allDay": false,
+      "startAt": "2027-07-29T09:00:00.000Z",
+      "endAt": "2027-07-29T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:21.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
       "id": "530h2gkc850s8hnh09agtarvhs@google.com:2027-07-28T18:00:00.000Z",
@@ -5058,6 +5433,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
+      "id": "ak4auvu3ila22udlavq0as8lq8@google.com:2027-08-13T06:00:00.000Z",
+      "uid": "ak4auvu3ila22udlavq0as8lq8@google.com",
+      "title": "英國-實質國內生產毛額[GDP] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar",
+      "date": "2027-08-13",
+      "allDay": false,
+      "startAt": "2027-08-13T06:00:00.000Z",
+      "endAt": "2027-08-13T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:43:03.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar"
+    },
+    {
       "id": "lg1s933ndqji3vqperqej6q7vs@google.com:2027-08-13T14:00:00.000Z",
       "uid": "lg1s933ndqji3vqperqej6q7vs@google.com",
       "title": "美國-密大消費者信心指數",
@@ -5163,6 +5553,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
+      "id": "6gipgrtgeabqsn6b5ghhdedts4@google.com:2027-08-30T09:00:00.000Z",
+      "uid": "6gipgrtgeabqsn6b5ghhdedts4@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2027-08-30",
+      "allDay": false,
+      "startAt": "2027-08-30T09:00:00.000Z",
+      "endAt": "2027-08-30T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:23.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
+    },
+    {
       "id": "b7u5s3vcahhtjl5ui3skjhs03g@google.com:2027-09-01T12:15:00.000Z",
       "uid": "b7u5s3vcahhtjl5ui3skjhs03g@google.com",
       "title": "美國-ADP非農就業人口 (月變動)",
@@ -5266,6 +5671,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:48:04.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "t4fnh3iegi3kco11u05qdp89l4@google.com:2027-09-09T12:15:00.000Z",
+      "uid": "t4fnh3iegi3kco11u05qdp89l4@google.com",
+      "title": "歐洲-主要再融資利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-09-09",
+      "allDay": false,
+      "startAt": "2027-09-09T12:15:00.000Z",
+      "endAt": "2027-09-09T12:45:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:06.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar"
     },
     {
       "id": "trgv7e134gkffh0hp9d6ffcoo4@google.com:2027-09-08T16:00:00.000Z",
@@ -5403,6 +5823,21 @@
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
     },
     {
+      "id": "tpornsodc4b4a2ug2r8t9ku94s@google.com:2027-09-22T03:00:00.000Z",
+      "uid": "tpornsodc4b4a2ug2r8t9ku94s@google.com",
+      "title": "日本-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-09-22",
+      "allDay": false,
+      "startAt": "2027-09-22T03:00:00.000Z",
+      "endAt": "2027-09-22T03:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:45.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "d69ggn3oe4gbab4ku8snmsnivg@google.com:2027-09-23T09:30:00.000Z",
       "uid": "d69ggn3oe4gbab4ku8snmsnivg@google.com",
       "title": "巴西-基準利率",
@@ -5431,6 +5866,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:48:09.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "1f70r3m4mn7vfhivg125pjfl6s@google.com:2027-09-29T09:00:00.000Z",
+      "uid": "1f70r3m4mn7vfhivg125pjfl6s@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2027-09-29",
+      "allDay": false,
+      "startAt": "2027-09-29T09:00:00.000Z",
+      "endAt": "2027-09-29T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:26.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
       "id": "3rb6oqn01ikpku5b401grp11to@google.com:2027-09-30T12:30:00.000Z",
@@ -5748,6 +6198,21 @@
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/25/pce-price?utm_medium=calendar"
     },
     {
+      "id": "j7k85pkpkalie1u9iloek89i0g@google.com:2027-10-28T12:15:00.000Z",
+      "uid": "j7k85pkpkalie1u9iloek89i0g@google.com",
+      "title": "歐洲-主要再融資利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-10-28",
+      "allDay": false,
+      "startAt": "2027-10-28T12:15:00.000Z",
+      "endAt": "2027-10-28T12:45:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:09.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "lgmt1ajl781d0crhrv11a01q1o@google.com:2027-10-28T09:30:00.000Z",
       "uid": "lgmt1ajl781d0crhrv11a01q1o@google.com",
       "title": "巴西-基準利率",
@@ -5761,6 +6226,36 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-19T19:40:23.000Z",
       "chartUrl": "https://www.macromicro.me/collections/5467/brazil/14660/brazil-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "r4dcagsu2dep8okntci2lgpo94@google.com:2027-10-28T09:00:00.000Z",
+      "uid": "r4dcagsu2dep8okntci2lgpo94@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2027-10-28",
+      "allDay": false,
+      "startAt": "2027-10-28T09:00:00.000Z",
+      "endAt": "2027-10-28T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:28.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
+    },
+    {
+      "id": "j99f3rmt073gebgf9nh414unmo@google.com:2027-10-29T03:00:00.000Z",
+      "uid": "j99f3rmt073gebgf9nh414unmo@google.com",
+      "title": "日本-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-10-29",
+      "allDay": false,
+      "startAt": "2027-10-29T03:00:00.000Z",
+      "endAt": "2027-10-29T03:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:42:48.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
     },
     {
       "id": "j7jo74i1fevv2q54446t9tjr1c@google.com:2027-11-03T12:15:00.000Z",
@@ -5928,6 +6423,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar"
     },
     {
+      "id": "2v1qmjtv9b0n5ih5304mk8tv18@google.com:2027-11-12T07:00:00.000Z",
+      "uid": "2v1qmjtv9b0n5ih5304mk8tv18@google.com",
+      "title": "英國-實質國內生產毛額[GDP] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar",
+      "date": "2027-11-12",
+      "allDay": false,
+      "startAt": "2027-11-12T07:00:00.000Z",
+      "endAt": "2027-11-12T07:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:43:06.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar"
+    },
+    {
       "id": "cl2pucgs0jqriifgo6ss5ehkm4@google.com:2027-11-12T13:30:00.000Z",
       "uid": "cl2pucgs0jqriifgo6ss5ehkm4@google.com",
       "title": "美國-生產者物價指數[PPI] (NSA,年增率)",
@@ -6046,6 +6556,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:45:17.000Z",
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
+    },
+    {
+      "id": "6k8mtqhifebkse5oqniuvc6m0o@google.com:2027-11-29T10:00:00.000Z",
+      "uid": "6k8mtqhifebkse5oqniuvc6m0o@google.com",
+      "title": "歐元區-經濟信心指數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "date": "2027-11-29",
+      "allDay": false,
+      "startAt": "2027-11-29T10:00:00.000Z",
+      "endAt": "2027-11-29T10:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-03T19:41:31.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
       "id": "ivn146es7f27ms59bvhhk9903o@google.com:2027-12-01T13:15:00.000Z",
