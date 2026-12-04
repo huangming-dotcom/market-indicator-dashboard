@@ -6,11 +6,11 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-03T22:00:44.605Z",
-  "lastSuccessAt": "2026-12-03T22:00:44.605Z",
+  "lastAttemptAt": "2026-12-04T08:41:04.382Z",
+  "lastSuccessAt": "2026-12-04T08:41:04.382Z",
   "status": "success",
   "message": null,
-  "rawHash": "38f803fdfb3be7a6d8b225cbab7d262ac4f6b4320778df0b48daacd63ef8c2eb",
+  "rawHash": "04817a9b019b5868dfeee343dd07cfd4fa3ab7197574355f66ec38315b31b468",
   "coverage": {
     "start": "2026-09-05",
     "end": "2027-12-05"
