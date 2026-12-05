@@ -6,16 +6,16 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-05T04:08:41.153Z",
-  "lastSuccessAt": "2026-12-05T04:08:41.153Z",
+  "lastAttemptAt": "2026-12-05T18:19:44.136Z",
+  "lastSuccessAt": "2026-12-05T18:19:44.136Z",
   "status": "success",
   "message": null,
-  "rawHash": "dd7432e829494e974bde07f69447d808d17f3de6172d230ef2f2d17da2eedbd8",
+  "rawHash": "f2bb7bd7ee63ad227845c5d7b4bbb00190f1ec9a4e7851475cc4801b3984061a",
   "coverage": {
-    "start": "2026-09-06",
-    "end": "2027-12-06"
+    "start": "2026-09-07",
+    "end": "2027-12-07"
   },
-  "sourceEventCount": 2706,
+  "sourceEventCount": 2705,
   "events": [
     {
       "id": "je6hkqhu6lcqnpm61f1h10i3ec@google.com:2026-09-08T03:00:00.000Z",
@@ -2056,21 +2056,6 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-18T19:39:28.000Z",
       "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
-    },
-    {
-      "id": "k78einug4soi7sh14tfqh8jrac@google.com:2026-12-02T15:30:00.000Z",
-      "uid": "k78einug4soi7sh14tfqh8jrac@google.com",
-      "title": "美國-原油庫存(週變動)",
-      "description": "市場預期: 1000.0k\n前值: 3288.0000k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
-      "date": "2026-12-02",
-      "allDay": false,
-      "startAt": "2026-12-02T15:30:00.000Z",
-      "endAt": "2026-12-02T16:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-12-04T19:39:57.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
       "id": "rcl4din5be18sgak4huqh68k1c@google.com:2026-12-02T13:15:00.000Z",
