@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:17:00.017Z",
+  "generatedAt": "2026-12-05T04:08:40.767Z",
   "observations": [
     {
       "metricId": "brent",
@@ -12048,6 +12048,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-07-08",
+      "value": 32.1359,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-07-08",
       "value": 113.31191739,
@@ -12645,6 +12665,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-07-09",
+      "value": 32.1092,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-07-09",
       "value": 104.83502597,
@@ -13204,6 +13244,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-07-10",
+      "value": 32.0972,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "wti",
@@ -13783,6 +13843,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-07-13",
+      "value": 32.0991,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -14382,6 +14462,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-07-14",
+      "value": 32.162,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-07-14",
       "value": 155.48656718,
@@ -14977,6 +15077,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-07-15",
+      "value": 32.1339,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -15576,6 +15696,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-07-16",
+      "value": 32.2109,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-07-16",
       "value": 103.74680186,
@@ -16153,6 +16293,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-07-17",
+      "value": 32.2643,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-07-17",
       "value": 182.44071063,
@@ -16728,6 +16888,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-07-20",
+      "value": 32.313,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -17327,6 +17507,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-07-21",
+      "value": 32.2759,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-07-21",
       "value": 100.50212116,
@@ -17922,6 +18122,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-07-22",
+      "value": 32.3254,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -18521,6 +18741,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-07-23",
+      "value": 32.3791,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-07-23",
       "value": 97.01104103,
@@ -19116,6 +19356,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-07-24",
+      "value": 32.299,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -19715,6 +19975,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-07-27",
+      "value": 32.3223,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-07-27",
       "value": 89.80078815,
@@ -20310,6 +20590,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-07-28",
+      "value": 32.302,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -20909,6 +21209,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-07-29",
+      "value": 32.3638,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-07-29",
       "value": 170.45019383,
@@ -21504,6 +21824,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-07-30",
+      "value": 32.3489,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -22103,6 +22443,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-07-31",
+      "value": 32.395,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-07-31",
       "value": 138.13496579,
@@ -22698,6 +23058,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-08-03",
+      "value": 32.2931,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -23297,6 +23677,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-08-04",
+      "value": 32.396,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-08-04",
       "value": 113.40636777,
@@ -23892,6 +24292,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-08-05",
+      "value": 32.3951,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -24491,6 +24911,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-08-06",
+      "value": 32.2648,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-08-06",
       "value": 106.50583944,
@@ -25086,6 +25526,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-08-07",
+      "value": 32.2068,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -25685,6 +26145,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-08-10",
+      "value": 32.2351,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-08-10",
       "value": 102.38975923,
@@ -26260,6 +26740,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-08-11",
+      "value": 32.2271,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -26859,6 +27359,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-08-12",
+      "value": 32.2091,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-08-12",
       "value": 99.72596202,
@@ -27454,6 +27974,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-08-13",
+      "value": 32.2023,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -28053,6 +28593,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-08-14",
+      "value": 32.1241,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-08-14",
       "value": 119.75502093,
@@ -28628,6 +29188,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-08-17",
+      "value": 31.9902,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -29227,6 +29807,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-08-18",
+      "value": 31.8503,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-08-18",
       "value": 103.33808272,
@@ -29822,6 +30422,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-08-19",
+      "value": 31.8819,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -30421,6 +31041,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-08-20",
+      "value": 31.8151,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-08-20",
       "value": 90.68926422,
@@ -31016,6 +31656,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-08-21",
+      "value": 31.8383,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -31615,6 +32275,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-08-24",
+      "value": 31.822,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-08-24",
       "value": 80.82548083,
@@ -32210,6 +32890,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-08-25",
+      "value": 31.812,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -32809,6 +33509,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-08-26",
+      "value": 31.8419,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-08-26",
       "value": 98.09666418,
@@ -33404,6 +34124,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-08-27",
+      "value": 31.8059,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -34003,6 +34743,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-08-28",
+      "value": 31.6609,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-08-28",
       "value": 110.93847809,
@@ -34544,6 +35304,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-08-31",
+      "value": 31.626,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -35143,6 +35923,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-09-01",
+      "value": 31.688,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-09-01",
       "value": 130.00849196,
@@ -35738,6 +36538,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-02",
+      "value": 31.675,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -36337,6 +37157,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-09-03",
+      "value": 31.7262,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-09-03",
       "value": 112.01667577,
@@ -36934,6 +37774,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-09-04",
+      "value": 31.6954,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-09-04",
       "value": 92.67046831,
@@ -37154,6 +38014,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-07",
+      "value": 31.621,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -37697,6 +38577,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-08",
+      "value": 31.5049,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -38296,6 +39196,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-09-09",
+      "value": 31.4992,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-09-09",
       "value": 92.5808022,
@@ -38891,6 +39811,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-10",
+      "value": 31.464,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -39490,6 +40430,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-09-11",
+      "value": 31.635,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-09-11",
       "value": 101.11607761,
@@ -40085,6 +41045,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-14",
+      "value": 31.6762,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -40684,6 +41664,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-09-15",
+      "value": 31.7176,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-09-15",
       "value": 82.28715551,
@@ -41279,6 +42279,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-16",
+      "value": 31.7734,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -41878,6 +42898,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-09-17",
+      "value": 31.8596,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-09-17",
       "value": 107.10347398,
@@ -42473,6 +43513,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-18",
+      "value": 31.8511,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -43169,6 +44229,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-09-21",
+      "value": 31.8091,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-09-21",
       "value": 104.78763517,
@@ -43861,6 +44941,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-22",
+      "value": 31.7384,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -44594,6 +45694,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-23",
+      "value": 31.6795,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -45368,6 +46488,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-09-24",
+      "value": 31.7895,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-09-24",
       "value": 86.2610951,
@@ -45907,6 +47047,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-25",
+      "value": 31.8062,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "wti",
@@ -46450,6 +47610,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-28",
+      "value": 31.7787,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "wti",
@@ -47419,6 +48599,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-29",
+      "value": 31.7822,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -48445,6 +49645,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-09-30",
+      "value": 31.85,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -49510,6 +50730,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-10-01",
+      "value": 31.8679,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -50614,6 +51854,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-10-02",
+      "value": 31.8868,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -51776,6 +53036,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-10-05",
+      "value": 31.8344,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -52960,6 +54240,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-10-06",
+      "value": 31.7514,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-10-06",
       "value": 108.8967753,
@@ -54140,6 +55440,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-10-07",
+      "value": 31.7769,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -55324,6 +56644,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-10-08",
+      "value": 31.8483,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-10-08",
       "value": 104.37288727,
@@ -55863,6 +57203,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-10-09",
+      "value": 31.9254,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "wti",
@@ -56899,6 +58259,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-10-12",
+      "value": 31.9161,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -58083,6 +59463,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-10-13",
+      "value": 31.9278,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-10-13",
       "value": 148.53895648,
@@ -59263,6 +60663,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-10-14",
+      "value": 32.105,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -60447,6 +61867,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-10-15",
+      "value": 32.1899,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-10-15",
       "value": 187.09108648,
@@ -61627,6 +63067,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-10-16",
+      "value": 32.3269,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -62811,6 +64271,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-10-19",
+      "value": 32.387,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-10-19",
       "value": 122.53221834,
@@ -63991,6 +65471,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-10-20",
+      "value": 32.4802,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -65175,6 +66675,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-10-21",
+      "value": 32.5776,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-10-21",
       "value": 105.65743301,
@@ -66357,6 +67877,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-10-22",
+      "value": 32.3659,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-10-22",
       "value": 119.99249506,
@@ -66918,6 +68458,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-10-23",
+      "value": 32.597,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "wti",
       "date": "2026-10-23",
       "value": 109.72,
@@ -67459,6 +69019,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-10-26",
+      "value": 32.5708,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "wti",
@@ -68623,6 +70203,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-10-27",
+      "value": 32.5348,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -69807,6 +71407,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-10-28",
+      "value": 32.4255,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-10-28",
       "value": 90.00687119,
@@ -70989,6 +72609,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-10-29",
+      "value": 32.3828,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-10-29",
       "value": 101.21315552,
@@ -72169,6 +73809,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-10-30",
+      "value": 32.5669,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -73371,6 +75031,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-11-02",
+      "value": 32.6064,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-11-02",
       "value": 104.22514115,
@@ -74549,6 +76229,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-11-03",
+      "value": 32.5851,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -75751,6 +77451,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-11-04",
+      "value": 32.733,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-11-04",
       "value": 156.0113657,
@@ -76949,6 +78669,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-11-05",
+      "value": 32.8212,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -78151,6 +79891,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-11-06",
+      "value": 33.1093,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-11-06",
       "value": 193.39729647,
@@ -79349,6 +81109,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-11-09",
+      "value": 32.7603,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -80551,6 +82331,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-11-10",
+      "value": 32.7886,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-11-10",
       "value": 128.27159729,
@@ -81641,6 +83441,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-11-11",
+      "value": 32.9538,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -82841,6 +84661,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-11-12",
+      "value": 32.8619,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -84211,6 +86051,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-11-13",
+      "value": 32.939,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-11-13",
       "value": 123.61786586,
@@ -85523,6 +87383,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-11-16",
+      "value": 32.8764,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "volume",
@@ -86839,6 +88719,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-11-17",
+      "value": 32.9629,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-11-17",
       "value": 146.61802735,
@@ -88117,6 +90017,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-11-18",
+      "value": 32.9108,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-11-18",
       "value": 135.60477251,
@@ -89359,6 +91279,26 @@
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-11-19",
+      "value": 32.9299,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "volume",
       "date": "2026-11-19",
       "value": 153.0104984,
@@ -90506,6 +92446,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "e5ec4b76815cd8903fabb18bbf7bc20f378243d87263d9a41009d21574bbe4e5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-11-20",
+      "value": 33.0263,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "usdtwdQuote",
@@ -91718,6 +93678,26 @@
       "rawHash": "d847fd72107a0b00dbaab53346cbba9bc53657e9685684e324b41b146e9c7868"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-11-23",
+      "value": 32.9546,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "usdtwdQuote",
       "date": "2026-11-23",
       "value": 32.904,
@@ -92851,6 +94831,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "0b96d1ba4dea37cb0c9d66d2279b70ce2bf9c0eb416a18917d4bb1c41e2fa3b5"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-11-24",
+      "value": 32.8485,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "usdtwdQuote",
@@ -94069,6 +96069,26 @@
       "rawHash": "74054b3cd2f41d1288c88e02084f30b420019ebfc9ceb7bcd09c369a71b63403"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-11-25",
+      "value": 32.921,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "usdtwdQuote",
       "date": "2026-11-25",
       "value": 32.98,
@@ -94956,6 +96976,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "a3f316d58947d33b187dc339fc0a8d5d301296bce0ee45bac84f182b0e602d1d"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-11-26",
+      "value": 33.189,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "usdtwdQuote",
@@ -95963,6 +98003,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "23e1fd2e450e17cd6cd069cf9901bb46e1c1b2bf85bf6b02dddefe100e73f741"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-11-27",
+      "value": 32.9179,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "usdtwdQuote",
@@ -97041,6 +99101,26 @@
       "rawHash": "d874247a3060203b32cc98c2f8f5e5ac0df37c90619d631b1230dfd27924b4ec"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-11-30",
+      "value": 32.9871,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "usdtwdQuote",
       "date": "2026-11-30",
       "value": 32.941,
@@ -97884,6 +99964,26 @@
       "rawHash": "403a34019d04885b744426fb56a11829f4775eb951225d30933f87d84b4bec76"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-12-01",
+      "value": 32.8729,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "usdtwdQuote",
       "date": "2026-12-01",
       "value": 32.898,
@@ -98712,6 +100812,26 @@
       "sessionStatus": "close",
       "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
       "rawHash": "f6dec1def5609295e1be8dcda99aec2617d9ee0d362435c67ba61d28d43ad818"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-12-02",
+      "value": 32.901,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
     },
     {
       "metricId": "usdtwdQuote",
@@ -99566,6 +101686,26 @@
       "rawHash": "542a6868ac1aaf2053eec4bc2f036cfe8a8e7df688ad3b722120defeaa3ef9bf"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-12-03",
+      "value": 32.9627,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "usdtwdQuote",
       "date": "2026-12-03",
       "value": 32.959,
@@ -99811,6 +101951,33 @@
       }
     },
     {
+      "metricId": "brentFutures",
+      "date": "2026-12-04",
+      "value": 88.6,
+      "status": "verified",
+      "source": {
+        "name": "Google Finance · BZW00:NYMEX",
+        "url": "https://www.google.com/finance/quote/BZW00:NYMEX"
+      },
+      "retrievedAt": "2026-12-05T04:08:09.157Z",
+      "publishedAt": null,
+      "unit": "USD／桶",
+      "market": "US-FUTURES",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-05T04:08:09.157Z",
+      "method": "market-data-api",
+      "sessionStatus": "snapshot",
+      "evidence": "Google Finance 主報價與嵌入資料核對；最新／延遲期貨報價快照，非現貨、非官方結算；1D 依來源比較基準，不代表前一筆保存快照",
+      "rawHash": "f710a5c1501649bae5345c1705886d389cae264db629ad56ab2c159e7c669f20",
+      "quote": {
+        "symbol": "BZW00:NYMEX",
+        "quotedAt": "2026-12-04T22:15:01.000Z",
+        "referencePrice": 90.27,
+        "change": -1.67,
+        "changePct": -1.85
+      }
+    },
+    {
       "metricId": "dealer",
       "date": "2026-12-04",
       "value": -49.21278086,
@@ -99942,6 +102109,31 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-12-04",
+      "value": 39.8285714285714,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.819Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-05T04:08:08.819Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "97414976f8145d83798d60c4d553eb6f7199c63923bb0a7318ffd29d51945524",
+      "sentiment": {
+        "rating": "fear",
+        "updatedAt": "2026-12-04T23:59:54.000Z",
+        "previousClose": 47.1142857142857
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-12-04",
       "value": -412.18359239,
@@ -99977,6 +102169,26 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "738dc7c6cf1ff472c095355cd6d69293ae0faed28bf7c77cff817aac6709f5bd"
+    },
+    {
+      "metricId": "futures",
+      "date": "2026-12-04",
+      "value": -103586,
+      "status": "verified",
+      "source": {
+        "name": "臺灣期貨交易所",
+        "url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.735Z",
+      "publishedAt": null,
+      "unit": "口",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-05T04:08:08.735Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "臺股期貨（TX）外資及陸資；未平倉多方減空方，不含交易量多空淨額",
+      "rawHash": "89a6f98f205448a14b0b5ec14cddfb1124fbf02a285ff6be1ab9986b608ed789"
     },
     {
       "metricId": "kospi",
@@ -100020,6 +102232,26 @@
       "rawHash": "8e06dab08fa3110c9984183fa34c4028531b8120baca21ba0239db41e13cd683"
     },
     {
+      "metricId": "kospi",
+      "date": "2026-12-04",
+      "value": 5241.55,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^KS11",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.454Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "KR",
+      "timezone": "Asia/Seoul",
+      "vintage": "2026-12-05T04:08:08.454Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "94a35279786b417ba7abc362cf906cae11000d9bd3128b2e1144fc74d53ff2f6"
+    },
+    {
       "metricId": "marginOtc",
       "date": "2026-12-04",
       "value": 1336.33,
@@ -100057,6 +102289,26 @@
       "vintage": "2026-12-04T18:16:31.096Z",
       "method": "official-api",
       "rawHash": "3bbb98306915c3979f2afd487c10fa4b2acf8540f8d0626b5e20b167968362f8"
+    },
+    {
+      "metricId": "nasdaq",
+      "date": "2026-12-04",
+      "value": 24186.78,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^IXIC",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.449Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-05T04:08:08.449Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "b293ebe829bd8a9f7ddfb6358757d2e63ac3b5ff0de6bde5bea79412229775c2"
     },
     {
       "metricId": "nikkei",
@@ -100098,6 +102350,66 @@
       "sessionStatus": "close",
       "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
       "rawHash": "28679d99bdc9f358f215065e3a5e86c9301856776c70246af53d45990c03af2f"
+    },
+    {
+      "metricId": "nikkei",
+      "date": "2026-12-04",
+      "value": 59944.73,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^N225",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.450Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "JP",
+      "timezone": "Asia/Tokyo",
+      "vintage": "2026-12-05T04:08:08.450Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "0cdbe39aeaa434df5f7df7e38ce013bb4d4c5b7f321eed554f05a5b4487b64f1"
+    },
+    {
+      "metricId": "sox",
+      "date": "2026-12-04",
+      "value": 9362.48,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^SOX",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.441Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-05T04:08:08.441Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "3edcb6c46da844d2c872f2c6d016725f4275a3edfe0d10ea557ff38e8f158a4a"
+    },
+    {
+      "metricId": "sp500",
+      "date": "2026-12-04",
+      "value": 7297.07,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^GSPC",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.446Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-05T04:08:08.446Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "81e7eb69c4073dade362ff65479a9c66aaf0121b0593395d805b5ab9434b1125"
     },
     {
       "metricId": "taiex",
@@ -100209,6 +102521,26 @@
       "rawHash": "ae6f39c3935a14228fe3abf639f3b2bf4bcdad1040ae45224a0a537a9ddb3292"
     },
     {
+      "metricId": "usdtwd",
+      "date": "2026-12-04",
+      "value": 32.918,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1783382400&period2=1796601600&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.518Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.518Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "bd7ebd4024a85a9bd82d21cab2287946ffb3cc0072538938bfb06b0224d13329"
+    },
+    {
       "metricId": "usdtwdQuote",
       "date": "2026-12-04",
       "value": 33.017,
@@ -100287,6 +102619,33 @@
         "referencePrice": 32.917,
         "change": 0.119,
         "changePct": 0.3615
+      }
+    },
+    {
+      "metricId": "usdtwdQuote",
+      "date": "2026-12-04",
+      "value": 33.039,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · USD/TWD 主報價",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/USDTWD%3DX?range=5d&interval=1d"
+      },
+      "retrievedAt": "2026-12-05T04:08:08.773Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-05T04:08:08.773Z",
+      "method": "market-data-api",
+      "sessionStatus": "snapshot",
+      "evidence": "採 regularMarketPrice／regularMarketTime／regularMarketChangePercent；漲跌採同源 regularMarketChange 或與主報價相符的 fulldayChange；比較基準由主報價減同源漲跌計算。不使用日線 close 或依查詢範圍改變的 chartPreviousClose。非台北外匯收盤。",
+      "rawHash": "d8430cd32842f9faaf78bbe9c5b5a2831be9d9d9de3e2d43e61ae509fb06044a",
+      "quote": {
+        "symbol": "USDTWD=X",
+        "quotedAt": "2026-12-04T22:29:29.000Z",
+        "referencePrice": 32.917,
+        "change": 0.122,
+        "changePct": 0.3706
       }
     },
     {
@@ -100378,6 +102737,33 @@
         "change": -1.47,
         "changePct": -1.74
       }
+    },
+    {
+      "metricId": "wtiFutures",
+      "date": "2026-12-04",
+      "value": 83.07,
+      "status": "verified",
+      "source": {
+        "name": "Google Finance · CLW00:NYMEX",
+        "url": "https://www.google.com/finance/quote/CLW00:NYMEX"
+      },
+      "retrievedAt": "2026-12-05T04:08:09.289Z",
+      "publishedAt": null,
+      "unit": "USD／桶",
+      "market": "US-FUTURES",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-05T04:08:09.289Z",
+      "method": "market-data-api",
+      "sessionStatus": "snapshot",
+      "evidence": "Google Finance 主報價與嵌入資料核對；最新／延遲期貨報價快照，非現貨、非官方結算；1D 依來源比較基準，不代表前一筆保存快照",
+      "rawHash": "d7f2cbfaf440f9af9b4392e61c14116a8d4611f694d82ebe68a937ecd105d1f1",
+      "quote": {
+        "symbol": "CLW00:NYMEX",
+        "quotedAt": "2026-12-04T22:15:01.000Z",
+        "referencePrice": 84.36,
+        "change": -1.29,
+        "changePct": -1.53
+      }
     }
   ],
   "events": [],
@@ -100393,7 +102779,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
       },
       "publishedAt": "2026-11-18T19:00:00.000Z",
-      "retrievedAt": "2026-12-04T18:16:59.131Z",
+      "retrievedAt": "2026-12-05T04:08:40.048Z",
       "confidence": "official"
     },
     {
@@ -100423,7 +102809,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
       },
       "publishedAt": "2026-11-12T17:45:00.000Z",
-      "retrievedAt": "2026-12-04T18:16:59.131Z",
+      "retrievedAt": "2026-12-05T04:08:40.048Z",
       "confidence": "official"
     },
     {
@@ -100437,7 +102823,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
       },
       "publishedAt": "2026-10-28T18:00:00.000Z",
-      "retrievedAt": "2026-12-04T18:16:59.131Z",
+      "retrievedAt": "2026-12-05T04:08:40.048Z",
       "confidence": "official"
     },
     {
@@ -100451,7 +102837,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm"
       },
       "publishedAt": "2026-10-07T18:00:00.000Z",
-      "retrievedAt": "2026-12-04T18:16:59.131Z",
+      "retrievedAt": "2026-12-05T04:08:40.048Z",
       "confidence": "official"
     },
     {
@@ -100465,7 +102851,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
       },
       "publishedAt": "2026-09-16T18:00:00.000Z",
-      "retrievedAt": "2026-12-04T18:16:59.131Z",
+      "retrievedAt": "2026-12-05T04:08:40.048Z",
       "confidence": "official"
     },
     {
@@ -100479,7 +102865,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm"
       },
       "publishedAt": "2026-09-16T18:00:00.000Z",
-      "retrievedAt": "2026-12-04T18:16:59.131Z",
+      "retrievedAt": "2026-12-05T04:08:40.048Z",
       "confidence": "official"
     },
     {
@@ -100493,7 +102879,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm"
       },
       "publishedAt": "2026-08-19T18:00:00.000Z",
-      "retrievedAt": "2026-12-04T18:16:59.131Z",
+      "retrievedAt": "2026-12-05T04:08:40.048Z",
       "confidence": "official"
     },
     {
@@ -100507,7 +102893,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm"
       },
       "publishedAt": "2026-07-29T18:00:00.000Z",
-      "retrievedAt": "2026-12-04T18:16:59.131Z",
+      "retrievedAt": "2026-12-05T04:08:40.048Z",
       "confidence": "official"
     },
     {
@@ -100521,7 +102907,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm"
       },
       "publishedAt": "2026-07-08T18:00:00.000Z",
-      "retrievedAt": "2026-12-04T18:16:59.131Z",
+      "retrievedAt": "2026-12-05T04:08:40.048Z",
       "confidence": "official"
     },
     {
@@ -100535,7 +102921,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm"
       },
       "publishedAt": "2026-06-17T18:00:00.000Z",
-      "retrievedAt": "2026-12-04T18:16:59.131Z",
+      "retrievedAt": "2026-12-05T04:08:40.048Z",
       "confidence": "official"
     },
     {
@@ -106265,6 +108651,156 @@
         },
         {
           "name": "Google 期貨報價 brentFutures",
+          "status": "success",
+          "count": 1
+        },
+        {
+          "name": "TPEX 外資買賣超",
+          "status": "success",
+          "count": 6
+        },
+        {
+          "name": "TPEX 股票市場廣度",
+          "status": "success",
+          "count": 12
+        },
+        {
+          "name": "TPEX 儀表板融資與指數",
+          "status": "success",
+          "count": 84
+        },
+        {
+          "name": "CME FedWatch 精確快照",
+          "status": "failed",
+          "count": 0,
+          "message": "精確機率尚未串接：需官方完整快照。政策報導與 FOMC 公告已另列，不補估百分比。"
+        },
+        {
+          "name": "Fed 官方 FOMC 公告",
+          "status": "success",
+          "count": 10
+        },
+        {
+          "name": "每日雷達核對補充",
+          "status": "success",
+          "count": 0
+        },
+        {
+          "name": "Reuters 政策補充 2026-11-18",
+          "status": "failed",
+          "count": 0,
+          "message": "政策補充報導原文核對失敗"
+        }
+      ]
+    },
+    {
+      "id": "f267247a-707f-4a6a-93a2-988a9ca40ab5",
+      "startedAt": "2026-12-05T04:08:03.166Z",
+      "finishedAt": "2026-12-05T04:08:40.767Z",
+      "status": "partial",
+      "providers": [
+        {
+          "name": "Treasury",
+          "status": "success",
+          "count": 309
+        },
+        {
+          "name": "FRED DEXTAUS",
+          "status": "success",
+          "count": 96
+        },
+        {
+          "name": "FRED DCOILWTICO",
+          "status": "success",
+          "count": 103
+        },
+        {
+          "name": "FRED DCOILBRENTEU",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "FRED SP500",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "FRED NASDAQCOM",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "TWSE 月成交",
+          "status": "success",
+          "count": 306
+        },
+        {
+          "name": "TWSE flow",
+          "status": "success",
+          "count": 18
+        },
+        {
+          "name": "TWSE breadth",
+          "status": "success",
+          "count": 12
+        },
+        {
+          "name": "TWSE margin",
+          "status": "success",
+          "count": 6
+        },
+        {
+          "name": "Yahoo 收盤 sox",
+          "status": "success",
+          "count": 106
+        },
+        {
+          "name": "Yahoo 收盤 sp500",
+          "status": "success",
+          "count": 106
+        },
+        {
+          "name": "Yahoo 收盤 nasdaq",
+          "status": "success",
+          "count": 106
+        },
+        {
+          "name": "Yahoo 收盤 nikkei",
+          "status": "success",
+          "count": 100
+        },
+        {
+          "name": "Yahoo 收盤 kospi",
+          "status": "success",
+          "count": 102
+        },
+        {
+          "name": "Yahoo 收盤 usdtwd",
+          "status": "success",
+          "count": 108
+        },
+        {
+          "name": "TAIFEX TX 外資未平倉",
+          "status": "success",
+          "count": 1
+        },
+        {
+          "name": "Yahoo USD/TWD 主報價",
+          "status": "success",
+          "count": 1
+        },
+        {
+          "name": "CNN Fear & Greed Index",
+          "status": "success",
+          "count": 107
+        },
+        {
+          "name": "Google 期貨報價 brentFutures",
+          "status": "success",
+          "count": 1
+        },
+        {
+          "name": "Google 期貨報價 wtiFutures",
           "status": "success",
           "count": 1
         },
