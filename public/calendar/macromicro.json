@@ -6,47 +6,17 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-08T08:03:59.809Z",
-  "lastSuccessAt": "2026-12-08T08:03:59.809Z",
+  "lastAttemptAt": "2026-12-08T21:31:19.545Z",
+  "lastSuccessAt": "2026-12-08T21:31:19.545Z",
   "status": "success",
   "message": null,
-  "rawHash": "5918c0d0e05b0624a0f01b7938cd6bc86f4410d6e85e661f61da3b2603154b95",
+  "rawHash": "1158d7da48db65d47d102bdd6fb3789ec9bfe4a09bc750341b917b0cd72a5e21",
   "coverage": {
-    "start": "2026-09-09",
-    "end": "2027-12-09"
+    "start": "2026-09-10",
+    "end": "2027-12-10"
   },
-  "sourceEventCount": 2797,
+  "sourceEventCount": 2892,
   "events": [
-    {
-      "id": "l84vrlnadjhi9j48innhobhgnk@google.com:2026-09-09T01:30:00.000Z",
-      "uid": "l84vrlnadjhi9j48innhobhgnk@google.com",
-      "title": "中國-消費者物價指數[CPI] (年增率)",
-      "description": "市場預期: 0.80%\n前值:  0.50%\nMM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
-      "date": "2026-09-09",
-      "allDay": false,
-      "startAt": "2026-09-09T01:30:00.000Z",
-      "endAt": "2026-09-09T02:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-08T19:39:50.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
-    },
-    {
-      "id": "r3u087p4o5rbb7tq99khk9obs8@google.com:2026-09-09T08:00:00.000Z",
-      "uid": "r3u087p4o5rbb7tq99khk9obs8@google.com",
-      "title": "台灣-出口值(年增率)",
-      "description": "前值:  32.86%\nMM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
-      "date": "2026-09-09",
-      "allDay": false,
-      "startAt": "2026-09-09T08:00:00.000Z",
-      "endAt": "2026-09-09T08:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-08-26T19:39:23.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
-    },
     {
       "id": "0r12tfinoks6rppttprnso33ts@google.com:2026-09-10T12:15:00.000Z",
       "uid": "0r12tfinoks6rppttprnso33ts@google.com",
@@ -211,6 +181,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-05-22T19:41:39.000Z",
       "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
+    },
+    {
+      "id": "5hk5lmn8mgicrnltc14fd7hibg@google.com:2026-09-16T06:00:00.000Z",
+      "uid": "5hk5lmn8mgicrnltc14fd7hibg@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2026-09-16",
+      "allDay": false,
+      "startAt": "2026-09-16T06:00:00.000Z",
+      "endAt": "2026-09-16T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:39.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
     },
     {
       "id": "jnqog0aqtpcl231fdrhcpim4ds@google.com:2026-09-16T12:30:00.000Z",
@@ -391,6 +376,51 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-09-23T19:39:28.000Z",
       "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
+    },
+    {
+      "id": "3423ql348fn5776jjv0kn3ocl0@google.com:2026-09-23T08:00:00.000Z",
+      "uid": "3423ql348fn5776jjv0kn3ocl0@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2026-09-23",
+      "allDay": false,
+      "startAt": "2026-09-23T08:00:00.000Z",
+      "endAt": "2026-09-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:47.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "5scpelodtoq71d3hd4t2stev3c@google.com:2026-09-23T08:00:00.000Z",
+      "uid": "5scpelodtoq71d3hd4t2stev3c@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2026-09-23",
+      "allDay": false,
+      "startAt": "2026-09-23T08:00:00.000Z",
+      "endAt": "2026-09-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:45:50.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "ec7megqs0kgabfvb0j6nvborh8@google.com:2026-09-23T07:30:00.000Z",
+      "uid": "ec7megqs0kgabfvb0j6nvborh8@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2026-09-23",
+      "allDay": false,
+      "startAt": "2026-09-23T07:30:00.000Z",
+      "endAt": "2026-09-23T08:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:43.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
     },
     {
       "id": "gthaptuga69lv4oi9j5eotup7k@google.com:2026-09-23T08:00:00.000Z",
@@ -1023,6 +1053,21 @@
       "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
     },
     {
+      "id": "3nng6ga8iep4o44vsj9uhqt4qc@google.com:2026-10-21T06:00:00.000Z",
+      "uid": "3nng6ga8iep4o44vsj9uhqt4qc@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2026-10-21",
+      "allDay": false,
+      "startAt": "2026-10-21T06:00:00.000Z",
+      "endAt": "2026-10-21T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:41.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
       "id": "fhc0mipnhuvoqia3dtgb3g9ams@google.com:2026-10-21T06:00:00.000Z",
       "uid": "fhc0mipnhuvoqia3dtgb3g9ams@google.com",
       "title": "英國-消費者物價指數[CPI] (年增率)",
@@ -1098,6 +1143,36 @@
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
     },
     {
+      "id": "5ims479kl76bbjmdaf14oeavc4@google.com:2026-10-23T08:00:00.000Z",
+      "uid": "5ims479kl76bbjmdaf14oeavc4@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2026-10-23",
+      "allDay": false,
+      "startAt": "2026-10-23T08:00:00.000Z",
+      "endAt": "2026-10-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:45:53.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "emodel0qqsasuu07bumomkg4uo@google.com:2026-10-23T08:00:00.000Z",
+      "uid": "emodel0qqsasuu07bumomkg4uo@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2026-10-23",
+      "allDay": false,
+      "startAt": "2026-10-23T08:00:00.000Z",
+      "endAt": "2026-10-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:50.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
       "id": "gjsee7dloa38j7ner15udrvp1k@google.com:2026-10-23T00:30:00.000Z",
       "uid": "gjsee7dloa38j7ner15udrvp1k@google.com",
       "title": "日本-製造業採購經理人指數[PMI]",
@@ -1141,6 +1216,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-07T19:41:50.000Z",
       "chartUrl": "https://www.macromicro.me/collections/49/jp-price-relative/681/jp-cpi?utm_medium=calendar"
+    },
+    {
+      "id": "r8ker6s9vrkefo08050auqjlv8@google.com:2026-10-23T07:30:00.000Z",
+      "uid": "r8ker6s9vrkefo08050auqjlv8@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2026-10-23",
+      "allDay": false,
+      "startAt": "2026-10-23T07:30:00.000Z",
+      "endAt": "2026-10-23T08:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:46.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
     },
     {
       "id": "opadlnn875p4ihm2jcr0s9tjuo@google.com:2026-10-26T23:00:00.000Z",
@@ -1351,6 +1441,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-10-23T19:39:29.000Z",
       "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "k0vsc7kgpv9giijfkcd1ma0h5c@google.com:2026-10-30T10:00:00.000Z",
+      "uid": "k0vsc7kgpv9giijfkcd1ma0h5c@google.com",
+      "title": "歐元區-實質國內生產毛額[GDP] (年增率)",
+      "description": "前值: 1.3000%\nMM圖表連結: https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar",
+      "date": "2026-10-30",
+      "allDay": false,
+      "startAt": "2026-10-30T10:00:00.000Z",
+      "endAt": "2026-10-30T10:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:45:10.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar"
     },
     {
       "id": "kr0em4sdjso3mhgoom1e7hrn50@google.com:2026-10-30T03:00:00.000Z",
@@ -1818,6 +1923,21 @@
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
     },
     {
+      "id": "480mmb3dmbeqg0256ioejh8ip0@google.com:2026-11-18T07:00:00.000Z",
+      "uid": "480mmb3dmbeqg0256ioejh8ip0@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2026-11-18",
+      "allDay": false,
+      "startAt": "2026-11-18T07:00:00.000Z",
+      "endAt": "2026-11-18T07:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:44.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
       "id": "vluro07h0u13ekv8gigkj9qo54@google.com:2026-11-18T07:00:00.000Z",
       "uid": "vluro07h0u13ekv8gigkj9qo54@google.com",
       "title": "英國-消費者物價指數[CPI] (年增率)",
@@ -1923,6 +2043,21 @@
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
     },
     {
+      "id": "c9o24sd8hld0gsr1avg0ttl284@google.com:2026-11-23T08:30:00.000Z",
+      "uid": "c9o24sd8hld0gsr1avg0ttl284@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "前值: 55.1000\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2026-11-23",
+      "allDay": false,
+      "startAt": "2026-11-23T08:30:00.000Z",
+      "endAt": "2026-11-23T09:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:39:08.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
+    },
+    {
       "id": "hvf5318c64obj5rsn3cak03ih4@google.com:2026-11-23T09:00:00.000Z",
       "uid": "hvf5318c64obj5rsn3cak03ih4@google.com",
       "title": "歐元區-製造業採購經理人指數[PMI]",
@@ -1935,6 +2070,36 @@
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
       "updatedAt": "2026-11-23T19:39:25.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "l29qrbcg1tvkngv300odvhhkh4@google.com:2026-11-23T09:00:00.000Z",
+      "uid": "l29qrbcg1tvkngv300odvhhkh4@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "前值:  53.0\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2026-11-23",
+      "allDay": false,
+      "startAt": "2026-11-23T09:00:00.000Z",
+      "endAt": "2026-11-23T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:39:13.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "s7moq29m3v1qc92h4igb2t9g3g@google.com:2026-11-23T09:00:00.000Z",
+      "uid": "s7moq29m3v1qc92h4igb2t9g3g@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "前值: 51.4000\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2026-11-23",
+      "allDay": false,
+      "startAt": "2026-11-23T09:00:00.000Z",
+      "endAt": "2026-11-23T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:39:17.000Z",
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
@@ -2301,7 +2466,7 @@
       "id": "50rdc2cedh5ggtnkgphsf7mbv4@google.com:2026-12-08T03:00:00.000Z",
       "uid": "50rdc2cedh5ggtnkgphsf7mbv4@google.com",
       "title": "中國-出口總值(美元計,年增率)",
-      "description": "前值:  35.20%\nMM圖表連結: https://www.macromicro.me/collections/27/cn-trade-finance-relative/279/cn-china-trade-export-growth-rate?utm_medium=calendar",
+      "description": "市場預期: 30.50%\n前值:  35.20%\nMM圖表連結: https://www.macromicro.me/collections/27/cn-trade-finance-relative/279/cn-china-trade-export-growth-rate?utm_medium=calendar",
       "date": "2026-12-08",
       "allDay": false,
       "startAt": "2026-12-08T03:00:00.000Z",
@@ -2309,7 +2474,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-24T19:39:34.000Z",
+      "updatedAt": "2026-12-08T19:39:43.000Z",
       "chartUrl": "https://www.macromicro.me/collections/27/cn-trade-finance-relative/279/cn-china-trade-export-growth-rate?utm_medium=calendar"
     },
     {
@@ -2643,8 +2808,8 @@
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
     },
     {
-      "id": "c9o24sd8hld0gsr1avg0ttl284@google.com:2026-12-16T08:30:00.000Z",
-      "uid": "c9o24sd8hld0gsr1avg0ttl284@google.com",
+      "id": "b3lju1olkku2pbiqul54b9hulc@google.com:2026-12-16T08:30:00.000Z",
+      "uid": "b3lju1olkku2pbiqul54b9hulc@google.com",
       "title": "德國-製造業採購經理人指數[PMI]",
       "description": "前值:  55.1\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
       "date": "2026-12-16",
@@ -2654,12 +2819,12 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-03T19:39:20.000Z",
+      "updatedAt": "2026-12-08T19:47:48.000Z",
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
     },
     {
-      "id": "l29qrbcg1tvkngv300odvhhkh4@google.com:2026-12-16T09:00:00.000Z",
-      "uid": "l29qrbcg1tvkngv300odvhhkh4@google.com",
+      "id": "imt6pev41tqsvhde98509dornc@google.com:2026-12-16T09:00:00.000Z",
+      "uid": "imt6pev41tqsvhde98509dornc@google.com",
       "title": "歐元區-製造業採購經理人指數[PMI]",
       "description": "前值:  53.0\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
       "date": "2026-12-16",
@@ -2669,12 +2834,12 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-03T19:39:24.000Z",
+      "updatedAt": "2026-12-08T19:46:53.000Z",
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
-      "id": "s7moq29m3v1qc92h4igb2t9g3g@google.com:2026-12-16T09:00:00.000Z",
-      "uid": "s7moq29m3v1qc92h4igb2t9g3g@google.com",
+      "id": "n9og1to1fnjk8lqus12pe2ppag@google.com:2026-12-16T09:00:00.000Z",
+      "uid": "n9og1to1fnjk8lqus12pe2ppag@google.com",
       "title": "歐元區-服務業採購經理人指數[NMI]",
       "description": "前值:  51.4\nMM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
       "date": "2026-12-16",
@@ -2684,7 +2849,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-03T19:39:27.000Z",
+      "updatedAt": "2026-12-08T19:45:55.000Z",
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
@@ -2811,7 +2976,7 @@
       "id": "h2tmebe8d551cutv0lpqv3f0gs@google.com:2026-12-22T08:00:00.000Z",
       "uid": "h2tmebe8d551cutv0lpqv3f0gs@google.com",
       "title": "台灣-外銷訂單(年增率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "description": "前值: 78.30%\nMM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
       "date": "2026-12-22",
       "allDay": false,
       "startAt": "2026-12-22T08:00:00.000Z",
@@ -2819,7 +2984,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-10-20T19:39:34.000Z",
+      "updatedAt": "2026-12-08T19:39:21.000Z",
       "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
     },
     {
@@ -3318,6 +3483,36 @@
       "chartUrl": "https://www.macromicro.me/collections/49/jp-price-relative/681/jp-cpi?utm_medium=calendar"
     },
     {
+      "id": "9r586m88mg69glc9bs8qvp4g9c@google.com:2027-01-22T09:00:00.000Z",
+      "uid": "9r586m88mg69glc9bs8qvp4g9c@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-01-22",
+      "allDay": false,
+      "startAt": "2027-01-22T09:00:00.000Z",
+      "endAt": "2027-01-22T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:45:58.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "bqpf1dl98kvt4u6jafipum44c0@google.com:2027-01-22T08:30:00.000Z",
+      "uid": "bqpf1dl98kvt4u6jafipum44c0@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2027-01-22",
+      "allDay": false,
+      "startAt": "2027-01-22T08:30:00.000Z",
+      "endAt": "2027-01-22T09:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:51.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
+    },
+    {
       "id": "f8lnoskjd3svldafcbqa94mnf8@google.com:2027-01-22T00:30:00.000Z",
       "uid": "f8lnoskjd3svldafcbqa94mnf8@google.com",
       "title": "日本-製造業採購經理人指數[PMI]",
@@ -3331,6 +3526,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-07T19:43:03.000Z",
       "chartUrl": "https://www.macromicro.me/collections/58/jp-manufacturing-service/797/jp-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "kqd9inv12jmvmimfnhvqnik6h0@google.com:2027-01-22T09:00:00.000Z",
+      "uid": "kqd9inv12jmvmimfnhvqnik6h0@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-01-22",
+      "allDay": false,
+      "startAt": "2027-01-22T09:00:00.000Z",
+      "endAt": "2027-01-22T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:55.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
       "id": "ovb7ulschgofg4c1sqi756m24s@google.com:2027-01-22T03:00:00.000Z",
@@ -3481,6 +3691,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:44:56.000Z",
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
+    },
+    {
+      "id": "1m8u35jahhka2dm6l76r0jc7lk@google.com:2027-01-29T10:00:00.000Z",
+      "uid": "1m8u35jahhka2dm6l76r0jc7lk@google.com",
+      "title": "歐元區-實質國內生產毛額[GDP] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar",
+      "date": "2027-01-29",
+      "allDay": false,
+      "startAt": "2027-01-29T10:00:00.000Z",
+      "endAt": "2027-01-29T10:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:45:20.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar"
     },
     {
       "id": "ot49uleo6vts6scoq48op6fsd0@google.com:2027-02-01T15:00:00.000Z",
@@ -3798,6 +4023,21 @@
       "chartUrl": "https://www.macromicro.me/collections/47/jp-gdp-relative/648/jp-real-gdp?utm_medium=calendar"
     },
     {
+      "id": "6bm6unjl8fademovo6nr19a2u0@google.com:2027-02-17T07:00:00.000Z",
+      "uid": "6bm6unjl8fademovo6nr19a2u0@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2027-02-17",
+      "allDay": false,
+      "startAt": "2027-02-17T07:00:00.000Z",
+      "endAt": "2027-02-17T07:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:46.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
       "id": "6fpb7nh0buh7qufao89tpv0icg@google.com:2027-02-17T13:30:00.000Z",
       "uid": "6fpb7nh0buh7qufao89tpv0icg@google.com",
       "title": "美國-零售銷售(年增率)",
@@ -3843,6 +4083,21 @@
       "chartUrl": "https://www.macromicro.me/collections/9/us-market-relative/48/target-rate?utm_medium=calendar"
     },
     {
+      "id": "0m4k1n214k567m3tp7738m92k0@google.com:2027-02-19T08:30:00.000Z",
+      "uid": "0m4k1n214k567m3tp7738m92k0@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2027-02-19",
+      "allDay": false,
+      "startAt": "2027-02-19T08:30:00.000Z",
+      "endAt": "2027-02-19T09:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:53.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
+    },
+    {
       "id": "af2g05fr2tm5hru91tibs9v5jk@google.com:2027-02-19T00:30:00.000Z",
       "uid": "af2g05fr2tm5hru91tibs9v5jk@google.com",
       "title": "日本-製造業採購經理人指數[PMI]",
@@ -3856,6 +4111,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-07T19:43:06.000Z",
       "chartUrl": "https://www.macromicro.me/collections/58/jp-manufacturing-service/797/jp-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "ep777tqlf59fgcu9o2eobnlrfo@google.com:2027-02-19T09:00:00.000Z",
+      "uid": "ep777tqlf59fgcu9o2eobnlrfo@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-02-19",
+      "allDay": false,
+      "startAt": "2027-02-19T09:00:00.000Z",
+      "endAt": "2027-02-19T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:57.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
       "id": "pasf5tuhg6esqknmnmfo35701g@google.com:2027-02-18T17:00:00.000Z",
@@ -3886,6 +4156,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-07T19:41:59.000Z",
       "chartUrl": "https://www.macromicro.me/collections/49/jp-price-relative/681/jp-cpi?utm_medium=calendar"
+    },
+    {
+      "id": "vn0sq9c5h37h55kpd0gg6kicm0@google.com:2027-02-19T09:00:00.000Z",
+      "uid": "vn0sq9c5h37h55kpd0gg6kicm0@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-02-19",
+      "allDay": false,
+      "startAt": "2027-02-19T09:00:00.000Z",
+      "endAt": "2027-02-19T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:02.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
       "id": "gruvoqi3hb06a919us8e8n3v38@google.com:2027-02-24T15:30:00.000Z",
@@ -4353,6 +4638,21 @@
       "chartUrl": "https://www.macromicro.me/collections/49/jp-price-relative/681/jp-cpi?utm_medium=calendar"
     },
     {
+      "id": "0tsulsrchlfrimd8oeusqtk8e0@google.com:2027-03-22T09:00:00.000Z",
+      "uid": "0tsulsrchlfrimd8oeusqtk8e0@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-03-22",
+      "allDay": false,
+      "startAt": "2027-03-22T09:00:00.000Z",
+      "endAt": "2027-03-22T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:00.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
       "id": "6tj49c5qbjr00bjmiqeqhiognc@google.com:2027-03-22T00:30:00.000Z",
       "uid": "6tj49c5qbjr00bjmiqeqhiognc@google.com",
       "title": "日本-製造業採購經理人指數[PMI]",
@@ -4366,6 +4666,36 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-07T19:43:08.000Z",
       "chartUrl": "https://www.macromicro.me/collections/58/jp-manufacturing-service/797/jp-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "7oi1l8oqcng2cfnkbt5brbmjl8@google.com:2027-03-22T08:30:00.000Z",
+      "uid": "7oi1l8oqcng2cfnkbt5brbmjl8@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2027-03-22",
+      "allDay": false,
+      "startAt": "2027-03-22T08:30:00.000Z",
+      "endAt": "2027-03-22T09:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:56.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "anm4j5dsat01preev551bet11c@google.com:2027-03-22T09:00:00.000Z",
+      "uid": "anm4j5dsat01preev551bet11c@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-03-22",
+      "allDay": false,
+      "startAt": "2027-03-22T09:00:00.000Z",
+      "endAt": "2027-03-22T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:04.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
       "id": "pjq81kmsdiocnkfqjvup9jsad8@google.com:2027-03-23T03:30:00.000Z",
@@ -4396,6 +4726,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-04T19:44:04.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
+    },
+    {
+      "id": "rsmcugpp920jko9e6plp792ams@google.com:2027-03-24T07:00:00.000Z",
+      "uid": "rsmcugpp920jko9e6plp792ams@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2027-03-24",
+      "allDay": false,
+      "startAt": "2027-03-24T07:00:00.000Z",
+      "endAt": "2027-03-24T07:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:49.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
     },
     {
       "id": "02435gojcn4tkh4ouq355o3plg@google.com:2027-03-25T12:30:00.000Z",
@@ -4788,6 +5133,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "rq7b2cg6mongagf2uim61bbljk@google.com:2027-04-21T06:00:00.000Z",
+      "uid": "rq7b2cg6mongagf2uim61bbljk@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2027-04-21",
+      "allDay": false,
+      "startAt": "2027-04-21T06:00:00.000Z",
+      "endAt": "2027-04-21T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:51.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
       "id": "9rj1t3f4tsslv0pldf07mkg4n0@google.com:2027-04-22T12:30:00.000Z",
       "uid": "9rj1t3f4tsslv0pldf07mkg4n0@google.com",
       "title": "美國-初次申請失業救濟金人數",
@@ -4803,6 +5163,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
+      "id": "0cpin36lhshde4aultesogsquo@google.com:2027-04-23T07:30:00.000Z",
+      "uid": "0cpin36lhshde4aultesogsquo@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2027-04-23",
+      "allDay": false,
+      "startAt": "2027-04-23T07:30:00.000Z",
+      "endAt": "2027-04-23T08:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:58.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
+    },
+    {
       "id": "2qu577994pv9k68l5shkg3pflk@google.com:2027-04-23T00:30:00.000Z",
       "uid": "2qu577994pv9k68l5shkg3pflk@google.com",
       "title": "日本-製造業採購經理人指數[PMI]",
@@ -4816,6 +5191,36 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-07T19:43:11.000Z",
       "chartUrl": "https://www.macromicro.me/collections/58/jp-manufacturing-service/797/jp-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "f6bd5q219igrng0midhq38ada8@google.com:2027-04-23T08:00:00.000Z",
+      "uid": "f6bd5q219igrng0midhq38ada8@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-04-23",
+      "allDay": false,
+      "startAt": "2027-04-23T08:00:00.000Z",
+      "endAt": "2027-04-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:07.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "g5lnatjb0dngud69l2deskrol0@google.com:2027-04-23T08:00:00.000Z",
+      "uid": "g5lnatjb0dngud69l2deskrol0@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-04-23",
+      "allDay": false,
+      "startAt": "2027-04-23T08:00:00.000Z",
+      "endAt": "2027-04-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:03.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
       "id": "8t0pct4a5vda0a3t7rrqu885go@google.com:2027-04-28T13:45:00.000Z",
@@ -4981,6 +5386,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-19T19:40:12.000Z",
       "chartUrl": "https://www.macromicro.me/collections/5467/brazil/14660/brazil-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "9n5125k081bo6j4doshcevufjo@google.com:2027-04-30T09:00:00.000Z",
+      "uid": "9n5125k081bo6j4doshcevufjo@google.com",
+      "title": "歐元區-實質國內生產毛額[GDP] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar",
+      "date": "2027-04-30",
+      "allDay": false,
+      "startAt": "2027-04-30T09:00:00.000Z",
+      "endAt": "2027-04-30T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:45:22.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar"
     },
     {
       "id": "90pok4r7as0okam8jtk8j6138o@google.com:2027-05-03T14:00:00.000Z",
@@ -5253,6 +5673,21 @@
       "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar"
     },
     {
+      "id": "54jj0d9qes95u7plsgdehbe9a4@google.com:2027-05-19T06:00:00.000Z",
+      "uid": "54jj0d9qes95u7plsgdehbe9a4@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2027-05-19",
+      "allDay": false,
+      "startAt": "2027-05-19T06:00:00.000Z",
+      "endAt": "2027-05-19T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:54.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
       "id": "r5ujd2dpql8joooqj7r9031kr0@google.com:2027-05-19T14:30:00.000Z",
       "uid": "r5ujd2dpql8joooqj7r9031kr0@google.com",
       "title": "美國-原油庫存(週變動)",
@@ -5298,6 +5733,21 @@
       "chartUrl": "https://www.macromicro.me/collections/9/us-market-relative/48/target-rate?utm_medium=calendar"
     },
     {
+      "id": "0khslimebl1h2r5mf946noi280@google.com:2027-05-21T07:30:00.000Z",
+      "uid": "0khslimebl1h2r5mf946noi280@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2027-05-21",
+      "allDay": false,
+      "startAt": "2027-05-21T07:30:00.000Z",
+      "endAt": "2027-05-21T08:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:01.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
+    },
+    {
       "id": "2bdscit7bha1tsdt2mo2irlkj0@google.com:2027-05-21T00:30:00.000Z",
       "uid": "2bdscit7bha1tsdt2mo2irlkj0@google.com",
       "title": "日本-製造業採購經理人指數[PMI]",
@@ -5311,6 +5761,36 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-07T19:43:14.000Z",
       "chartUrl": "https://www.macromicro.me/collections/58/jp-manufacturing-service/797/jp-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "dlnujdf0269474fjojdsuipnu0@google.com:2027-05-21T08:00:00.000Z",
+      "uid": "dlnujdf0269474fjojdsuipnu0@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-05-21",
+      "allDay": false,
+      "startAt": "2027-05-21T08:00:00.000Z",
+      "endAt": "2027-05-21T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:06.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "t7vfb0i74uqqllf0kve329t70k@google.com:2027-05-21T08:00:00.000Z",
+      "uid": "t7vfb0i74uqqllf0kve329t70k@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-05-21",
+      "allDay": false,
+      "startAt": "2027-05-21T08:00:00.000Z",
+      "endAt": "2027-05-21T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:09.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
       "id": "vlvgd7p2cht92i35c4higel1io@google.com:2027-05-26T14:30:00.000Z",
@@ -5703,6 +6183,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "e5ill9s405v7qn4usv99ljgh0c@google.com:2027-06-16T06:00:00.000Z",
+      "uid": "e5ill9s405v7qn4usv99ljgh0c@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2027-06-16",
+      "allDay": false,
+      "startAt": "2027-06-16T06:00:00.000Z",
+      "endAt": "2027-06-16T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:56.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
       "id": "l7dql2ao5s8obiqh8sdmdrcilo@google.com:2027-06-16T12:30:00.000Z",
       "uid": "l7dql2ao5s8obiqh8sdmdrcilo@google.com",
       "title": "美國-零售銷售(年增率)",
@@ -5778,6 +6273,36 @@
       "chartUrl": "https://www.macromicro.me/collections/345/mm-aud/3409/australia-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "1qsif6cgstv6rmm6gpehsjl7g8@google.com:2027-06-23T07:30:00.000Z",
+      "uid": "1qsif6cgstv6rmm6gpehsjl7g8@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2027-06-23",
+      "allDay": false,
+      "startAt": "2027-06-23T07:30:00.000Z",
+      "endAt": "2027-06-23T08:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:04.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "8sc90h3iivjmm3bih6510hh0bo@google.com:2027-06-23T08:00:00.000Z",
+      "uid": "8sc90h3iivjmm3bih6510hh0bo@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-06-23",
+      "allDay": false,
+      "startAt": "2027-06-23T08:00:00.000Z",
+      "endAt": "2027-06-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:08.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
       "id": "ddoac1qn7tacmtqhssubvdppao@google.com:2027-06-23T00:30:00.000Z",
       "uid": "ddoac1qn7tacmtqhssubvdppao@google.com",
       "title": "日本-製造業採購經理人指數[PMI]",
@@ -5806,6 +6331,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-04T19:44:38.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
+    },
+    {
+      "id": "ocbcbd1ogqdiltijdbgr8knfoc@google.com:2027-06-23T08:00:00.000Z",
+      "uid": "ocbcbd1ogqdiltijdbgr8knfoc@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-06-23",
+      "allDay": false,
+      "startAt": "2027-06-23T08:00:00.000Z",
+      "endAt": "2027-06-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:12.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
       "id": "kjqmlag0odu59nmofak69qlnb4@google.com:2027-06-24T12:30:00.000Z",
@@ -6198,6 +6738,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "oiscfkbb9spd1jt8s37hhpsh34@google.com:2027-07-21T06:00:00.000Z",
+      "uid": "oiscfkbb9spd1jt8s37hhpsh34@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2027-07-21",
+      "allDay": false,
+      "startAt": "2027-07-21T06:00:00.000Z",
+      "endAt": "2027-07-21T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:59.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
       "id": "agf16v34b7k0fu7icsuec79so4@google.com:2027-07-22T12:15:00.000Z",
       "uid": "agf16v34b7k0fu7icsuec79so4@google.com",
       "title": "歐洲-主要再融資利率",
@@ -6243,6 +6798,21 @@
       "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "6acna0ild1519pn08s01oji1eo@google.com:2027-07-23T08:00:00.000Z",
+      "uid": "6acna0ild1519pn08s01oji1eo@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-07-23",
+      "allDay": false,
+      "startAt": "2027-07-23T08:00:00.000Z",
+      "endAt": "2027-07-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:12.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
       "id": "d47gs1net57l7qd09e5amaapck@google.com:2027-07-23T00:30:00.000Z",
       "uid": "d47gs1net57l7qd09e5amaapck@google.com",
       "title": "日本-製造業採購經理人指數[PMI]",
@@ -6256,6 +6826,36 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-07T19:43:19.000Z",
       "chartUrl": "https://www.macromicro.me/collections/58/jp-manufacturing-service/797/jp-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "j3vnsr9giotmn6ae4e1d0igc1s@google.com:2027-07-23T08:00:00.000Z",
+      "uid": "j3vnsr9giotmn6ae4e1d0igc1s@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-07-23",
+      "allDay": false,
+      "startAt": "2027-07-23T08:00:00.000Z",
+      "endAt": "2027-07-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:14.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "rr9tkhgof7otht432vihst788g@google.com:2027-07-23T07:30:00.000Z",
+      "uid": "rr9tkhgof7otht432vihst788g@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2027-07-23",
+      "allDay": false,
+      "startAt": "2027-07-23T07:30:00.000Z",
+      "endAt": "2027-07-23T08:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:07.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
     },
     {
       "id": "snv9fm920ci39jat0v1doqeb3o@google.com:2027-07-28T14:30:00.000Z",
@@ -6361,6 +6961,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:45:08.000Z",
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
+    },
+    {
+      "id": "plk5tg0fhmr4uj6kq245t78f2c@google.com:2027-07-30T09:00:00.000Z",
+      "uid": "plk5tg0fhmr4uj6kq245t78f2c@google.com",
+      "title": "歐元區-實質國內生產毛額[GDP] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar",
+      "date": "2027-07-30",
+      "allDay": false,
+      "startAt": "2027-07-30T09:00:00.000Z",
+      "endAt": "2027-07-30T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:45:25.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar"
     },
     {
       "id": "n18e6poikb79seetagpfrd9ob4@google.com:2027-08-02T14:00:00.000Z",
@@ -6663,6 +7278,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "tqe7b12i4vdrs5atmv69a342p8@google.com:2027-08-18T06:00:00.000Z",
+      "uid": "tqe7b12i4vdrs5atmv69a342p8@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2027-08-18",
+      "allDay": false,
+      "startAt": "2027-08-18T06:00:00.000Z",
+      "endAt": "2027-08-18T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:49:02.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
       "id": "fksev9vma9blc4oul0t09qtegs@google.com:2027-08-18T18:00:00.000Z",
       "uid": "fksev9vma9blc4oul0t09qtegs@google.com",
       "title": "美國聯準會會議紀要",
@@ -6691,6 +7321,51 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:47:55.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "68i9sq1qbvg7688s7lgfoethh4@google.com:2027-08-23T08:00:00.000Z",
+      "uid": "68i9sq1qbvg7688s7lgfoethh4@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-08-23",
+      "allDay": false,
+      "startAt": "2027-08-23T08:00:00.000Z",
+      "endAt": "2027-08-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:17.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "ftkkk6scfinfp5hqvr6dt95ts0@google.com:2027-08-23T08:00:00.000Z",
+      "uid": "ftkkk6scfinfp5hqvr6dt95ts0@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-08-23",
+      "allDay": false,
+      "startAt": "2027-08-23T08:00:00.000Z",
+      "endAt": "2027-08-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:14.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "qpbdcetkicmc2lutm1gnk71j38@google.com:2027-08-23T07:30:00.000Z",
+      "uid": "qpbdcetkicmc2lutm1gnk71j38@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2027-08-23",
+      "allDay": false,
+      "startAt": "2027-08-23T07:30:00.000Z",
+      "endAt": "2027-08-23T08:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:09.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
     },
     {
       "id": "vhrepri471ankkcodvc4k0a3m8@google.com:2027-08-23T00:30:00.000Z",
@@ -7038,6 +7713,21 @@
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/10/cpi?utm_medium=calendar"
     },
     {
+      "id": "ajpg5sr14dlo7qit1b6laro4vo@google.com:2027-09-15T06:00:00.000Z",
+      "uid": "ajpg5sr14dlo7qit1b6laro4vo@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2027-09-15",
+      "allDay": false,
+      "startAt": "2027-09-15T06:00:00.000Z",
+      "endAt": "2027-09-15T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:49:04.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
       "id": "b1e4lcrru2ehf48tm5rk23d318@google.com:2027-09-15T08:00:00.000Z",
       "uid": "b1e4lcrru2ehf48tm5rk23d318@google.com",
       "title": "IEA月報",
@@ -7158,6 +7848,36 @@
       "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "82ea9m7pte97porp12f7rm9pg0@google.com:2027-09-23T08:00:00.000Z",
+      "uid": "82ea9m7pte97porp12f7rm9pg0@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-09-23",
+      "allDay": false,
+      "startAt": "2027-09-23T08:00:00.000Z",
+      "endAt": "2027-09-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:16.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "c0h26i1bikqfkqh1behn0fbm8g@google.com:2027-09-23T07:30:00.000Z",
+      "uid": "c0h26i1bikqfkqh1behn0fbm8g@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2027-09-23",
+      "allDay": false,
+      "startAt": "2027-09-23T07:30:00.000Z",
+      "endAt": "2027-09-23T08:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:12.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
+    },
+    {
       "id": "d69ggn3oe4gbab4ku8snmsnivg@google.com:2027-09-23T09:30:00.000Z",
       "uid": "d69ggn3oe4gbab4ku8snmsnivg@google.com",
       "title": "巴西-基準利率",
@@ -7186,6 +7906,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:48:09.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "u40u2d0mn4527sq3o4fr2g6pts@google.com:2027-09-23T08:00:00.000Z",
+      "uid": "u40u2d0mn4527sq3o4fr2g6pts@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-09-23",
+      "allDay": false,
+      "startAt": "2027-09-23T08:00:00.000Z",
+      "endAt": "2027-09-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:19.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
       "id": "tkf4djr4icec95ad6eihgke9tg@google.com:2027-09-24T00:30:00.000Z",
@@ -7563,6 +8298,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "7e6bg2mg2auklickvjgl9dafq4@google.com:2027-10-20T06:00:00.000Z",
+      "uid": "7e6bg2mg2auklickvjgl9dafq4@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2027-10-20",
+      "allDay": false,
+      "startAt": "2027-10-20T06:00:00.000Z",
+      "endAt": "2027-10-20T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:49:06.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
       "id": "i01ols5ap2a527in2it0rd5lq8@google.com:2027-10-20T14:30:00.000Z",
       "uid": "i01ols5ap2a527in2it0rd5lq8@google.com",
       "title": "美國-原油庫存(週變動)",
@@ -7591,6 +8341,51 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:48:20.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "0tccvquu8e54eekkiai8mh10os@google.com:2027-10-22T08:00:00.000Z",
+      "uid": "0tccvquu8e54eekkiai8mh10os@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-10-22",
+      "allDay": false,
+      "startAt": "2027-10-22T08:00:00.000Z",
+      "endAt": "2027-10-22T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:19.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "2kr734rfd7e3hhetc442k1tjg8@google.com:2027-10-22T08:00:00.000Z",
+      "uid": "2kr734rfd7e3hhetc442k1tjg8@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-10-22",
+      "allDay": false,
+      "startAt": "2027-10-22T08:00:00.000Z",
+      "endAt": "2027-10-22T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:21.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "bsg2fpvs0mo83p57vl1k1vb1p4@google.com:2027-10-22T07:30:00.000Z",
+      "uid": "bsg2fpvs0mo83p57vl1k1vb1p4@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2027-10-22",
+      "allDay": false,
+      "startAt": "2027-10-22T07:30:00.000Z",
+      "endAt": "2027-10-22T08:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:14.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
     },
     {
       "id": "qiks9esqded6ddbi0v6ea9mdpk@google.com:2027-10-22T00:30:00.000Z",
@@ -7741,6 +8536,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-03T19:42:48.000Z",
       "chartUrl": "https://www.macromicro.me/collections/59/jp-finance-relative/1192/japan-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "qnspbv1994k8d5jsdauefqism0@google.com:2027-10-29T09:00:00.000Z",
+      "uid": "qnspbv1994k8d5jsdauefqism0@google.com",
+      "title": "歐元區-實質國內生產毛額[GDP] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar",
+      "date": "2027-10-29",
+      "allDay": false,
+      "startAt": "2027-10-29T09:00:00.000Z",
+      "endAt": "2027-10-29T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:45:27.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar"
     },
     {
       "id": "gmt05iel6cvaf3ovdebb9r4adg@google.com:2027-11-01T14:00:00.000Z",
@@ -8043,6 +8853,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar"
     },
     {
+      "id": "8rmussu0bk65g1rfm5l4vv3n2o@google.com:2027-11-17T07:00:00.000Z",
+      "uid": "8rmussu0bk65g1rfm5l4vv3n2o@google.com",
+      "title": "英國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar",
+      "date": "2027-11-17",
+      "allDay": false,
+      "startAt": "2027-11-17T07:00:00.000Z",
+      "endAt": "2027-11-17T07:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:49:09.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
       "id": "evbjgm3ih9uijkp67kg8ujknck@google.com:2027-11-17T15:30:00.000Z",
       "uid": "evbjgm3ih9uijkp67kg8ujknck@google.com",
       "title": "美國-原油庫存(週變動)",
@@ -8101,6 +8926,51 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:43:58.000Z",
       "chartUrl": "https://www.macromicro.me/collections/9/us-market-relative/48/target-rate?utm_medium=calendar"
+    },
+    {
+      "id": "30aargs3mlqv6r7oja0celoaac@google.com:2027-11-23T08:30:00.000Z",
+      "uid": "30aargs3mlqv6r7oja0celoaac@google.com",
+      "title": "德國-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar",
+      "date": "2027-11-23",
+      "allDay": false,
+      "startAt": "2027-11-23T08:30:00.000Z",
+      "endAt": "2027-11-23T09:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:48:16.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "ai3apv8fr34ro07npaubnqk5c0@google.com:2027-11-23T09:00:00.000Z",
+      "uid": "ai3apv8fr34ro07npaubnqk5c0@google.com",
+      "title": "歐元區-服務業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-11-23",
+      "allDay": false,
+      "startAt": "2027-11-23T09:00:00.000Z",
+      "endAt": "2027-11-23T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:46:24.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "dgrdf86mga42dkjvs2rcqshi2k@google.com:2027-11-23T09:00:00.000Z",
+      "uid": "dgrdf86mga42dkjvs2rcqshi2k@google.com",
+      "title": "歐元區-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar",
+      "date": "2027-11-23",
+      "allDay": false,
+      "startAt": "2027-11-23T09:00:00.000Z",
+      "endAt": "2027-11-23T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-08T19:47:21.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
       "id": "32didrs53dj08komlanbi67ecc@google.com:2027-11-24T00:30:00.000Z",
@@ -8356,6 +9226,51 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-09-11T19:40:26.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/125269/major-economies-petroleum-and-liquid-fuels-supply-annual-chg-eia-estimate?utm_medium=calendar"
+    },
+    {
+      "id": "1nf5obidt3phpqivvgp7upamm4@google.com:2027-12-08T19:00:00.000Z",
+      "uid": "1nf5obidt3phpqivvgp7upamm4@google.com",
+      "title": "美國聯準會會議紀要",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/9/us-market-relative/48/target-rate?utm_medium=calendar",
+      "date": "2027-12-09",
+      "allDay": false,
+      "startAt": "2027-12-08T19:00:00.000Z",
+      "endAt": "2027-12-08T19:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-11-14T19:39:59.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/9/us-market-relative/48/target-rate?utm_medium=calendar"
+    },
+    {
+      "id": "stuvp1iakhk2k321v2scf7q7rg@google.com:2027-12-09T09:30:00.000Z",
+      "uid": "stuvp1iakhk2k321v2scf7q7rg@google.com",
+      "title": "巴西-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/5467/brazil/14660/brazil-benchmark-interest-rate?utm_medium=calendar",
+      "date": "2027-12-09",
+      "allDay": false,
+      "startAt": "2027-12-09T09:30:00.000Z",
+      "endAt": "2027-12-09T10:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-11-19T19:40:25.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/5467/brazil/14660/brazil-benchmark-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "vuo5lb8gtqqkarmld3b21v4bbo@google.com:2027-12-09T13:30:00.000Z",
+      "uid": "vuo5lb8gtqqkarmld3b21v4bbo@google.com",
+      "title": "美國-初次申請失業救濟金人數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
+      "date": "2027-12-09",
+      "allDay": false,
+      "startAt": "2027-12-09T13:30:00.000Z",
+      "endAt": "2027-12-09T14:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-11-12T19:48:39.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     }
   ]
 }
