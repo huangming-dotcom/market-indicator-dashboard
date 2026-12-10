@@ -6,16 +6,16 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-10T00:17:43.634Z",
-  "lastSuccessAt": "2026-12-10T00:17:43.634Z",
+  "lastAttemptAt": "2026-12-10T11:09:29.608Z",
+  "lastSuccessAt": "2026-12-10T11:09:29.608Z",
   "status": "success",
   "message": null,
-  "rawHash": "236aa972ef26526819e771776d72d0cff8433e518544309cff41320c4b9587ce",
+  "rawHash": "0275f6b62702eaa13f200019d5e63ee270c7ef4efcba5ab143ba4e165e50d689",
   "coverage": {
     "start": "2026-09-11",
     "end": "2027-12-11"
   },
-  "sourceEventCount": 2962,
+  "sourceEventCount": 2961,
   "events": [
     {
       "id": "lecg81bkmeaum4s2vkbb122a38@google.com:2026-09-11T14:00:00.000Z",
@@ -2476,21 +2476,6 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-09T19:39:15.000Z",
       "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
-    },
-    {
-      "id": "p4it0utiv8up4uv7ikg8rtl66g@google.com:2026-12-09T15:30:00.000Z",
-      "uid": "p4it0utiv8up4uv7ikg8rtl66g@google.com",
-      "title": "美國-原油庫存(週變動)",
-      "description": "市場預期: 1500.0k\n前值:  3288.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
-      "date": "2026-12-09",
-      "allDay": false,
-      "startAt": "2026-12-09T15:30:00.000Z",
-      "endAt": "2026-12-09T16:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-12-09T19:39:26.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
       "id": "r4k2mtvq9b6g293p3ih7dro1d0@google.com:2026-12-08T23:00:00.000Z",
