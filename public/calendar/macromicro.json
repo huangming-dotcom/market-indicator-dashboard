@@ -6,77 +6,17 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-09T07:32:38.734Z",
-  "lastSuccessAt": "2026-12-09T07:32:38.734Z",
+  "lastAttemptAt": "2026-12-10T00:17:43.634Z",
+  "lastSuccessAt": "2026-12-10T00:17:43.634Z",
   "status": "success",
   "message": null,
-  "rawHash": "35bf482b42f4e15570d12256a071a5bfd09e54e3212a8851b84d2c351c256386",
+  "rawHash": "236aa972ef26526819e771776d72d0cff8433e518544309cff41320c4b9587ce",
   "coverage": {
-    "start": "2026-09-10",
-    "end": "2027-12-10"
+    "start": "2026-09-11",
+    "end": "2027-12-11"
   },
-  "sourceEventCount": 2892,
+  "sourceEventCount": 2962,
   "events": [
-    {
-      "id": "0r12tfinoks6rppttprnso33ts@google.com:2026-09-10T12:15:00.000Z",
-      "uid": "0r12tfinoks6rppttprnso33ts@google.com",
-      "title": "歐洲-主要再融資利率",
-      "description": "市場預期: 2.65%\n前值:  2.40%\nMM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
-      "date": "2026-09-10",
-      "allDay": false,
-      "startAt": "2026-09-10T12:15:00.000Z",
-      "endAt": "2026-09-10T12:45:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-04T19:39:03.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar"
-    },
-    {
-      "id": "c1ke0ltrasul9qjt413f3ig5t4@google.com:2026-09-10T12:30:00.000Z",
-      "uid": "c1ke0ltrasul9qjt413f3ig5t4@google.com",
-      "title": "美國-初次申請失業救濟金人數",
-      "description": "市場預期: 205000.0\n前值:  207000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
-      "date": "2026-09-10",
-      "allDay": false,
-      "startAt": "2026-09-10T12:30:00.000Z",
-      "endAt": "2026-09-10T13:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-10T19:39:10.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
-    },
-    {
-      "id": "lb8g5lc9jf4lne63k6q5krb0lo@google.com:2026-09-10T12:30:00.000Z",
-      "uid": "lb8g5lc9jf4lne63k6q5krb0lo@google.com",
-      "title": "美國-生產者物價指數[PPI] (NSA,年增率)",
-      "description": "市場預期: 5.30%\n前值:  4.84%\nMM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar",
-      "date": "2026-09-10",
-      "allDay": false,
-      "startAt": "2026-09-10T12:30:00.000Z",
-      "endAt": "2026-09-10T13:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-10T19:39:41.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar"
-    },
-    {
-      "id": "sf6alq7nir5gih8rmp0itd1f4o@google.com:2026-09-10T12:15:00.000Z",
-      "uid": "sf6alq7nir5gih8rmp0itd1f4o@google.com",
-      "title": "歐洲-主要再融資利率",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar",
-      "date": "2026-09-10",
-      "allDay": false,
-      "startAt": "2026-09-10T12:15:00.000Z",
-      "endAt": "2026-09-10T12:45:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-12-03T19:41:47.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/43/eu-market-relative/525/eu-ecb-benchmark-interest-rate?utm_medium=calendar"
-    },
     {
       "id": "lecg81bkmeaum4s2vkbb122a38@google.com:2026-09-11T14:00:00.000Z",
       "uid": "lecg81bkmeaum4s2vkbb122a38@google.com",
@@ -2526,7 +2466,7 @@
       "id": "m1jhhget0b7pmq4mgkqhrnbigc@google.com:2026-12-09T08:00:00.000Z",
       "uid": "m1jhhget0b7pmq4mgkqhrnbigc@google.com",
       "title": "台灣-出口值(年增率)",
-      "description": "前值:  58.92%\nMM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "description": "市場預期: 52.60%\n前值:  58.90%\nMM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
       "date": "2026-12-09",
       "allDay": false,
       "startAt": "2026-12-09T08:00:00.000Z",
@@ -2534,14 +2474,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-26T19:39:19.000Z",
+      "updatedAt": "2026-12-09T19:39:15.000Z",
       "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
     },
     {
       "id": "p4it0utiv8up4uv7ikg8rtl66g@google.com:2026-12-09T15:30:00.000Z",
       "uid": "p4it0utiv8up4uv7ikg8rtl66g@google.com",
       "title": "美國-原油庫存(週變動)",
-      "description": "前值:  3288.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
+      "description": "市場預期: 1500.0k\n前值:  3288.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
       "date": "2026-12-09",
       "allDay": false,
       "startAt": "2026-12-09T15:30:00.000Z",
@@ -2549,7 +2489,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-03T19:39:47.000Z",
+      "updatedAt": "2026-12-09T19:39:26.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
@@ -2566,21 +2506,6 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-02T19:40:09.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3280/world-gdp/26070/east-asia-real-gdp?utm_medium=calendar"
-    },
-    {
-      "id": "r8n6ci8vampb3frnhoo2fec36o@google.com:2026-12-08T17:00:00.000Z",
-      "uid": "r8n6ci8vampb3frnhoo2fec36o@google.com",
-      "title": "EIA短期能源展望報告",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/125269/major-economies-petroleum-and-liquid-fuels-supply-annual-chg-eia-estimate?utm_medium=calendar",
-      "date": "2026-12-09",
-      "allDay": false,
-      "startAt": "2026-12-08T17:00:00.000Z",
-      "endAt": "2026-12-08T17:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-11T19:39:38.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/125269/major-economies-petroleum-and-liquid-fuels-supply-annual-chg-eia-estimate?utm_medium=calendar"
     },
     {
       "id": "02sfmeesg0dgl127l0emecqld8@google.com:2026-12-10T13:30:00.000Z",
@@ -2616,7 +2541,7 @@
       "id": "k0pv5c4vgo1tnjpifloffp1ro8@google.com:2026-12-10T13:30:00.000Z",
       "uid": "k0pv5c4vgo1tnjpifloffp1ro8@google.com",
       "title": "美國-初次申請失業救濟金人數",
-      "description": "市場預期: 193000.0\n前值:  181000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
+      "description": "市場預期: 192000.0\n前值:  181000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
       "date": "2026-12-10",
       "allDay": false,
       "startAt": "2026-12-10T13:30:00.000Z",
@@ -2624,7 +2549,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-05T19:39:06.000Z",
+      "updatedAt": "2026-12-09T19:39:09.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
@@ -2976,7 +2901,7 @@
       "id": "h2tmebe8d551cutv0lpqv3f0gs@google.com:2026-12-22T08:00:00.000Z",
       "uid": "h2tmebe8d551cutv0lpqv3f0gs@google.com",
       "title": "台灣-外銷訂單(年增率)",
-      "description": "前值: 78.30%\nMM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "description": "前值:  78.30%\nMM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
       "date": "2026-12-22",
       "allDay": false,
       "startAt": "2026-12-22T08:00:00.000Z",
@@ -2984,14 +2909,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-08T19:39:21.000Z",
+      "updatedAt": "2026-12-09T19:39:13.000Z",
       "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
     },
     {
       "id": "0c940l3v9is8pf05c7mujo69dk@google.com:2026-12-23T13:30:00.000Z",
       "uid": "0c940l3v9is8pf05c7mujo69dk@google.com",
       "title": "美國-實質國內生產毛額[GDP]-(SAAR, 季增年率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar",
+      "description": "前值: 4.30%\nMM圖表連結: https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar",
       "date": "2026-12-23",
       "allDay": false,
       "startAt": "2026-12-23T13:30:00.000Z",
@@ -2999,7 +2924,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-08-20T19:41:05.000Z",
+      "updatedAt": "2026-12-09T19:39:56.000Z",
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
     },
     {
@@ -3021,7 +2946,7 @@
       "id": "cmlhf55u18hh9gpflo2kia71no@google.com:2026-12-23T13:30:00.000Z",
       "uid": "cmlhf55u18hh9gpflo2kia71no@google.com",
       "title": "美國-個人消費支出物價指數[PCE]-(年增率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/25/pce-price?utm_medium=calendar",
+      "description": "前值: 3.84%\nMM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/25/pce-price?utm_medium=calendar",
       "date": "2026-12-23",
       "allDay": false,
       "startAt": "2026-12-23T13:30:00.000Z",
@@ -3029,7 +2954,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-09-30T19:41:42.000Z",
+      "updatedAt": "2026-12-09T19:39:06.000Z",
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/25/pce-price?utm_medium=calendar"
     },
     {
@@ -3066,7 +2991,7 @@
       "id": "6ec8mdcts1517rmid9072kv7p8@google.com:2026-12-28T08:00:00.000Z",
       "uid": "6ec8mdcts1517rmid9072kv7p8@google.com",
       "title": "台灣-景氣對策信號分數",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "description": "前值: 40.0000\nMM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
       "date": "2026-12-28",
       "allDay": false,
       "startAt": "2026-12-28T08:00:00.000Z",
@@ -3074,7 +2999,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-09-23T19:40:12.000Z",
+      "updatedAt": "2026-12-09T19:39:59.000Z",
       "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
     },
     {
@@ -3151,6 +3076,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:43:39.000Z",
       "chartUrl": "https://www.macromicro.me/collections/9/us-market-relative/48/target-rate?utm_medium=calendar"
+    },
+    {
+      "id": "bcbj71tu8rs96rmqk8fjhqbed0@google.com:2027-01-05T08:00:00.000Z",
+      "uid": "bcbj71tu8rs96rmqk8fjhqbed0@google.com",
+      "title": "台灣-製造業採購經理人指數[PMI]",
+      "description": "前值: 58.6000\nMM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "date": "2027-01-05",
+      "allDay": false,
+      "startAt": "2027-01-05T08:00:00.000Z",
+      "endAt": "2027-01-05T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:57.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
     },
     {
       "id": "d31tuef4221m2he93k22618u14@google.com:2027-01-05T15:00:00.000Z",
@@ -3258,6 +3198,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
     },
     {
+      "id": "dabu3camjn0qsnp9dfbcl5hm3s@google.com:2027-01-08T08:00:00.000Z",
+      "uid": "dabu3camjn0qsnp9dfbcl5hm3s@google.com",
+      "title": "台灣-出口值(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "date": "2027-01-08",
+      "allDay": false,
+      "startAt": "2027-01-08T08:00:00.000Z",
+      "endAt": "2027-01-08T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:10.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
+    },
+    {
       "id": "lla0dorfdkk0s36jo0tcn1q7l0@google.com:2027-01-08T13:30:00.000Z",
       "uid": "lla0dorfdkk0s36jo0tcn1q7l0@google.com",
       "title": "美國-非農就業人數(月變動)",
@@ -3348,6 +3303,21 @@
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/10/cpi?utm_medium=calendar"
     },
     {
+      "id": "0eq7sc1n9jt5fejvnr1aa4itq8@google.com:2027-01-14T06:00:00.000Z",
+      "uid": "0eq7sc1n9jt5fejvnr1aa4itq8@google.com",
+      "title": "南韓-基準利率",
+      "description": "前值: 3.2500%\nMM圖表連結: https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-01-14",
+      "allDay": false,
+      "startAt": "2027-01-14T06:00:00.000Z",
+      "endAt": "2027-01-14T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:14.000Z",
+      "chartUrl": "https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "1emgpi4ltaoc557ocqvq6umge4@google.com:2027-01-14T13:30:00.000Z",
       "uid": "1emgpi4ltaoc557ocqvq6umge4@google.com",
       "title": "美國-初次申請失業救濟金人數",
@@ -3361,6 +3331,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:46:30.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "6gu8j9adqjaevibkr1o56esf00@google.com:2027-01-14T06:00:00.000Z",
+      "uid": "6gu8j9adqjaevibkr1o56esf00@google.com",
+      "title": "南韓-基準利率",
+      "description": "前值: 3.2500%\nMM圖表連結: https://www.macromicro.mehttps://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-01-14",
+      "allDay": false,
+      "startAt": "2027-01-14T06:00:00.000Z",
+      "endAt": "2027-01-14T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:32.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar"
     },
     {
       "id": "9uii0j1ldi4reimts9toa0j2b4@google.com:2027-01-13T19:00:00.000Z",
@@ -3678,6 +3663,21 @@
       "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
+      "id": "l6jt2ai1uit0pic77k7daa4gqk@google.com:2027-01-28T08:00:00.000Z",
+      "uid": "l6jt2ai1uit0pic77k7daa4gqk@google.com",
+      "title": "台灣-景氣對策信號分數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "date": "2027-01-28",
+      "allDay": false,
+      "startAt": "2027-01-28T08:00:00.000Z",
+      "endAt": "2027-01-28T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:41.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
+    },
+    {
       "id": "t9ntupcjtukaj9afvak3gubnsg@google.com:2027-01-28T13:30:00.000Z",
       "uid": "t9ntupcjtukaj9afvak3gubnsg@google.com",
       "title": "美國-實質國內生產毛額[GDP]-(SAAR, 季增年率)",
@@ -3706,6 +3706,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-08T19:45:20.000Z",
       "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar"
+    },
+    {
+      "id": "975qt8p9c76qcckp0dlrd088p8@google.com:2027-01-29T08:00:00.000Z",
+      "uid": "975qt8p9c76qcckp0dlrd088p8@google.com",
+      "title": "台灣-實質國內生產毛額[GDP]-(年增率)",
+      "description": "前值: 14.3900%\nMM圖表連結: https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar",
+      "date": "2027-01-29",
+      "allDay": false,
+      "startAt": "2027-01-29T08:00:00.000Z",
+      "endAt": "2027-01-29T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:44:57.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
     },
     {
       "id": "ot49uleo6vts6scoq48op6fsd0@google.com:2027-02-01T15:00:00.000Z",
@@ -3751,6 +3766,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-04T19:43:45.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
+    },
+    {
+      "id": "j3ipdbaq4g3lc8ptreodoqsf6s@google.com:2027-02-03T08:00:00.000Z",
+      "uid": "j3ipdbaq4g3lc8ptreodoqsf6s@google.com",
+      "title": "台灣-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "date": "2027-02-03",
+      "allDay": false,
+      "startAt": "2027-02-03T08:00:00.000Z",
+      "endAt": "2027-02-03T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:58.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
     },
     {
       "id": "q4mbrfcreevqn444gtpk3olm58@google.com:2027-02-03T15:00:00.000Z",
@@ -4023,6 +4053,21 @@
       "chartUrl": "https://www.macromicro.me/collections/47/jp-gdp-relative/648/jp-real-gdp?utm_medium=calendar"
     },
     {
+      "id": "vaigeueh249nk3urphmto57km4@google.com:2027-02-16T08:00:00.000Z",
+      "uid": "vaigeueh249nk3urphmto57km4@google.com",
+      "title": "台灣-出口值(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "date": "2027-02-16",
+      "allDay": false,
+      "startAt": "2027-02-16T08:00:00.000Z",
+      "endAt": "2027-02-16T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:11.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
+    },
+    {
       "id": "6bm6unjl8fademovo6nr19a2u0@google.com:2027-02-17T07:00:00.000Z",
       "uid": "6bm6unjl8fademovo6nr19a2u0@google.com",
       "title": "英國-消費者物價指數[CPI] (年增率)",
@@ -4188,6 +4233,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "tlc34bosg7kitaspjff8u4c994@google.com:2027-02-24T08:00:00.000Z",
+      "uid": "tlc34bosg7kitaspjff8u4c994@google.com",
+      "title": "台灣-外銷訂單(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "date": "2027-02-24",
+      "allDay": false,
+      "startAt": "2027-02-24T08:00:00.000Z",
+      "endAt": "2027-02-24T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:26.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
+    },
+    {
       "id": "42b9taplod1lr4kiccuv0cgtvs@google.com:2027-02-25T13:30:00.000Z",
       "uid": "42b9taplod1lr4kiccuv0cgtvs@google.com",
       "title": "美國-個人消費支出物價指數[PCE]-(年增率)",
@@ -4233,6 +4293,21 @@
       "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
+      "id": "f50qaab6tp5fipsoge583ml070@google.com:2027-02-25T06:00:00.000Z",
+      "uid": "f50qaab6tp5fipsoge583ml070@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.mehttps://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-02-25",
+      "allDay": false,
+      "startAt": "2027-02-25T06:00:00.000Z",
+      "endAt": "2027-02-25T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:34.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "mmoae3ttkijf77d8vb085i9l6k@google.com:2027-02-25T13:30:00.000Z",
       "uid": "mmoae3ttkijf77d8vb085i9l6k@google.com",
       "title": "美國-初次申請失業救濟金人數",
@@ -4246,6 +4321,36 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:46:47.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "sob0977b360ehrsdt0m8tpdf0c@google.com:2027-02-25T06:00:00.000Z",
+      "uid": "sob0977b360ehrsdt0m8tpdf0c@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-02-25",
+      "allDay": false,
+      "startAt": "2027-02-25T06:00:00.000Z",
+      "endAt": "2027-02-25T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:16.000Z",
+      "chartUrl": "https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "6uo7l4ss1pf9uj1bbt1g2rtb9o@google.com:2027-02-26T08:00:00.000Z",
+      "uid": "6uo7l4ss1pf9uj1bbt1g2rtb9o@google.com",
+      "title": "台灣-實質國內生產毛額[GDP]-(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar",
+      "date": "2027-02-26",
+      "allDay": false,
+      "startAt": "2027-02-26T08:00:00.000Z",
+      "endAt": "2027-02-26T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:05.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
     },
     {
       "id": "0lsquuv2pnmce3om798ql9lvj8@google.com:2027-03-01T15:00:00.000Z",
@@ -4383,6 +4488,36 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
     },
     {
+      "id": "rm29arif4oihh6po3nq7op36fs@google.com:2027-03-08T08:00:00.000Z",
+      "uid": "rm29arif4oihh6po3nq7op36fs@google.com",
+      "title": "台灣-景氣對策信號分數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "date": "2027-03-08",
+      "allDay": false,
+      "startAt": "2027-03-08T08:00:00.000Z",
+      "endAt": "2027-03-08T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:42.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
+    },
+    {
+      "id": "khghhkbbkdbg7g4bjad8mm144g@google.com:2027-03-09T08:00:00.000Z",
+      "uid": "khghhkbbkdbg7g4bjad8mm144g@google.com",
+      "title": "台灣-出口值(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "date": "2027-03-09",
+      "allDay": false,
+      "startAt": "2027-03-09T08:00:00.000Z",
+      "endAt": "2027-03-09T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:13.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
+    },
+    {
       "id": "0oulmmd75cgeqdm8vpijt30b1o@google.com:2027-03-10T15:30:00.000Z",
       "uid": "0oulmmd75cgeqdm8vpijt30b1o@google.com",
       "title": "美國-原油庫存(週變動)",
@@ -4441,6 +4576,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2025-12-15T19:41:52.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar"
+    },
+    {
+      "id": "ssnc0ekmk1hgeg5rgq44dbeg7k@google.com:2027-03-10T08:00:00.000Z",
+      "uid": "ssnc0ekmk1hgeg5rgq44dbeg7k@google.com",
+      "title": "台灣-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "date": "2027-03-10",
+      "allDay": false,
+      "startAt": "2027-03-10T08:00:00.000Z",
+      "endAt": "2027-03-10T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:59.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
     },
     {
       "id": "93gah0vop2f3vdkfdp4qneihcc@google.com:2027-03-11T13:30:00.000Z",
@@ -4698,6 +4848,21 @@
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
+      "id": "6dpn5aa022i2ie99kaau3d1s74@google.com:2027-03-23T08:00:00.000Z",
+      "uid": "6dpn5aa022i2ie99kaau3d1s74@google.com",
+      "title": "台灣-外銷訂單(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "date": "2027-03-23",
+      "allDay": false,
+      "startAt": "2027-03-23T08:00:00.000Z",
+      "endAt": "2027-03-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:27.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
+    },
+    {
       "id": "pjq81kmsdiocnkfqjvup9jsad8@google.com:2027-03-23T03:30:00.000Z",
       "uid": "pjq81kmsdiocnkfqjvup9jsad8@google.com",
       "title": "澳洲-基準利率",
@@ -4756,6 +4921,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:46:58.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "v7uphoh9phes7jicl5erq8c2p8@google.com:2027-03-26T08:00:00.000Z",
+      "uid": "v7uphoh9phes7jicl5erq8c2p8@google.com",
+      "title": "台灣-景氣對策信號分數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "date": "2027-03-26",
+      "allDay": false,
+      "startAt": "2027-03-26T08:00:00.000Z",
+      "endAt": "2027-03-26T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:43.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
     },
     {
       "id": "vftt4s0djo5j2uaeoe6v7hgls8@google.com:2027-03-30T09:00:00.000Z",
@@ -4893,6 +5073,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
     },
     {
+      "id": "gkl6lvgfrvieq5cfihqvqudbms@google.com:2027-04-02T08:00:00.000Z",
+      "uid": "gkl6lvgfrvieq5cfihqvqudbms@google.com",
+      "title": "台灣-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "date": "2027-04-02",
+      "allDay": false,
+      "startAt": "2027-04-02T08:00:00.000Z",
+      "endAt": "2027-04-02T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:01.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
+    },
+    {
       "id": "jo9ahq5137jv54nj63nmjkkd2c@google.com:2027-04-02T12:30:00.000Z",
       "uid": "jo9ahq5137jv54nj63nmjkkd2c@google.com",
       "title": "美國-非農就業人數(月變動)",
@@ -4983,6 +5178,21 @@
       "chartUrl": "https://www.macromicro.me/collections/9/us-market-relative/48/target-rate?utm_medium=calendar"
     },
     {
+      "id": "1bk5f32jhj08q09pnncvnjpuag@google.com:2027-04-09T08:00:00.000Z",
+      "uid": "1bk5f32jhj08q09pnncvnjpuag@google.com",
+      "title": "台灣-出口值(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "date": "2027-04-09",
+      "allDay": false,
+      "startAt": "2027-04-09T08:00:00.000Z",
+      "endAt": "2027-04-09T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:14.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
+    },
+    {
       "id": "d4jo9ho7in4btis8q5nn47t4ec@google.com:2027-04-09T14:00:00.000Z",
       "uid": "d4jo9ho7in4btis8q5nn47t4ec@google.com",
       "title": "美國-密大消費者信心指數",
@@ -4996,6 +5206,36 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:42:24.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar"
+    },
+    {
+      "id": "e81epasib79nnufrr8662oste4@google.com:2027-04-09T06:00:00.000Z",
+      "uid": "e81epasib79nnufrr8662oste4@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-04-09",
+      "allDay": false,
+      "startAt": "2027-04-09T06:00:00.000Z",
+      "endAt": "2027-04-09T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:18.000Z",
+      "chartUrl": "https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "l32c8k84vu0qff1bckeba8gn1c@google.com:2027-04-09T06:00:00.000Z",
+      "uid": "l32c8k84vu0qff1bckeba8gn1c@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.mehttps://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-04-09",
+      "allDay": false,
+      "startAt": "2027-04-09T06:00:00.000Z",
+      "endAt": "2027-04-09T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:37.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar"
     },
     {
       "id": "039q56p5jthqni831tbhi08874@google.com:2027-04-10T10:00:00.000Z",
@@ -5118,6 +5358,21 @@
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
     },
     {
+      "id": "uvoovnuu3p71rtpqsa54o29408@google.com:2027-04-20T08:00:00.000Z",
+      "uid": "uvoovnuu3p71rtpqsa54o29408@google.com",
+      "title": "台灣-外銷訂單(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "date": "2027-04-20",
+      "allDay": false,
+      "startAt": "2027-04-20T08:00:00.000Z",
+      "endAt": "2027-04-20T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:28.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
+    },
+    {
       "id": "q5rgqfns402dd7clrrk2bia49s@google.com:2027-04-21T14:30:00.000Z",
       "uid": "q5rgqfns402dd7clrrk2bia49s@google.com",
       "title": "美國-原油庫存(週變動)",
@@ -5236,6 +5491,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:48:58.000Z",
       "chartUrl": "https://www.macromicro.me/collections/400/mm-cad/4331/ca-overnight-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "9l23p9m9ipofl9pv3mh1rc1c2s@google.com:2027-04-28T08:00:00.000Z",
+      "uid": "9l23p9m9ipofl9pv3mh1rc1c2s@google.com",
+      "title": "台灣-景氣對策信號分數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "date": "2027-04-28",
+      "allDay": false,
+      "startAt": "2027-04-28T08:00:00.000Z",
+      "endAt": "2027-04-28T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:45.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
     },
     {
       "id": "qfdijcttfqnohoo44k1ikunakk@google.com:2027-04-28T03:00:00.000Z",
@@ -5358,6 +5628,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4238/us-federal/17668/us-fed-fund-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "ovd015vo6im0bnhjbdmvicoijs@google.com:2027-04-29T08:00:00.000Z",
+      "uid": "ovd015vo6im0bnhjbdmvicoijs@google.com",
+      "title": "台灣-實質國內生產毛額[GDP]-(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar",
+      "date": "2027-04-29",
+      "allDay": false,
+      "startAt": "2027-04-29T08:00:00.000Z",
+      "endAt": "2027-04-29T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:44:59.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
+    },
+    {
       "id": "q4ipdn4v4oekda04l07051v128@google.com:2027-04-29T12:30:00.000Z",
       "uid": "q4ipdn4v4oekda04l07051v128@google.com",
       "title": "美國-初次申請失業救濟金人數",
@@ -5448,6 +5733,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "78urvguhj2of1grm1j6tklgs44@google.com:2027-05-05T08:00:00.000Z",
+      "uid": "78urvguhj2of1grm1j6tklgs44@google.com",
+      "title": "台灣-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "date": "2027-05-05",
+      "allDay": false,
+      "startAt": "2027-05-05T08:00:00.000Z",
+      "endAt": "2027-05-05T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:03.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
+    },
+    {
       "id": "nmtqfs4lucglifbu0smhknnfhg@google.com:2027-05-05T12:15:00.000Z",
       "uid": "nmtqfs4lucglifbu0smhknnfhg@google.com",
       "title": "美國-ADP非農就業人口 (月變動)",
@@ -5506,6 +5806,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:42:27.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar"
+    },
+    {
+      "id": "cv0cfslehd20m9u345bbcfsnr4@google.com:2027-05-07T08:00:00.000Z",
+      "uid": "cv0cfslehd20m9u345bbcfsnr4@google.com",
+      "title": "台灣-出口值(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "date": "2027-05-07",
+      "allDay": false,
+      "startAt": "2027-05-07T08:00:00.000Z",
+      "endAt": "2027-05-07T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:15.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
     },
     {
       "id": "d548fff3rt0n5qf56kacb0r74s@google.com:2027-05-07T12:30:00.000Z",
@@ -5703,6 +6018,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "1ina9jj7j0bk3ql4jmp6g0ia20@google.com:2027-05-20T08:00:00.000Z",
+      "uid": "1ina9jj7j0bk3ql4jmp6g0ia20@google.com",
+      "title": "台灣-外銷訂單(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "date": "2027-05-20",
+      "allDay": false,
+      "startAt": "2027-05-20T08:00:00.000Z",
+      "endAt": "2027-05-20T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:30.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
+    },
+    {
       "id": "87s6gdk5lrh9pbiop97dvg5h4k@google.com:2027-05-20T12:30:00.000Z",
       "uid": "87s6gdk5lrh9pbiop97dvg5h4k@google.com",
       "title": "美國-初次申請失業救濟金人數",
@@ -5823,6 +6153,51 @@
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/25/pce-price?utm_medium=calendar"
     },
     {
+      "id": "d86t5elj6scgd7ntm5v2gnlrdc@google.com:2027-05-27T08:00:00.000Z",
+      "uid": "d86t5elj6scgd7ntm5v2gnlrdc@google.com",
+      "title": "台灣-景氣對策信號分數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "date": "2027-05-27",
+      "allDay": false,
+      "startAt": "2027-05-27T08:00:00.000Z",
+      "endAt": "2027-05-27T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:46.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
+    },
+    {
+      "id": "dmq33n7hjk392d5dbb2kminch0@google.com:2027-05-27T06:00:00.000Z",
+      "uid": "dmq33n7hjk392d5dbb2kminch0@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.mehttps://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-05-27",
+      "allDay": false,
+      "startAt": "2027-05-27T06:00:00.000Z",
+      "endAt": "2027-05-27T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:39.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "e5h7lj6rs4aui51igsmjq8j9oo@google.com:2027-05-27T06:00:00.000Z",
+      "uid": "e5h7lj6rs4aui51igsmjq8j9oo@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-05-27",
+      "allDay": false,
+      "startAt": "2027-05-27T06:00:00.000Z",
+      "endAt": "2027-05-27T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:21.000Z",
+      "chartUrl": "https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "ia5218m1q88ib99h41qt11dneg@google.com:2027-05-27T12:30:00.000Z",
       "uid": "ia5218m1q88ib99h41qt11dneg@google.com",
       "title": "美國-實質國內生產毛額[GDP]-(SAAR, 季增年率)",
@@ -5883,6 +6258,21 @@
       "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
+      "id": "a9rn3vrpr6svqo1m8onjljhe64@google.com:2027-05-31T08:00:00.000Z",
+      "uid": "a9rn3vrpr6svqo1m8onjljhe64@google.com",
+      "title": "台灣-實質國內生產毛額[GDP]-(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar",
+      "date": "2027-05-31",
+      "allDay": false,
+      "startAt": "2027-05-31T08:00:00.000Z",
+      "endAt": "2027-05-31T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:06.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
+    },
+    {
       "id": "lhgajjec1ru1rvu3p4d7vtks6c@google.com:2027-06-01T14:00:00.000Z",
       "uid": "lhgajjec1ru1rvu3p4d7vtks6c@google.com",
       "title": "美國-ISM製造業指數[PMI]",
@@ -5911,6 +6301,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:49:01.000Z",
       "chartUrl": "https://www.macromicro.me/collections/400/mm-cad/4331/ca-overnight-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "j6i2hrd5pgpi83tavira20mu48@google.com:2027-06-03T08:00:00.000Z",
+      "uid": "j6i2hrd5pgpi83tavira20mu48@google.com",
+      "title": "台灣-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "date": "2027-06-03",
+      "allDay": false,
+      "startAt": "2027-06-03T08:00:00.000Z",
+      "endAt": "2027-06-03T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:04.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
     },
     {
       "id": "pbem38c7shnbeudqn8b0onhb6k@google.com:2027-06-03T12:30:00.000Z",
@@ -6001,6 +6406,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:40:22.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
+    },
+    {
+      "id": "iui2cq4l3uki5htg9thsk8kbm0@google.com:2027-06-08T08:00:00.000Z",
+      "uid": "iui2cq4l3uki5htg9thsk8kbm0@google.com",
+      "title": "台灣-出口值(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "date": "2027-06-08",
+      "allDay": false,
+      "startAt": "2027-06-08T08:00:00.000Z",
+      "endAt": "2027-06-08T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:17.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
     },
     {
       "id": "0c12rjv8hmie7i2ofhua5emnc8@google.com:2027-06-08T16:00:00.000Z",
@@ -6273,6 +6693,21 @@
       "chartUrl": "https://www.macromicro.me/collections/345/mm-aud/3409/australia-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "h7lrp5jsis8ebh6crqijd3egnc@google.com:2027-06-22T08:00:00.000Z",
+      "uid": "h7lrp5jsis8ebh6crqijd3egnc@google.com",
+      "title": "台灣-外銷訂單(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "date": "2027-06-22",
+      "allDay": false,
+      "startAt": "2027-06-22T08:00:00.000Z",
+      "endAt": "2027-06-22T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:31.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
+    },
+    {
       "id": "1qsif6cgstv6rmm6gpehsjl7g8@google.com:2027-06-23T07:30:00.000Z",
       "uid": "1qsif6cgstv6rmm6gpehsjl7g8@google.com",
       "title": "德國-製造業採購經理人指數[PMI]",
@@ -6391,6 +6826,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:44:48.000Z",
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
+    },
+    {
+      "id": "ord69pog0tu0rpvauql8o7110g@google.com:2027-06-28T08:00:00.000Z",
+      "uid": "ord69pog0tu0rpvauql8o7110g@google.com",
+      "title": "台灣-景氣對策信號分數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "date": "2027-06-28",
+      "allDay": false,
+      "startAt": "2027-06-28T08:00:00.000Z",
+      "endAt": "2027-06-28T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:48.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
     },
     {
       "id": "8s2gnv453uhk7b7hschua5e0gg@google.com:2027-06-29T09:00:00.000Z",
@@ -6513,6 +6963,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
     },
     {
+      "id": "6fgotdtocg41gu1mao406mlnis@google.com:2027-07-05T08:00:00.000Z",
+      "uid": "6fgotdtocg41gu1mao406mlnis@google.com",
+      "title": "台灣-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "date": "2027-07-05",
+      "allDay": false,
+      "startAt": "2027-07-05T08:00:00.000Z",
+      "endAt": "2027-07-05T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:06.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
+    },
+    {
       "id": "jti40hecjp97joif9bjc0jksc0@google.com:2027-07-06T14:00:00.000Z",
       "uid": "jti40hecjp97joif9bjc0jksc0@google.com",
       "title": "美國-ISM服務業指數[Services PMI]",
@@ -6556,6 +7021,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:47:39.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "5t5ansv9jpmh4bj2qu25lg85cg@google.com:2027-07-09T08:00:00.000Z",
+      "uid": "5t5ansv9jpmh4bj2qu25lg85cg@google.com",
+      "title": "台灣-出口值(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "date": "2027-07-09",
+      "allDay": false,
+      "startAt": "2027-07-09T08:00:00.000Z",
+      "endAt": "2027-07-09T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:18.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
     },
     {
       "id": "bkqvk8dsq83iluuqu6b138hd4o@google.com:2027-07-08T16:00:00.000Z",
@@ -6648,6 +7128,21 @@
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative?utm_medium=calendar"
     },
     {
+      "id": "lcjghgt5p4stdkp9gbg1dkou88@google.com:2027-07-15T06:00:00.000Z",
+      "uid": "lcjghgt5p4stdkp9gbg1dkou88@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.mehttps://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-07-15",
+      "allDay": false,
+      "startAt": "2027-07-15T06:00:00.000Z",
+      "endAt": "2027-07-15T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:41.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "p60l5udek707pj3gtkveqdtllo@google.com:2027-07-15T12:30:00.000Z",
       "uid": "p60l5udek707pj3gtkveqdtllo@google.com",
       "title": "美國-初次申請失業救濟金人數",
@@ -6661,6 +7156,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:47:41.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "vlnsh2lprr6h73nkvqb74uk8bc@google.com:2027-07-15T06:00:00.000Z",
+      "uid": "vlnsh2lprr6h73nkvqb74uk8bc@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-07-15",
+      "allDay": false,
+      "startAt": "2027-07-15T06:00:00.000Z",
+      "endAt": "2027-07-15T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:23.000Z",
+      "chartUrl": "https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar"
     },
     {
       "id": "8sbdpe2u3kmhme78bcj0jokov8@google.com:2027-07-16T12:30:00.000Z",
@@ -6706,6 +7216,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:42:32.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar"
+    },
+    {
+      "id": "91e4b6ifkld5ub4o6k51bknibs@google.com:2027-07-20T08:00:00.000Z",
+      "uid": "91e4b6ifkld5ub4o6k51bknibs@google.com",
+      "title": "台灣-外銷訂單(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "date": "2027-07-20",
+      "allDay": false,
+      "startAt": "2027-07-20T08:00:00.000Z",
+      "endAt": "2027-07-20T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:33.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
     },
     {
       "id": "6ltnl52cd1eaeedlocgvtrfh0c@google.com:2027-07-21T13:45:00.000Z",
@@ -6858,6 +7383,21 @@
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
     },
     {
+      "id": "tv9csbumu56ksl7b3kehbhofrc@google.com:2027-07-27T08:00:00.000Z",
+      "uid": "tv9csbumu56ksl7b3kehbhofrc@google.com",
+      "title": "台灣-景氣對策信號分數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "date": "2027-07-27",
+      "allDay": false,
+      "startAt": "2027-07-27T08:00:00.000Z",
+      "endAt": "2027-07-27T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:49.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
+    },
+    {
       "id": "snv9fm920ci39jat0v1doqeb3o@google.com:2027-07-28T14:30:00.000Z",
       "uid": "snv9fm920ci39jat0v1doqeb3o@google.com",
       "title": "美國-原油庫存(週變動)",
@@ -6963,6 +7503,21 @@
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
     },
     {
+      "id": "ivcapn8mjmmdibdp75vp9ihu0s@google.com:2027-07-30T08:00:00.000Z",
+      "uid": "ivcapn8mjmmdibdp75vp9ihu0s@google.com",
+      "title": "台灣-實質國內生產毛額[GDP]-(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar",
+      "date": "2027-07-30",
+      "allDay": false,
+      "startAt": "2027-07-30T08:00:00.000Z",
+      "endAt": "2027-07-30T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:01.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
+    },
+    {
       "id": "plk5tg0fhmr4uj6kq245t78f2c@google.com:2027-07-30T09:00:00.000Z",
       "uid": "plk5tg0fhmr4uj6kq245t78f2c@google.com",
       "title": "歐元區-實質國內生產毛額[GDP] (年增率)",
@@ -6991,6 +7546,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-07T19:40:36.000Z",
       "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar"
+    },
+    {
+      "id": "dnkls05v5g96tf7aon3816slrc@google.com:2027-08-04T08:00:00.000Z",
+      "uid": "dnkls05v5g96tf7aon3816slrc@google.com",
+      "title": "台灣-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "date": "2027-08-04",
+      "allDay": false,
+      "startAt": "2027-08-04T08:00:00.000Z",
+      "endAt": "2027-08-04T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:07.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
     },
     {
       "id": "oflnv38jrpsp141ib20mek1gf8@google.com:2027-08-04T12:15:00.000Z",
@@ -7096,6 +7666,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:40:28.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
+    },
+    {
+      "id": "kgsgbuc904i9ndkvdhvlc4jelo@google.com:2027-08-09T08:00:00.000Z",
+      "uid": "kgsgbuc904i9ndkvdhvlc4jelo@google.com",
+      "title": "台灣-出口值(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "date": "2027-08-09",
+      "allDay": false,
+      "startAt": "2027-08-09T08:00:00.000Z",
+      "endAt": "2027-08-09T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:19.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
     },
     {
       "id": "5u50qp9lae570u93m9svf9pslo@google.com:2027-08-10T04:30:00.000Z",
@@ -7323,6 +7908,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
+      "id": "8972ro8kog64169aohtaeahp5s@google.com:2027-08-20T08:00:00.000Z",
+      "uid": "8972ro8kog64169aohtaeahp5s@google.com",
+      "title": "台灣-外銷訂單(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "date": "2027-08-20",
+      "allDay": false,
+      "startAt": "2027-08-20T08:00:00.000Z",
+      "endAt": "2027-08-20T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:34.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
+    },
+    {
       "id": "68i9sq1qbvg7688s7lgfoethh4@google.com:2027-08-23T08:00:00.000Z",
       "uid": "68i9sq1qbvg7688s7lgfoethh4@google.com",
       "title": "歐元區-服務業採購經理人指數[NMI]",
@@ -7428,6 +8028,36 @@
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
     },
     {
+      "id": "4fpcj27nep2aam8c8n5fgd0220@google.com:2027-08-26T06:00:00.000Z",
+      "uid": "4fpcj27nep2aam8c8n5fgd0220@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-08-26",
+      "allDay": false,
+      "startAt": "2027-08-26T06:00:00.000Z",
+      "endAt": "2027-08-26T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:25.000Z",
+      "chartUrl": "https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "5djrlr3cd19fhpc8utgi93qimk@google.com:2027-08-26T06:00:00.000Z",
+      "uid": "5djrlr3cd19fhpc8utgi93qimk@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.mehttps://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-08-26",
+      "allDay": false,
+      "startAt": "2027-08-26T06:00:00.000Z",
+      "endAt": "2027-08-26T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:44.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "thidv2fro7n7cv5lj0k91gaq2g@google.com:2027-08-26T12:30:00.000Z",
       "uid": "thidv2fro7n7cv5lj0k91gaq2g@google.com",
       "title": "美國-初次申請失業救濟金人數",
@@ -7443,6 +8073,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
+      "id": "g9sbffr1qnm56bcvbqvr1scvoc@google.com:2027-08-27T08:00:00.000Z",
+      "uid": "g9sbffr1qnm56bcvbqvr1scvoc@google.com",
+      "title": "台灣-景氣對策信號分數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "date": "2027-08-27",
+      "allDay": false,
+      "startAt": "2027-08-27T08:00:00.000Z",
+      "endAt": "2027-08-27T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:51.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
+    },
+    {
       "id": "6gipgrtgeabqsn6b5ghhdedts4@google.com:2027-08-30T09:00:00.000Z",
       "uid": "6gipgrtgeabqsn6b5ghhdedts4@google.com",
       "title": "歐元區-經濟信心指數",
@@ -7456,6 +8101,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-03T19:41:23.000Z",
       "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
+    },
+    {
+      "id": "1aaca27h8ub29g9hatuim3428s@google.com:2027-08-31T08:00:00.000Z",
+      "uid": "1aaca27h8ub29g9hatuim3428s@google.com",
+      "title": "台灣-實質國內生產毛額[GDP]-(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar",
+      "date": "2027-08-31",
+      "allDay": false,
+      "startAt": "2027-08-31T08:00:00.000Z",
+      "endAt": "2027-08-31T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:07.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
     },
     {
       "id": "0d82parbtd5oeba48514a5skb0@google.com:2027-09-01T14:30:00.000Z",
@@ -7548,6 +8208,21 @@
       "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar"
     },
     {
+      "id": "mhk11lmtu0d4326r577t730ges@google.com:2027-09-03T08:00:00.000Z",
+      "uid": "mhk11lmtu0d4326r577t730ges@google.com",
+      "title": "台灣-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "date": "2027-09-03",
+      "allDay": false,
+      "startAt": "2027-09-03T08:00:00.000Z",
+      "endAt": "2027-09-03T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:08.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
+    },
+    {
       "id": "rhdfeasi967nq887ss8ide4gt4@google.com:2027-09-03T12:30:00.000Z",
       "uid": "rhdfeasi967nq887ss8ide4gt4@google.com",
       "title": "美國-失業率",
@@ -7606,6 +8281,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:48:04.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "o9p27f7tvgkgs88043bnvbqt1o@google.com:2027-09-09T08:00:00.000Z",
+      "uid": "o9p27f7tvgkgs88043bnvbqt1o@google.com",
+      "title": "台灣-出口值(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "date": "2027-09-09",
+      "allDay": false,
+      "startAt": "2027-09-09T08:00:00.000Z",
+      "endAt": "2027-09-09T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:21.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
     },
     {
       "id": "t4fnh3iegi3kco11u05qdp89l4@google.com:2027-09-09T12:15:00.000Z",
@@ -7818,6 +8508,21 @@
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
     },
     {
+      "id": "660eq0jdsn2l7gsb6807rmolok@google.com:2027-09-21T08:00:00.000Z",
+      "uid": "660eq0jdsn2l7gsb6807rmolok@google.com",
+      "title": "台灣-外銷訂單(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "date": "2027-09-21",
+      "allDay": false,
+      "startAt": "2027-09-21T08:00:00.000Z",
+      "endAt": "2027-09-21T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:35.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
+    },
+    {
       "id": "mj6tcrvakt9sa1v7gcj6e9qt0s@google.com:2027-09-22T14:30:00.000Z",
       "uid": "mj6tcrvakt9sa1v7gcj6e9qt0s@google.com",
       "title": "美國-原油庫存(週變動)",
@@ -7936,6 +8641,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-07T19:43:24.000Z",
       "chartUrl": "https://www.macromicro.me/collections/58/jp-manufacturing-service/797/jp-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "dnhgc6q0qv18h8lq2iv82s3j3o@google.com:2027-09-27T08:00:00.000Z",
+      "uid": "dnhgc6q0qv18h8lq2iv82s3j3o@google.com",
+      "title": "台灣-景氣對策信號分數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "date": "2027-09-27",
+      "allDay": false,
+      "startAt": "2027-09-27T08:00:00.000Z",
+      "endAt": "2027-09-27T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:52.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
     },
     {
       "id": "rhh9p3d82cohm8qrns8oc6jim4@google.com:2027-09-28T04:30:00.000Z",
@@ -8058,6 +8778,21 @@
       "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar"
     },
     {
+      "id": "slbm3d3vtvkco59bipal8fnkbc@google.com:2027-10-05T08:00:00.000Z",
+      "uid": "slbm3d3vtvkco59bipal8fnkbc@google.com",
+      "title": "台灣-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "date": "2027-10-05",
+      "allDay": false,
+      "startAt": "2027-10-05T08:00:00.000Z",
+      "endAt": "2027-10-05T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:10.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
+    },
+    {
       "id": "do9efcosk5s52u9l559tbvp8as@google.com:2027-10-06T14:30:00.000Z",
       "uid": "do9efcosk5s52u9l559tbvp8as@google.com",
       "title": "美國-原油庫存(週變動)",
@@ -8131,6 +8866,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:40:33.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
+    },
+    {
+      "id": "jma5hdtsrcsr910okbtfqau634@google.com:2027-10-08T08:00:00.000Z",
+      "uid": "jma5hdtsrcsr910okbtfqau634@google.com",
+      "title": "台灣-出口值(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "date": "2027-10-08",
+      "allDay": false,
+      "startAt": "2027-10-08T08:00:00.000Z",
+      "endAt": "2027-10-08T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:22.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
     },
     {
       "id": "l6997abuh9kv813r8f3eve4pqk@google.com:2027-10-08T12:30:00.000Z",
@@ -8253,6 +9003,21 @@
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative?utm_medium=calendar"
     },
     {
+      "id": "69183nm3ccm65ujordvih25aao@google.com:2027-10-15T06:00:00.000Z",
+      "uid": "69183nm3ccm65ujordvih25aao@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.mehttps://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-10-15",
+      "allDay": false,
+      "startAt": "2027-10-15T06:00:00.000Z",
+      "endAt": "2027-10-15T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:46.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "bm0qao6kaok3t92tksnl78hdlc@google.com:2027-10-15T12:30:00.000Z",
       "uid": "bm0qao6kaok3t92tksnl78hdlc@google.com",
       "title": "美國-生產者物價指數[PPI] (NSA,年增率)",
@@ -8283,6 +9048,21 @@
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
     },
     {
+      "id": "tp5u6oc0odv4nqt51rjov5qic4@google.com:2027-10-15T06:00:00.000Z",
+      "uid": "tp5u6oc0odv4nqt51rjov5qic4@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-10-15",
+      "allDay": false,
+      "startAt": "2027-10-15T06:00:00.000Z",
+      "endAt": "2027-10-15T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:27.000Z",
+      "chartUrl": "https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
       "id": "u85hg8mmpbfopehi2ektfuev18@google.com:2027-10-14T16:00:00.000Z",
       "uid": "u85hg8mmpbfopehi2ektfuev18@google.com",
       "title": "美國-原油庫存(週變動)",
@@ -8311,6 +9091,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-08T19:49:06.000Z",
       "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
+      "id": "h8t6kr9tvst6m0aqecrm5t5d98@google.com:2027-10-20T08:00:00.000Z",
+      "uid": "h8t6kr9tvst6m0aqecrm5t5d98@google.com",
+      "title": "台灣-外銷訂單(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "date": "2027-10-20",
+      "allDay": false,
+      "startAt": "2027-10-20T08:00:00.000Z",
+      "endAt": "2027-10-20T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:37.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
     },
     {
       "id": "i01ols5ap2a527in2it0rd5lq8@google.com:2027-10-20T14:30:00.000Z",
@@ -8523,6 +9318,36 @@
       "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
+      "id": "biclkf9novbc3ic6ft8apb2t90@google.com:2027-10-29T08:00:00.000Z",
+      "uid": "biclkf9novbc3ic6ft8apb2t90@google.com",
+      "title": "台灣-景氣對策信號分數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "date": "2027-10-29",
+      "allDay": false,
+      "startAt": "2027-10-29T08:00:00.000Z",
+      "endAt": "2027-10-29T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:53.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
+    },
+    {
+      "id": "enrs2gdil29gaoaocqr7s4fs4k@google.com:2027-10-29T08:00:00.000Z",
+      "uid": "enrs2gdil29gaoaocqr7s4fs4k@google.com",
+      "title": "台灣-實質國內生產毛額[GDP]-(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar",
+      "date": "2027-10-29",
+      "allDay": false,
+      "startAt": "2027-10-29T08:00:00.000Z",
+      "endAt": "2027-10-29T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:03.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
+    },
+    {
       "id": "j99f3rmt073gebgf9nh414unmo@google.com:2027-10-29T03:00:00.000Z",
       "uid": "j99f3rmt073gebgf9nh414unmo@google.com",
       "title": "日本-基準利率",
@@ -8611,6 +9436,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-04T19:45:30.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
+    },
+    {
+      "id": "hfjt1v5sikg4clfer8jnj9qlpo@google.com:2027-11-03T08:00:00.000Z",
+      "uid": "hfjt1v5sikg4clfer8jnj9qlpo@google.com",
+      "title": "台灣-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "date": "2027-11-03",
+      "allDay": false,
+      "startAt": "2027-11-03T08:00:00.000Z",
+      "endAt": "2027-11-03T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:11.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
     },
     {
       "id": "j7jo74i1fevv2q54446t9tjr1c@google.com:2027-11-03T12:15:00.000Z",
@@ -8716,6 +9556,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:42:42.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar"
+    },
+    {
+      "id": "2vq3donmv1t6l8gv32c9va8hks@google.com:2027-11-09T08:00:00.000Z",
+      "uid": "2vq3donmv1t6l8gv32c9va8hks@google.com",
+      "title": "台灣-出口值(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "date": "2027-11-09",
+      "allDay": false,
+      "startAt": "2027-11-09T08:00:00.000Z",
+      "endAt": "2027-11-09T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:23.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
     },
     {
       "id": "15pu9g5uk0ioea77v9mts9qvtg@google.com:2027-11-10T13:30:00.000Z",
@@ -8973,6 +9828,21 @@
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
     },
     {
+      "id": "l6f8h1v2rcn7u98c2jei43a14o@google.com:2027-11-23T08:00:00.000Z",
+      "uid": "l6f8h1v2rcn7u98c2jei43a14o@google.com",
+      "title": "台灣-外銷訂單(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "date": "2027-11-23",
+      "allDay": false,
+      "startAt": "2027-11-23T08:00:00.000Z",
+      "endAt": "2027-11-23T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:38.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
+    },
+    {
       "id": "32didrs53dj08komlanbi67ecc@google.com:2027-11-24T00:30:00.000Z",
       "uid": "32didrs53dj08komlanbi67ecc@google.com",
       "title": "日本-製造業採購經理人指數[PMI]",
@@ -9048,6 +9918,51 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "1i7li4ur81in9nu52ad2r3p8fk@google.com:2027-11-25T06:00:00.000Z",
+      "uid": "1i7li4ur81in9nu52ad2r3p8fk@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.mehttps://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-11-25",
+      "allDay": false,
+      "startAt": "2027-11-25T06:00:00.000Z",
+      "endAt": "2027-11-25T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:48.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "cl2rd7rqcfijfl4vsjs3v8l00o@google.com:2027-11-25T06:00:00.000Z",
+      "uid": "cl2rd7rqcfijfl4vsjs3v8l00o@google.com",
+      "title": "南韓-基準利率",
+      "description": "MM圖表連結: https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar",
+      "date": "2027-11-25",
+      "allDay": false,
+      "startAt": "2027-11-25T06:00:00.000Z",
+      "endAt": "2027-11-25T06:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:30.000Z",
+      "chartUrl": "https://www.macromicro.me/charts/38080/south-korea-interest-rate?utm_medium=calendar"
+    },
+    {
+      "id": "1aon108jklkq98jpkknv25638c@google.com:2027-11-26T08:00:00.000Z",
+      "uid": "1aon108jklkq98jpkknv25638c@google.com",
+      "title": "台灣-景氣對策信號分數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "date": "2027-11-26",
+      "allDay": false,
+      "startAt": "2027-11-26T08:00:00.000Z",
+      "endAt": "2027-11-26T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:54.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
+    },
+    {
       "id": "6k8mtqhifebkse5oqniuvc6m0o@google.com:2027-11-29T10:00:00.000Z",
       "uid": "6k8mtqhifebkse5oqniuvc6m0o@google.com",
       "title": "歐元區-經濟信心指數",
@@ -9061,6 +9976,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-03T19:41:31.000Z",
       "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
+    },
+    {
+      "id": "tvdi68fpobvu607jlvrl1i4n4k@google.com:2027-11-30T08:00:00.000Z",
+      "uid": "tvdi68fpobvu607jlvrl1i4n4k@google.com",
+      "title": "台灣-實質國內生產毛額[GDP]-(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar",
+      "date": "2027-11-30",
+      "allDay": false,
+      "startAt": "2027-11-30T08:00:00.000Z",
+      "endAt": "2027-11-30T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:09.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
     },
     {
       "id": "40our0g1usu91bb6s29fon9fec@google.com:2027-12-01T15:00:00.000Z",
@@ -9183,6 +10113,21 @@
       "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar"
     },
     {
+      "id": "qdhe5bndpvho256d0m2j0o3ra4@google.com:2027-12-03T08:00:00.000Z",
+      "uid": "qdhe5bndpvho256d0m2j0o3ra4@google.com",
+      "title": "台灣-製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "date": "2027-12-03",
+      "allDay": false,
+      "startAt": "2027-12-03T08:00:00.000Z",
+      "endAt": "2027-12-03T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:46:12.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
+    },
+    {
       "id": "70jdo1a0mtc453pn9tl0g3elj8@google.com:2027-12-08T14:45:00.000Z",
       "uid": "70jdo1a0mtc453pn9tl0g3elj8@google.com",
       "title": "加拿大-基準利率",
@@ -9211,6 +10156,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-04T19:45:43.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
+    },
+    {
+      "id": "g5has8ua3sqtmopjafc7umspic@google.com:2027-12-08T08:00:00.000Z",
+      "uid": "g5has8ua3sqtmopjafc7umspic@google.com",
+      "title": "台灣-出口值(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "date": "2027-12-08",
+      "allDay": false,
+      "startAt": "2027-12-08T08:00:00.000Z",
+      "endAt": "2027-12-08T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:25.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
     },
     {
       "id": "pp70egjk5rtcphdi8tve2ig11s@google.com:2027-12-07T17:00:00.000Z",
@@ -9271,6 +10231,36 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:48:39.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "7ac5stk2l35lqra807k20p7sjs@google.com:2027-12-10T13:30:00.000Z",
+      "uid": "7ac5stk2l35lqra807k20p7sjs@google.com",
+      "title": "美國-消費者物價指數[CPI] (NSA,年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/10/cpi?utm_medium=calendar",
+      "date": "2027-12-10",
+      "allDay": false,
+      "startAt": "2027-12-10T13:30:00.000Z",
+      "endAt": "2027-12-10T14:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-11-11T19:41:41.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/10/cpi?utm_medium=calendar"
+    },
+    {
+      "id": "psoakv05scegnqsje8r78ahqj4@google.com:2027-12-10T10:00:00.000Z",
+      "uid": "psoakv05scegnqsje8r78ahqj4@google.com",
+      "title": "OPEC 月報",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar",
+      "date": "2027-12-10",
+      "allDay": false,
+      "startAt": "2027-12-10T10:00:00.000Z",
+      "endAt": "2027-12-10T10:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2025-12-15T19:42:17.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar"
     }
   ]
 }
