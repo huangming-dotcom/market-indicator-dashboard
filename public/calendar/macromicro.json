@@ -6,47 +6,17 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-10T11:09:29.608Z",
-  "lastSuccessAt": "2026-12-10T11:09:29.608Z",
+  "lastAttemptAt": "2026-12-11T02:50:27.380Z",
+  "lastSuccessAt": "2026-12-11T02:50:27.380Z",
   "status": "success",
   "message": null,
-  "rawHash": "0275f6b62702eaa13f200019d5e63ee270c7ef4efcba5ab143ba4e165e50d689",
+  "rawHash": "ed66da8b827240aa5b0eb0143819bf967452fdefdab0806590a047484ac9fe9f",
   "coverage": {
-    "start": "2026-09-11",
-    "end": "2027-12-11"
+    "start": "2026-09-12",
+    "end": "2027-12-12"
   },
   "sourceEventCount": 2961,
   "events": [
-    {
-      "id": "lecg81bkmeaum4s2vkbb122a38@google.com:2026-09-11T14:00:00.000Z",
-      "uid": "lecg81bkmeaum4s2vkbb122a38@google.com",
-      "title": "美國-密大消費者信心指數",
-      "description": "市場預期: 51.0\n前值:  51.7\nMM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar",
-      "date": "2026-09-11",
-      "allDay": false,
-      "startAt": "2026-09-11T14:00:00.000Z",
-      "endAt": "2026-09-11T14:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-10T19:39:06.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar"
-    },
-    {
-      "id": "t4f3fo9d00e1r8t3pmeic6nhq0@google.com:2026-09-11T12:30:00.000Z",
-      "uid": "t4f3fo9d00e1r8t3pmeic6nhq0@google.com",
-      "title": "美國-消費者物價指數[CPI] (NSA,年增率)",
-      "description": "市場預期: 3.40%\n前值:  3.36%\nMM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/10/cpi?utm_medium=calendar",
-      "date": "2026-09-11",
-      "allDay": false,
-      "startAt": "2026-09-11T12:30:00.000Z",
-      "endAt": "2026-09-11T13:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-05T19:39:20.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/10/cpi?utm_medium=calendar"
-    },
     {
       "id": "1ctr0ob5qdp95pmtiqcdvm9ls0@google.com:2026-09-11T16:00:00.000Z",
       "uid": "1ctr0ob5qdp95pmtiqcdvm9ls0@google.com",
@@ -2676,7 +2646,7 @@
       "id": "05a6n73r5nk29ut4lqeega8o70@google.com:2026-12-16T15:30:00.000Z",
       "uid": "05a6n73r5nk29ut4lqeega8o70@google.com",
       "title": "美國-原油庫存(週變動)",
-      "description": "前值:  3288.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
+      "description": "前值:  2361.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
       "date": "2026-12-16",
       "allDay": false,
       "startAt": "2026-12-16T15:30:00.000Z",
@@ -2684,7 +2654,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-04T19:40:05.000Z",
+      "updatedAt": "2026-12-10T19:39:26.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
@@ -2826,7 +2796,7 @@
       "id": "srv410uknbe041vo2issj322hg@google.com:2026-12-17T13:30:00.000Z",
       "uid": "srv410uknbe041vo2issj322hg@google.com",
       "title": "美國-初次申請失業救濟金人數",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
+      "description": "前值:  193000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
       "date": "2026-12-17",
       "allDay": false,
       "startAt": "2026-12-17T13:30:00.000Z",
@@ -2834,7 +2804,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-11-11T19:47:12.000Z",
+      "updatedAt": "2026-12-10T19:39:13.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
@@ -2901,7 +2871,7 @@
       "id": "0c940l3v9is8pf05c7mujo69dk@google.com:2026-12-23T13:30:00.000Z",
       "uid": "0c940l3v9is8pf05c7mujo69dk@google.com",
       "title": "美國-實質國內生產毛額[GDP]-(SAAR, 季增年率)",
-      "description": "前值: 4.30%\nMM圖表連結: https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar",
+      "description": "前值:  4.30%\nMM圖表連結: https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar",
       "date": "2026-12-23",
       "allDay": false,
       "startAt": "2026-12-23T13:30:00.000Z",
@@ -2909,14 +2879,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-09T19:39:56.000Z",
+      "updatedAt": "2026-12-10T19:39:53.000Z",
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
     },
     {
       "id": "2n8963d9it8qjlf5l47sq89bgo@google.com:2026-12-23T15:30:00.000Z",
       "uid": "2n8963d9it8qjlf5l47sq89bgo@google.com",
       "title": "美國-原油庫存(週變動)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
+      "description": "前值:  2361.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
       "date": "2026-12-23",
       "allDay": false,
       "startAt": "2026-12-23T15:30:00.000Z",
@@ -2924,14 +2894,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-12-18T19:41:57.000Z",
+      "updatedAt": "2026-12-10T19:39:30.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
       "id": "cmlhf55u18hh9gpflo2kia71no@google.com:2026-12-23T13:30:00.000Z",
       "uid": "cmlhf55u18hh9gpflo2kia71no@google.com",
       "title": "美國-個人消費支出物價指數[PCE]-(年增率)",
-      "description": "前值: 3.84%\nMM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/25/pce-price?utm_medium=calendar",
+      "description": "前值:  3.84%\nMM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/25/pce-price?utm_medium=calendar",
       "date": "2026-12-23",
       "allDay": false,
       "startAt": "2026-12-23T13:30:00.000Z",
@@ -2939,7 +2909,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-09T19:39:06.000Z",
+      "updatedAt": "2026-12-10T19:39:06.000Z",
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/25/pce-price?utm_medium=calendar"
     },
     {
@@ -3704,7 +3674,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-09T19:44:57.000Z",
+      "updatedAt": "2026-12-10T19:40:14.000Z",
       "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
     },
     {
