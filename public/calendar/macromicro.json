@@ -6,16 +6,16 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-13T09:56:57.664Z",
-  "lastSuccessAt": "2026-12-13T09:56:57.664Z",
+  "lastAttemptAt": "2026-12-14T01:16:07.292Z",
+  "lastSuccessAt": "2026-12-14T01:16:07.292Z",
   "status": "success",
   "message": null,
-  "rawHash": "37f971f6161202c2ab015eb051fae20fe273b8c75ee36ea8b168d355cc347dd4",
+  "rawHash": "fa8ba470f4b56424e29d1322a897b6713c52f82adb4e79f21fced899151c78c0",
   "coverage": {
-    "start": "2026-09-14",
-    "end": "2027-12-14"
+    "start": "2026-09-15",
+    "end": "2027-12-15"
   },
-  "sourceEventCount": 2961,
+  "sourceEventCount": 2960,
   "events": [
     {
       "id": "321iq972mg59h493418k85e7tg@google.com:2026-09-15T02:00:00.000Z",
@@ -2493,21 +2493,6 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
-      "id": "igau2u5gmre98c3hpph5i4cggg@google.com:2026-12-11T09:00:00.000Z",
-      "uid": "igau2u5gmre98c3hpph5i4cggg@google.com",
-      "title": "IEA月報",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar",
-      "date": "2026-12-11",
-      "allDay": false,
-      "startAt": "2026-12-11T09:00:00.000Z",
-      "endAt": "2026-12-11T09:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2025-12-15T19:39:42.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar"
-    },
-    {
       "id": "rnc5h0s6vduf08qsq2fagu658k@google.com:2026-12-10T17:00:00.000Z",
       "uid": "rnc5h0s6vduf08qsq2fagu658k@google.com",
       "title": "美國農業部供需預測報告",
@@ -2916,7 +2901,7 @@
       "id": "l0lnrkuiguv5cel41qm43ntvp8@google.com:2026-12-27T01:30:00.000Z",
       "uid": "l0lnrkuiguv5cel41qm43ntvp8@google.com",
       "title": "中國-工業企業利潤(累計年增率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "description": "前值:  16.00%\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
       "date": "2026-12-27",
       "allDay": false,
       "startAt": "2026-12-27T01:30:00.000Z",
@@ -2924,7 +2909,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-05-22T19:42:45.000Z",
+      "updatedAt": "2026-12-13T19:39:43.000Z",
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
     },
     {
