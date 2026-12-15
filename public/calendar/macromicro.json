@@ -6,77 +6,17 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-14T10:34:42.818Z",
-  "lastSuccessAt": "2026-12-14T10:34:42.818Z",
+  "lastAttemptAt": "2026-12-15T06:58:35.062Z",
+  "lastSuccessAt": "2026-12-15T06:58:35.062Z",
   "status": "success",
   "message": null,
-  "rawHash": "d04bda90ab579645c0270e8ac2512771240fdaa192f252ddf49098a5f2ce6744",
+  "rawHash": "67525d82577a2b3f253c8261e06d1641a4e4fa9c6be667a0adcb2e0eac905e67",
   "coverage": {
-    "start": "2026-09-15",
-    "end": "2027-12-15"
+    "start": "2026-09-16",
+    "end": "2027-12-16"
   },
-  "sourceEventCount": 2960,
+  "sourceEventCount": 2971,
   "events": [
-    {
-      "id": "321iq972mg59h493418k85e7tg@google.com:2026-09-15T02:00:00.000Z",
-      "uid": "321iq972mg59h493418k85e7tg@google.com",
-      "title": "中國-固定資產投資完成額(累計年增率)",
-      "description": "市場預期: -7.10%\n前值: -6.70%\nMM圖表連結: https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar",
-      "date": "2026-09-15",
-      "allDay": false,
-      "startAt": "2026-09-15T02:00:00.000Z",
-      "endAt": "2026-09-15T02:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-15T19:39:46.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar"
-    },
-    {
-      "id": "3km3vooh32pn7g2dkkglke0sl4@google.com:2026-09-15T02:00:00.000Z",
-      "uid": "3km3vooh32pn7g2dkkglke0sl4@google.com",
-      "title": "中國-工業增加值 (年增率)",
-      "description": "市場預期: 4.80%\n前值:  4.50%\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
-      "date": "2026-09-15",
-      "allDay": false,
-      "startAt": "2026-09-15T02:00:00.000Z",
-      "endAt": "2026-09-15T02:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-11T19:40:53.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
-    },
-    {
-      "id": "it21sp9965f4pi5qa93r3h5jo0@google.com:2026-09-15T02:00:00.000Z",
-      "uid": "it21sp9965f4pi5qa93r3h5jo0@google.com",
-      "title": "中國-社會消費品零售總額 (年增率)",
-      "description": "市場預期: 0.70%\n前值:  0.60%\nMM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
-      "date": "2026-09-15",
-      "allDay": false,
-      "startAt": "2026-09-15T02:00:00.000Z",
-      "endAt": "2026-09-15T02:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-15T19:39:39.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
-    },
-    {
-      "id": "j3q36tne56bqjrv6i27hfcd8p8@google.com:2026-09-15T02:00:00.000Z",
-      "uid": "j3q36tne56bqjrv6i27hfcd8p8@google.com",
-      "title": "中國-房地產開發投資(累計年增率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar",
-      "date": "2026-09-15",
-      "allDay": false,
-      "startAt": "2026-09-15T02:00:00.000Z",
-      "endAt": "2026-09-15T02:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-05-22T19:41:39.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
-    },
     {
       "id": "5hk5lmn8mgicrnltc14fd7hibg@google.com:2026-09-16T06:00:00.000Z",
       "uid": "5hk5lmn8mgicrnltc14fd7hibg@google.com",
@@ -2508,21 +2448,6 @@
       "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
     },
     {
-      "id": "eunge0lhpgpgevsfe1c98htsco@google.com:2026-12-14T10:00:00.000Z",
-      "uid": "eunge0lhpgpgevsfe1c98htsco@google.com",
-      "title": "OPEC 月報",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar",
-      "date": "2026-12-14",
-      "allDay": false,
-      "startAt": "2026-12-14T10:00:00.000Z",
-      "endAt": "2026-12-14T10:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2025-12-15T19:41:44.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar"
-    },
-    {
       "id": "nl5hc8p5rr7r6bqm6e7hktkhhk@google.com:2026-12-14T00:00:00.000Z",
       "uid": "nl5hc8p5rr7r6bqm6e7hktkhhk@google.com",
       "title": "日本-短觀調查-大型製造業信心",
@@ -2571,7 +2496,7 @@
       "id": "8hqk4dt2eqe5mp1og525gljn7s@google.com:2026-12-15T13:30:00.000Z",
       "uid": "8hqk4dt2eqe5mp1og525gljn7s@google.com",
       "title": "美國-生產者物價指數[PPI] (NSA,年增率)",
-      "description": "前值:  6.52%\nMM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar",
+      "description": "市場預期: 5.90%\n前值:  6.52%\nMM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar",
       "date": "2026-12-15",
       "allDay": false,
       "startAt": "2026-12-15T13:30:00.000Z",
@@ -2579,7 +2504,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-02T19:39:41.000Z",
+      "updatedAt": "2026-12-14T19:39:17.000Z",
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar"
     },
     {
@@ -2916,7 +2841,7 @@
       "id": "6ec8mdcts1517rmid9072kv7p8@google.com:2026-12-28T08:00:00.000Z",
       "uid": "6ec8mdcts1517rmid9072kv7p8@google.com",
       "title": "台灣-景氣對策信號分數",
-      "description": "前值: 40.0000\nMM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "description": "前值: 40.0\nMM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
       "date": "2026-12-28",
       "allDay": false,
       "startAt": "2026-12-28T08:00:00.000Z",
@@ -2924,7 +2849,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-09T19:39:59.000Z",
+      "updatedAt": "2026-12-14T19:39:56.000Z",
       "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
     },
     {
@@ -2946,7 +2871,7 @@
       "id": "f3oom8s63mohv78gjt03tiotuc@google.com:2026-12-31T01:30:00.000Z",
       "uid": "f3oom8s63mohv78gjt03tiotuc@google.com",
       "title": "中國-官方製造業採購經理人指數[PMI]",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "description": "前值: 49.4000\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
       "date": "2026-12-31",
       "allDay": false,
       "startAt": "2026-12-31T01:30:00.000Z",
@@ -2954,7 +2879,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-05-18T19:40:31.000Z",
+      "updatedAt": "2026-12-14T19:39:34.000Z",
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
     },
     {
@@ -3648,6 +3573,21 @@
       "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
     },
     {
+      "id": "u9tijk7dqjb3a14ponk6barfck@google.com:2027-01-31T01:30:00.000Z",
+      "uid": "u9tijk7dqjb3a14ponk6barfck@google.com",
+      "title": "中國-官方製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "date": "2027-01-31",
+      "allDay": false,
+      "startAt": "2027-01-31T01:30:00.000Z",
+      "endAt": "2027-01-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-14T19:40:17.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
+    },
+    {
       "id": "ot49uleo6vts6scoq48op6fsd0@google.com:2027-02-01T15:00:00.000Z",
       "uid": "ot49uleo6vts6scoq48op6fsd0@google.com",
       "title": "美國-ISM製造業指數[PMI]",
@@ -4278,6 +4218,21 @@
       "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
     },
     {
+      "id": "656qvsmnmr1uarvch2cfjfcm08@google.com:2027-02-28T01:30:00.000Z",
+      "uid": "656qvsmnmr1uarvch2cfjfcm08@google.com",
+      "title": "中國-官方製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "date": "2027-02-28",
+      "allDay": false,
+      "startAt": "2027-02-28T01:30:00.000Z",
+      "endAt": "2027-02-28T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-14T19:40:19.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
+    },
+    {
       "id": "0lsquuv2pnmce3om798ql9lvj8@google.com:2027-03-01T15:00:00.000Z",
       "uid": "0lsquuv2pnmce3om798ql9lvj8@google.com",
       "title": "美國-ISM製造業指數[PMI]",
@@ -4891,6 +4846,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:44:45.000Z",
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
+    },
+    {
+      "id": "7enek8ifhcvbicpl1rg8m084jk@google.com:2027-03-31T01:30:00.000Z",
+      "uid": "7enek8ifhcvbicpl1rg8m084jk@google.com",
+      "title": "中國-官方製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "date": "2027-03-31",
+      "allDay": false,
+      "startAt": "2027-03-31T01:30:00.000Z",
+      "endAt": "2027-03-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-14T19:40:22.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
     },
     {
       "id": "abfuae7sn37d4vmjk13ub6ppg4@google.com:2027-03-31T14:30:00.000Z",
@@ -5613,6 +5583,21 @@
       "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar"
     },
     {
+      "id": "n4dlvksj6irmckf5kihunt91a8@google.com:2027-04-30T01:30:00.000Z",
+      "uid": "n4dlvksj6irmckf5kihunt91a8@google.com",
+      "title": "中國-官方製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "date": "2027-04-30",
+      "allDay": false,
+      "startAt": "2027-04-30T01:30:00.000Z",
+      "endAt": "2027-04-30T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-14T19:40:24.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
+    },
+    {
       "id": "90pok4r7as0okam8jtk8j6138o@google.com:2027-05-03T14:00:00.000Z",
       "uid": "90pok4r7as0okam8jtk8j6138o@google.com",
       "title": "美國-ISM製造業指數[PMI]",
@@ -6196,6 +6181,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-09T19:45:06.000Z",
       "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
+    },
+    {
+      "id": "sbl0cpl520o0etfn3fhk814vcs@google.com:2027-05-31T01:30:00.000Z",
+      "uid": "sbl0cpl520o0etfn3fhk814vcs@google.com",
+      "title": "中國-官方製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "date": "2027-05-31",
+      "allDay": false,
+      "startAt": "2027-05-31T01:30:00.000Z",
+      "endAt": "2027-05-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-14T19:40:27.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
     },
     {
       "id": "lhgajjec1ru1rvu3p4d7vtks6c@google.com:2027-06-01T14:00:00.000Z",
@@ -6811,6 +6811,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-04T19:44:41.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
+    },
+    {
+      "id": "kv36iuqp9dbnsnfsjvvhk9hk7c@google.com:2027-06-30T01:30:00.000Z",
+      "uid": "kv36iuqp9dbnsnfsjvvhk9hk7c@google.com",
+      "title": "中國-官方製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "date": "2027-06-30",
+      "allDay": false,
+      "startAt": "2027-06-30T01:30:00.000Z",
+      "endAt": "2027-06-30T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-14T19:40:29.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
     },
     {
       "id": "i1746vj7o94vur4ljueflhpbik@google.com:2027-07-01T14:00:00.000Z",
@@ -7458,6 +7473,21 @@
       "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar"
     },
     {
+      "id": "csph6oggjchlrnbkik8phlr6a8@google.com:2027-07-31T01:30:00.000Z",
+      "uid": "csph6oggjchlrnbkik8phlr6a8@google.com",
+      "title": "中國-官方製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "date": "2027-07-31",
+      "allDay": false,
+      "startAt": "2027-07-31T01:30:00.000Z",
+      "endAt": "2027-07-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-14T19:40:32.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
+    },
+    {
       "id": "n18e6poikb79seetagpfrd9ob4@google.com:2027-08-02T14:00:00.000Z",
       "uid": "n18e6poikb79seetagpfrd9ob4@google.com",
       "title": "美國-ISM製造業指數[PMI]",
@@ -8041,6 +8071,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-09T19:45:07.000Z",
       "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
+    },
+    {
+      "id": "sd410goeifld54tg04g4eva220@google.com:2027-08-31T01:30:00.000Z",
+      "uid": "sd410goeifld54tg04g4eva220@google.com",
+      "title": "中國-官方製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "date": "2027-08-31",
+      "allDay": false,
+      "startAt": "2027-08-31T01:30:00.000Z",
+      "endAt": "2027-08-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-14T19:40:34.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
     },
     {
       "id": "0d82parbtd5oeba48514a5skb0@google.com:2027-09-01T14:30:00.000Z",
@@ -8673,6 +8718,21 @@
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/25/pce-price?utm_medium=calendar"
     },
     {
+      "id": "p5rsb1iaio6dr2v1l7bfn9pduc@google.com:2027-09-30T01:30:00.000Z",
+      "uid": "p5rsb1iaio6dr2v1l7bfn9pduc@google.com",
+      "title": "中國-官方製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "date": "2027-09-30",
+      "allDay": false,
+      "startAt": "2027-09-30T01:30:00.000Z",
+      "endAt": "2027-09-30T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-14T19:40:37.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
+    },
+    {
       "id": "cpdtl453lum0tpllk8pqtihmqs@google.com:2027-10-01T14:00:00.000Z",
       "uid": "cpdtl453lum0tpllk8pqtihmqs@google.com",
       "title": "美國-ISM製造業指數[PMI]",
@@ -9303,6 +9363,21 @@
       "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar"
     },
     {
+      "id": "sg4ouq2p4fkl87dp7tjbejnc5s@google.com:2027-10-31T01:30:00.000Z",
+      "uid": "sg4ouq2p4fkl87dp7tjbejnc5s@google.com",
+      "title": "中國-官方製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "date": "2027-10-31",
+      "allDay": false,
+      "startAt": "2027-10-31T01:30:00.000Z",
+      "endAt": "2027-10-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-14T19:40:39.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
+    },
+    {
       "id": "gmt05iel6cvaf3ovdebb9r4adg@google.com:2027-11-01T14:00:00.000Z",
       "uid": "gmt05iel6cvaf3ovdebb9r4adg@google.com",
       "title": "美國-ISM製造業指數[PMI]",
@@ -9903,6 +9978,21 @@
       "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
+      "id": "3fv2m584aft0jm2ecm2kf7a6uc@google.com:2027-11-30T01:30:00.000Z",
+      "uid": "3fv2m584aft0jm2ecm2kf7a6uc@google.com",
+      "title": "中國-官方製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "date": "2027-11-30",
+      "allDay": false,
+      "startAt": "2027-11-30T01:30:00.000Z",
+      "endAt": "2027-11-30T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-14T19:40:41.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
+    },
+    {
       "id": "tvdi68fpobvu607jlvrl1i4n4k@google.com:2027-11-30T08:00:00.000Z",
       "uid": "tvdi68fpobvu607jlvrl1i4n4k@google.com",
       "title": "台灣-實質國內生產毛額[GDP]-(年增率)",
@@ -10185,6 +10275,66 @@
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
       "updatedAt": "2025-12-15T19:42:17.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar"
+    },
+    {
+      "id": "a5rclpfckgo45kq279v04utu4s@google.com:2027-12-15T13:30:00.000Z",
+      "uid": "a5rclpfckgo45kq279v04utu4s@google.com",
+      "title": "美國-生產者物價指數[PPI] (NSA,年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar",
+      "date": "2027-12-15",
+      "allDay": false,
+      "startAt": "2027-12-15T13:30:00.000Z",
+      "endAt": "2027-12-15T14:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-11-11T19:42:14.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar"
+    },
+    {
+      "id": "biapr4ebeggpbhaumrsr505uf4@google.com:2027-12-15T13:30:00.000Z",
+      "uid": "biapr4ebeggpbhaumrsr505uf4@google.com",
+      "title": "美國-零售銷售(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar",
+      "date": "2027-12-15",
+      "allDay": false,
+      "startAt": "2027-12-15T13:30:00.000Z",
+      "endAt": "2027-12-15T14:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-11-12T19:46:25.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
+    },
+    {
+      "id": "idgjsmiq67ce8ea72jj7r7bj08@google.com:2027-12-15T15:30:00.000Z",
+      "uid": "idgjsmiq67ce8ea72jj7r7bj08@google.com",
+      "title": "美國-原油庫存(週變動)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
+      "date": "2027-12-15",
+      "allDay": false,
+      "startAt": "2027-12-15T15:30:00.000Z",
+      "endAt": "2027-12-15T16:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-04T19:45:46.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
+    },
+    {
+      "id": "uv53cp98hvlps3t2pg7u1h798s@google.com:2027-12-15T09:00:00.000Z",
+      "uid": "uv53cp98hvlps3t2pg7u1h798s@google.com",
+      "title": "IEA月報",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar",
+      "date": "2027-12-15",
+      "allDay": false,
+      "startAt": "2027-12-15T09:00:00.000Z",
+      "endAt": "2027-12-15T09:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-04T19:46:13.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar"
     }
   ]
