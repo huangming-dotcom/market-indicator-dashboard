@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T10:08:09.621Z",
+  "generatedAt": "2026-12-16T19:35:58.745Z",
   "observations": [
     {
       "metricId": "brent",
@@ -65946,6 +65946,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-10-16",
+      "value": 2182.5,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-10-16",
       "value": 26140.03,
@@ -66720,6 +66740,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-10-16",
+      "value": 400.26,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -67597,6 +67636,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-10-19",
+      "value": 2152.2,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-10-19",
       "value": 26430.89,
@@ -68371,6 +68430,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-10-19",
+      "value": 394.05,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -69248,6 +69326,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-10-20",
+      "value": 2150.08,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-10-20",
       "value": 26424.82,
@@ -70022,6 +70120,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-10-20",
+      "value": 387.88,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -70899,6 +71016,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-10-21",
+      "value": 2159.68,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-10-21",
       "value": 26702.86,
@@ -71673,6 +71810,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-10-21",
+      "value": 395.42,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -72550,6 +72706,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-10-22",
+      "value": 2126.3,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-10-22",
       "value": 26008.86,
@@ -73324,6 +73500,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-10-22",
+      "value": 381.69,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -75367,6 +75562,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-10-27",
+      "value": 2092.64,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-10-27",
       "value": 26477.81,
@@ -76141,6 +76356,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-10-27",
+      "value": 379.2,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -77018,6 +77252,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-10-28",
+      "value": 2112.42,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-10-28",
       "value": 26549.85,
@@ -77792,6 +78046,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-10-28",
+      "value": 394.61,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -78669,6 +78942,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-10-29",
+      "value": 2099.59,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-10-29",
       "value": 26184.72,
@@ -79443,6 +79736,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-10-29",
+      "value": 387.37,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -80320,6 +80632,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-10-30",
+      "value": 2053.01,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-10-30",
       "value": 25437,
@@ -81094,6 +81426,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-10-30",
+      "value": 370.26,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -81971,6 +82322,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-02",
+      "value": 2044.12,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-11-02",
       "value": 25164.36,
@@ -82763,6 +83134,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-02",
+      "value": 369.24,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -83640,6 +84030,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-03",
+      "value": 1965.63,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-11-03",
       "value": 25372.01,
@@ -84412,6 +84822,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-03",
+      "value": 345.52,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -85289,6 +85718,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-04",
+      "value": 1909.19,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-11-04",
       "value": 25736.51,
@@ -86081,6 +86530,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-04",
+      "value": 343.5,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -86958,6 +87426,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-05",
+      "value": 1840.37,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-11-05",
       "value": 24315,
@@ -87750,6 +88238,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-05",
+      "value": 321.47,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -88627,6 +89134,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-06",
+      "value": 1699.74,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-11-06",
       "value": 24579.42,
@@ -89419,6 +89946,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-06",
+      "value": 304.02,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -90296,6 +90842,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-09",
+      "value": 1701.54,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-11-09",
       "value": 25253.14,
@@ -91088,6 +91654,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-09",
+      "value": 321.97,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -91965,6 +92550,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-10",
+      "value": 1693.09,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-11-10",
       "value": 25065.87,
@@ -92757,6 +93362,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-10",
+      "value": 332.97,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -93634,6 +94258,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-11",
+      "value": 1718.02,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "nasdaq",
       "date": "2026-11-11",
       "value": 25466.19,
@@ -94428,6 +95072,25 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "tpex",
+      "date": "2026-11-11",
+      "value": 344.11,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "turnover",
       "date": "2026-11-11",
       "value": 8762.95459349,
@@ -95193,6 +95856,26 @@
       "sessionStatus": "close",
       "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "marginOtc",
+      "date": "2026-11-12",
+      "value": 1700.77,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "nasdaq",
@@ -95987,6 +96670,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-12",
+      "value": 335.73,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "turnover",
@@ -96995,6 +97697,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-13",
+      "value": 1720.2,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-11-13",
       "value": 5365.98938,
@@ -97806,6 +98528,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-13",
+      "value": 342.41,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -98832,6 +99573,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-16",
+      "value": 1677.33,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-11-16",
       "value": 5244.97993,
@@ -99643,6 +100404,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-16",
+      "value": 319.12,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -100615,6 +101395,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-17",
+      "value": 1604.42,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-11-17",
       "value": 5087.21233,
@@ -101426,6 +102226,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-17",
+      "value": 306.61,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -102362,6 +103181,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-18",
+      "value": 1572.23,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-11-18",
       "value": 5080.2657,
@@ -103173,6 +104012,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-18",
+      "value": 307.55,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -104073,6 +104931,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-19",
+      "value": 1474.13,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-11-19",
       "value": 4843.6833,
@@ -104884,6 +105762,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-19",
+      "value": 285.33,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -105875,6 +106772,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-20",
+      "value": 1328.53,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-11-20",
       "value": 4352.27267,
@@ -106502,6 +107419,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-20",
+      "value": 263.31,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -107649,6 +108585,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-23",
+      "value": 1278.12,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-11-23",
       "value": 4338.07523,
@@ -108181,6 +109137,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-23",
+      "value": 270.9,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -109193,6 +110168,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-24",
+      "value": 1288.47,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-11-24",
       "value": 4535.05173,
@@ -109785,6 +110780,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-24",
+      "value": 293.23,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -110917,6 +111931,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-25",
+      "value": 1278.78,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-11-25",
       "value": 4341.37987,
@@ -111470,6 +112504,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-25",
+      "value": 275.97,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -112426,6 +113479,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-26",
+      "value": 1296.88,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-11-26",
       "value": 4344.84476,
@@ -112882,6 +113955,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-26",
+      "value": 289.84,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -113807,6 +114899,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-27",
+      "value": 1300.04,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-11-27",
       "value": 4301.71978,
@@ -114304,6 +115416,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-27",
+      "value": 285.77,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -115409,6 +116540,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-11-30",
+      "value": 1301.25,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-11-30",
       "value": 4310.64581,
@@ -115849,6 +117000,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-11-30",
+      "value": 303.09,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -116725,6 +117895,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-12-01",
+      "value": 1310.12,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-12-01",
       "value": 4340.52438,
@@ -117143,6 +118333,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-12-01",
+      "value": 317.46,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -117984,6 +119193,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-12-02",
+      "value": 1312.46,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-12-02",
       "value": 4341.79602,
@@ -118442,6 +119671,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-12-02",
+      "value": 310.92,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -119432,6 +120680,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-12-03",
+      "value": 1338.54,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-12-03",
       "value": 4378.91916,
@@ -119835,6 +121103,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-12-03",
+      "value": 324.92,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -120832,6 +122119,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-12-04",
+      "value": 1336.33,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-12-04",
       "value": 4369.8112,
@@ -121216,6 +122523,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-12-04",
+      "value": 317.9,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -122252,6 +123578,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-12-07",
+      "value": 1325.48,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-12-07",
       "value": 4276.40528,
@@ -122559,6 +123905,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-12-07",
+      "value": 300.13,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -123305,6 +124670,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-12-08",
+      "value": 1322.8,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-12-08",
       "value": 4290.94813,
@@ -123613,6 +124998,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-12-08",
+      "value": 304.39,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -124380,6 +125784,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-12-09",
+      "value": 1335.67,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-12-09",
       "value": 4292.00307,
@@ -124669,6 +126093,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-12-09",
+      "value": 302.13,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -125328,6 +126771,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-12-10",
+      "value": 1342.78,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-12-10",
       "value": 4334.0343,
@@ -125557,6 +127020,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-12-10",
+      "value": 310.27,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -126214,6 +127696,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-12-11",
+      "value": 1316.58,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-12-11",
       "value": 4238.24097,
@@ -126442,6 +127944,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-12-11",
+      "value": 290.7,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -127160,6 +128681,26 @@
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
     },
     {
+      "metricId": "marginOtc",
+      "date": "2026-12-14",
+      "value": 1298.49,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "marginTw",
       "date": "2026-12-14",
       "value": 4196.54018,
@@ -127331,6 +128872,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-12-14",
+      "value": 286.98,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -127763,6 +129323,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-12-15",
+      "value": 24.0285714285714,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-16T19:35:25.170Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-16T19:35:25.170Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "f740bbbc4e4d59a61adff0268682f5b732e4f83f67f0d632dada38e8a4d12fe7",
+      "sentiment": {
+        "rating": "extreme fear"
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-12-15",
       "value": -89.76774451,
@@ -127841,6 +129424,26 @@
       "rawHash": "4dace7fed9a1a7181245afdb1f14b9746d1f3be0ed2a23af0c4bf845f252beb5"
     },
     {
+      "metricId": "kospi",
+      "date": "2026-12-15",
+      "value": 5010.04,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^KS11",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1784419200&period2=1797638400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-16T19:35:03.975Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "KR",
+      "timezone": "Asia/Seoul",
+      "vintage": "2026-12-16T19:35:03.975Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "1cf653c683f79ff8f7e0efadb9734afb791afb31aa8ef94709a65f511c7fa568"
+    },
+    {
       "metricId": "marginOtc",
       "date": "2026-12-15",
       "value": 1285.91,
@@ -127859,6 +129462,26 @@
       "sessionStatus": "close",
       "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "marginOtc",
+      "date": "2026-12-15",
+      "value": 1285.91,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "marginTw",
@@ -127921,6 +129544,26 @@
       "rawHash": "87e1e873ec80d5e5fa83f3b27e78846426195c2fc441f7f4f83d1fcefece6b2e"
     },
     {
+      "metricId": "nasdaq",
+      "date": "2026-12-15",
+      "value": 23106.43,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^IXIC",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1784419200&period2=1797638400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-16T19:35:03.921Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-16T19:35:03.921Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "c122596678a1fc5eb89891c544aefffc58036aeb9450077419522f30f6dec727"
+    },
+    {
       "metricId": "nikkei",
       "date": "2026-12-15",
       "value": 58198.21,
@@ -127962,6 +129605,26 @@
       "rawHash": "b68269c7ee4c06055034cdde34b762eb1eaea9de9fd2f0c3be5b82e43aa03190"
     },
     {
+      "metricId": "nikkei",
+      "date": "2026-12-15",
+      "value": 58198.21,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^N225",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1784419200&period2=1797638400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-16T19:35:03.889Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "JP",
+      "timezone": "Asia/Tokyo",
+      "vintage": "2026-12-16T19:35:03.889Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "d7d4d89b61c0c816a05b16fd52ff49976d334614a1af18218848575852670a0a"
+    },
+    {
       "metricId": "sox",
       "date": "2026-12-15",
       "value": 8840.19,
@@ -128001,6 +129664,26 @@
       "sessionStatus": "close",
       "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
       "rawHash": "c98209611928c42541136c7654c50bebbcf673357d90d451df984027ab134952"
+    },
+    {
+      "metricId": "sox",
+      "date": "2026-12-15",
+      "value": 8840.19,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^SOX",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?period1=1784419200&period2=1797638400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-16T19:35:03.914Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-16T19:35:03.914Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "57e3699276e450aeda27a3c21424d72ee3258d885410b525442e8aec77fb88e3"
     },
     {
       "metricId": "sp500",
@@ -128062,6 +129745,26 @@
       "rawHash": "17686fb23d49aad4e841cae4e3e9ac99cd1c7660e620759f96b5980bdbb7fe4d"
     },
     {
+      "metricId": "sp500",
+      "date": "2026-12-15",
+      "value": 6893.46,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^GSPC",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1784419200&period2=1797638400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-16T19:35:03.890Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-16T19:35:03.890Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "1e4d2e16f1cfa2a8c679a77ab0bb5005b3c3427bd2fec919437dd367799c11ab"
+    },
+    {
       "metricId": "taiex",
       "date": "2026-12-15",
       "value": 36102.06,
@@ -128097,6 +129800,25 @@
       "method": "official-api",
       "sessionStatus": "close",
       "rawHash": "5c5b7c45d2b5453c0e8bed7729f0429d5610a47379ca6b8537b39333941129d4"
+    },
+    {
+      "metricId": "tpex",
+      "date": "2026-12-15",
+      "value": 280.77,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
     },
     {
       "metricId": "trust",
@@ -128427,6 +130149,31 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-12-16",
+      "value": 22.4,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-16T19:35:25.170Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-16T19:35:25.170Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "f740bbbc4e4d59a61adff0268682f5b732e4f83f67f0d632dada38e8a4d12fe7",
+      "sentiment": {
+        "rating": "extreme fear",
+        "updatedAt": "2026-12-16T19:31:28.000Z",
+        "previousClose": 22.0857142857143
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-12-16",
       "value": 0.55664051,
@@ -128484,6 +130231,66 @@
       "rawHash": "cb6741bbb75bae68918f0d5fe289b38e67bcd5dd29843ae1d3fe93c0fefd93c0"
     },
     {
+      "metricId": "kospi",
+      "date": "2026-12-16",
+      "value": null,
+      "status": "missing",
+      "source": {
+        "name": "Yahoo Finance · ^KS11",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1784419200&period2=1797638400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-16T19:35:03.975Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "KR",
+      "timezone": "Asia/Seoul",
+      "reason": "來源未發布數值；不補值",
+      "vintage": "2026-12-16T19:35:03.975Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "1cf653c683f79ff8f7e0efadb9734afb791afb31aa8ef94709a65f511c7fa568"
+    },
+    {
+      "metricId": "marginOtc",
+      "date": "2026-12-16",
+      "value": 1279.1,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "evidence": "TWSE 臺股儀表板使用的 TPEX dashboardOtc/marginTrend；marginBalance 單位億元",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
+      "metricId": "marginTw",
+      "date": "2026-12-16",
+      "value": 4196.47247,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261216&selectType=MS&response=json"
+      },
+      "retrievedAt": "2026-12-16T19:35:03.701Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "reason": "今日餘額可能更帳，依 TWSE 說明以前日餘額最終值為準",
+      "vintage": "2026-12-16T19:35:03.701Z",
+      "method": "official-api",
+      "rawHash": "cb56362130b2a1fb785a376c163334c064dc98cfc27d4f5be55d9e03d89709ab"
+    },
+    {
       "metricId": "nikkei",
       "date": "2026-12-16",
       "value": 58033.11,
@@ -128504,6 +130311,27 @@
       "rawHash": "874510c7bb24928a955a780126bf655799214aecc0b37a3d11ca6f94422dabc7"
     },
     {
+      "metricId": "nikkei",
+      "date": "2026-12-16",
+      "value": null,
+      "status": "missing",
+      "source": {
+        "name": "Yahoo Finance · ^N225",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1784419200&period2=1797638400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-16T19:35:03.889Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "JP",
+      "timezone": "Asia/Tokyo",
+      "reason": "來源未發布數值；不補值",
+      "vintage": "2026-12-16T19:35:03.889Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "d7d4d89b61c0c816a05b16fd52ff49976d334614a1af18218848575852670a0a"
+    },
+    {
       "metricId": "taiex",
       "date": "2026-12-16",
       "value": 36866.52,
@@ -128522,6 +130350,25 @@
       "rawHash": "4b0f4e736be497400d1dcde308d1aabaeb7eeac0ca3e1bd09dc502394dc46f51"
     },
     {
+      "metricId": "tpex",
+      "date": "2026-12-16",
+      "value": 290.92,
+      "status": "verified",
+      "source": {
+        "name": "證券櫃檯買賣中心",
+        "url": "https://www.tpex.org.tw/www/dashboardOtc/marginTrend?lang=zh-tw&days=150&date=115/12/17"
+      },
+      "retrievedAt": "2026-12-16T19:35:57.851Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:57.851Z",
+      "method": "official-api",
+      "sessionStatus": "close",
+      "rawHash": "09013fad61688fdfaf3aa121a59dce566768a6d110c13ce70fe31a0a98b30c53"
+    },
+    {
       "metricId": "trust",
       "date": "2026-12-16",
       "value": 9.24596675,
@@ -128538,6 +130385,24 @@
       "vintage": "2026-12-16T10:07:05.396Z",
       "method": "official-api",
       "rawHash": "3dea5d9332af4c455fe88e800ea05936ebfcbbc7a4463c2d0b3e2234447d2b10"
+    },
+    {
+      "metricId": "trust",
+      "date": "2026-12-16",
+      "value": 11.82201225,
+      "status": "verified",
+      "source": {
+        "name": "臺灣證券交易所",
+        "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json"
+      },
+      "retrievedAt": "2026-12-16T19:35:00.959Z",
+      "publishedAt": null,
+      "unit": "億元",
+      "market": "TW",
+      "timezone": "Asia/Taipei",
+      "vintage": "2026-12-16T19:35:00.959Z",
+      "method": "official-api",
+      "rawHash": "008b9095396a3b0dcbc442f758634754523ae91b838054880d83c8b5875d554e"
     },
     {
       "metricId": "turnover",
@@ -128612,6 +130477,33 @@
       }
     },
     {
+      "metricId": "usdtwdQuote",
+      "date": "2026-12-16",
+      "value": 33.112,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · USD/TWD 主報價",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/USDTWD%3DX?range=5d&interval=1d"
+      },
+      "retrievedAt": "2026-12-16T19:35:24.945Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-16T19:35:24.945Z",
+      "method": "market-data-api",
+      "sessionStatus": "snapshot",
+      "evidence": "採 regularMarketPrice／regularMarketTime／regularMarketChangePercent；漲跌採同源 regularMarketChange 或與主報價相符的 fulldayChange；比較基準由主報價減同源漲跌計算。不使用日線 close 或依查詢範圍改變的 chartPreviousClose。非台北外匯收盤。",
+      "rawHash": "eed4f5b36d1252a51674e2afdc2d8eb748f364b3e14d555ce5fac3a3a576738b",
+      "quote": {
+        "symbol": "USDTWD=X",
+        "quotedAt": "2026-12-16T19:35:18.000Z",
+        "referencePrice": 33.103,
+        "change": 0.009,
+        "changePct": 0.0272
+      }
+    },
+    {
       "metricId": "volume",
       "date": "2026-12-16",
       "value": 147.26584662,
@@ -128643,7 +130535,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
       },
       "publishedAt": "2026-12-09T19:00:00.000Z",
-      "retrievedAt": "2026-12-16T10:08:08.827Z",
+      "retrievedAt": "2026-12-16T19:35:57.960Z",
       "confidence": "official"
     },
     {
@@ -128657,7 +130549,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
       },
       "publishedAt": "2026-12-09T19:00:00.000Z",
-      "retrievedAt": "2026-12-16T10:08:08.827Z",
+      "retrievedAt": "2026-12-16T19:35:57.960Z",
       "confidence": "official"
     },
     {
@@ -128671,7 +130563,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
       },
       "publishedAt": "2026-11-18T19:00:00.000Z",
-      "retrievedAt": "2026-12-16T10:08:08.827Z",
+      "retrievedAt": "2026-12-16T19:35:57.960Z",
       "confidence": "official"
     },
     {
@@ -128701,7 +130593,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
       },
       "publishedAt": "2026-11-12T17:45:00.000Z",
-      "retrievedAt": "2026-12-16T10:08:08.827Z",
+      "retrievedAt": "2026-12-16T19:35:57.960Z",
       "confidence": "official"
     },
     {
@@ -128715,7 +130607,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
       },
       "publishedAt": "2026-10-28T18:00:00.000Z",
-      "retrievedAt": "2026-12-16T10:08:08.827Z",
+      "retrievedAt": "2026-12-16T19:35:57.960Z",
       "confidence": "official"
     },
     {
@@ -128729,7 +130621,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm"
       },
       "publishedAt": "2026-10-07T18:00:00.000Z",
-      "retrievedAt": "2026-12-16T10:08:08.827Z",
+      "retrievedAt": "2026-12-16T19:35:57.960Z",
       "confidence": "official"
     },
     {
@@ -128743,7 +130635,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
       },
       "publishedAt": "2026-09-16T18:00:00.000Z",
-      "retrievedAt": "2026-12-16T10:08:08.827Z",
+      "retrievedAt": "2026-12-16T19:35:57.960Z",
       "confidence": "official"
     },
     {
@@ -128757,7 +130649,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm"
       },
       "publishedAt": "2026-09-16T18:00:00.000Z",
-      "retrievedAt": "2026-12-16T10:08:08.827Z",
+      "retrievedAt": "2026-12-16T19:35:57.960Z",
       "confidence": "official"
     },
     {
@@ -128771,7 +130663,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm"
       },
       "publishedAt": "2026-08-19T18:00:00.000Z",
-      "retrievedAt": "2026-12-16T10:08:08.827Z",
+      "retrievedAt": "2026-12-16T19:35:57.960Z",
       "confidence": "official"
     },
     {
@@ -128785,7 +130677,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm"
       },
       "publishedAt": "2026-07-29T18:00:00.000Z",
-      "retrievedAt": "2026-12-16T10:08:08.827Z",
+      "retrievedAt": "2026-12-16T19:35:57.960Z",
       "confidence": "official"
     },
     {
@@ -138022,6 +139914,159 @@
         },
         {
           "name": "Google 期貨報價 brentFutures",
+          "status": "failed",
+          "count": 0,
+          "message": "Google 回應不是指定期貨報價頁"
+        },
+        {
+          "name": "TPEX 外資買賣超",
+          "status": "success",
+          "count": 6
+        },
+        {
+          "name": "TPEX 股票市場廣度",
+          "status": "success",
+          "count": 12
+        },
+        {
+          "name": "TPEX 儀表板融資與指數",
+          "status": "success",
+          "count": 84
+        },
+        {
+          "name": "CME FedWatch 精確快照",
+          "status": "failed",
+          "count": 0,
+          "message": "精確機率尚未串接：需官方完整快照。政策報導與 FOMC 公告已另列，不補估百分比。"
+        },
+        {
+          "name": "Fed 官方 FOMC 公告",
+          "status": "success",
+          "count": 10
+        },
+        {
+          "name": "每日雷達核對補充",
+          "status": "success",
+          "count": 0
+        },
+        {
+          "name": "Reuters 政策補充 2026-11-18",
+          "status": "failed",
+          "count": 0,
+          "message": "政策補充報導原文核對失敗"
+        }
+      ]
+    },
+    {
+      "id": "bdc1ad64-9d88-405e-acff-1adbca24f161",
+      "startedAt": "2026-12-16T19:34:55.848Z",
+      "finishedAt": "2026-12-16T19:35:58.745Z",
+      "status": "partial",
+      "providers": [
+        {
+          "name": "Treasury",
+          "status": "success",
+          "count": 309
+        },
+        {
+          "name": "FRED DEXTAUS",
+          "status": "success",
+          "count": 101
+        },
+        {
+          "name": "FRED DCOILWTICO",
+          "status": "success",
+          "count": 100
+        },
+        {
+          "name": "FRED DCOILBRENTEU",
+          "status": "success",
+          "count": 101
+        },
+        {
+          "name": "FRED SP500",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "FRED NASDAQCOM",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "TWSE 月成交",
+          "status": "success",
+          "count": 309
+        },
+        {
+          "name": "TWSE flow",
+          "status": "success",
+          "count": 18
+        },
+        {
+          "name": "TWSE breadth",
+          "status": "success",
+          "count": 12
+        },
+        {
+          "name": "TWSE margin",
+          "status": "success",
+          "count": 6
+        },
+        {
+          "name": "Yahoo 收盤 nikkei",
+          "status": "success",
+          "count": 100
+        },
+        {
+          "name": "Yahoo 收盤 sp500",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "Yahoo 收盤 sox",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "Yahoo 收盤 nasdaq",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "Yahoo 收盤 usdtwd",
+          "status": "success",
+          "count": 107
+        },
+        {
+          "name": "Yahoo 收盤 kospi",
+          "status": "success",
+          "count": 103
+        },
+        {
+          "name": "TAIFEX TX 外資未平倉",
+          "status": "failed",
+          "count": 0,
+          "message": "TAIFEX 缺少 TX 外資資料"
+        },
+        {
+          "name": "Yahoo USD/TWD 主報價",
+          "status": "success",
+          "count": 1
+        },
+        {
+          "name": "CNN Fear & Greed Index",
+          "status": "success",
+          "count": 107
+        },
+        {
+          "name": "Google 期貨報價 brentFutures",
+          "status": "failed",
+          "count": 0,
+          "message": "Google 回應不是指定期貨報價頁"
+        },
+        {
+          "name": "Google 期貨報價 wtiFutures",
           "status": "failed",
           "count": 0,
           "message": "Google 回應不是指定期貨報價頁"
