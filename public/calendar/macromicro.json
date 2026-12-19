@@ -6,14 +6,14 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-18T15:54:50.722Z",
-  "lastSuccessAt": "2026-12-18T15:54:50.722Z",
+  "lastAttemptAt": "2026-12-19T01:56:41.823Z",
+  "lastSuccessAt": "2026-12-19T01:56:41.823Z",
   "status": "success",
   "message": null,
-  "rawHash": "b8b1b8045af6ef97967982b0fbab0f6af1f34ead4f1640b2adbd78e7c3d2ecec",
+  "rawHash": "581b5c088a1e1ead9590a8250f65424064ee10f4d2fad52be645681763a97bea",
   "coverage": {
-    "start": "2026-09-19",
-    "end": "2027-12-19"
+    "start": "2026-09-20",
+    "end": "2027-12-20"
   },
   "sourceEventCount": 2970,
   "events": [
@@ -2541,7 +2541,7 @@
       "id": "e10bn82im6o0lbnefl9gfsscqs@google.com:2026-12-17T23:30:00.000Z",
       "uid": "e10bn82im6o0lbnefl9gfsscqs@google.com",
       "title": "日本-消費者物價指數[CPI] (年增率)",
-      "description": "前值:  2.30%\nMM圖表連結: https://www.macromicro.me/collections/49/jp-price-relative/681/jp-cpi?utm_medium=calendar",
+      "description": "市場預期: 2.40%\n前值:  2.30%\nMM圖表連結: https://www.macromicro.me/collections/49/jp-price-relative/681/jp-cpi?utm_medium=calendar",
       "date": "2026-12-18",
       "allDay": false,
       "startAt": "2026-12-17T23:30:00.000Z",
@@ -2549,7 +2549,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-07T19:41:23.000Z",
+      "updatedAt": "2026-12-18T19:39:37.000Z",
       "chartUrl": "https://www.macromicro.me/collections/49/jp-price-relative/681/jp-cpi?utm_medium=calendar"
     },
     {
@@ -2676,7 +2676,7 @@
       "id": "2445f9h5ur6rk09o3hkhti16d8@google.com:2026-12-30T15:30:00.000Z",
       "uid": "2445f9h5ur6rk09o3hkhti16d8@google.com",
       "title": "美國-原油庫存(週變動)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
+      "description": "前值: -2074.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
       "date": "2026-12-30",
       "allDay": false,
       "startAt": "2026-12-30T15:30:00.000Z",
@@ -2684,7 +2684,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-12-18T19:41:59.000Z",
+      "updatedAt": "2026-12-18T19:39:14.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
