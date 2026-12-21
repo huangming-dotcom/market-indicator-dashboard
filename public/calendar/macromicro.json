@@ -6,32 +6,17 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-20T15:25:25.708Z",
-  "lastSuccessAt": "2026-12-20T15:25:25.708Z",
+  "lastAttemptAt": "2026-12-21T01:55:39.284Z",
+  "lastSuccessAt": "2026-12-21T01:55:39.284Z",
   "status": "success",
   "message": null,
-  "rawHash": "d7c22932f1f17c4892c7a14718f28974aae53f23622114f4a7dd04c88422556e",
+  "rawHash": "05971e775e6a0914c7e415c1b158326541783af37a3a863087f9701abe6fb259",
   "coverage": {
-    "start": "2026-09-21",
-    "end": "2027-12-21"
+    "start": "2026-09-22",
+    "end": "2027-12-22"
   },
   "sourceEventCount": 2970,
   "events": [
-    {
-      "id": "db19tv3fbbimrul5apge467uhs@google.com:2026-09-21T01:15:00.000Z",
-      "uid": "db19tv3fbbimrul5apge467uhs@google.com",
-      "title": "中國-貸款市場報價利率[LPR]-1年期",
-      "description": "前值:  3.00%\nMM圖表連結: https://www.macromicro.me/collections/31/cn-finance-relative/13442/cn-loan-prime-rate?utm_medium=calendar",
-      "date": "2026-09-21",
-      "allDay": false,
-      "startAt": "2026-09-21T01:15:00.000Z",
-      "endAt": "2026-09-21T01:45:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-07T19:39:45.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/31/cn-finance-relative/13442/cn-loan-prime-rate?utm_medium=calendar"
-    },
     {
       "id": "pdko2epiou1gg06rk7kfe9k2r0@google.com:2026-09-22T08:00:00.000Z",
       "uid": "pdko2epiou1gg06rk7kfe9k2r0@google.com",
@@ -10186,6 +10171,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:48:42.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "3du8561qo4dofdcn5ibqe65kqo@google.com:2027-12-21T08:00:00.000Z",
+      "uid": "3du8561qo4dofdcn5ibqe65kqo@google.com",
+      "title": "台灣-外銷訂單(年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar",
+      "date": "2027-12-21",
+      "allDay": false,
+      "startAt": "2027-12-21T08:00:00.000Z",
+      "endAt": "2027-12-21T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:39.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/160/tw-export-orders?utm_medium=calendar"
     }
   ]
 }
