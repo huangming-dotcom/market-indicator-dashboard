@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:19:56.805Z",
+  "generatedAt": "2026-12-22T03:45:46.072Z",
   "observations": [
     {
       "metricId": "brent",
@@ -75141,6 +75141,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-10-26",
+      "value": 20.985714285714288,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "extreme fear"
+      }
+    },
+    {
       "metricId": "kospi",
       "date": "2026-10-26",
       "value": 5469.47,
@@ -75719,6 +75742,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "35dc78497f7932d036da8f902b3d98085254ce65fab7c36c4fd0d955647517e7",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-10-27",
+      "value": 31.200000000000006,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "fear"
       }
@@ -77609,6 +77655,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-10-28",
+      "value": 34.1142857142857,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "kospi",
       "date": "2026-10-28",
       "value": 6012.44,
@@ -79489,6 +79558,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "35dc78497f7932d036da8f902b3d98085254ce65fab7c36c4fd0d955647517e7",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-10-29",
+      "value": 30.3386554621849,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "fear"
       }
@@ -81379,6 +81471,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-10-30",
+      "value": 27.7193277310924,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "kospi",
       "date": "2026-10-30",
       "value": 5730.74,
@@ -83259,6 +83374,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "35dc78497f7932d036da8f902b3d98085254ce65fab7c36c4fd0d955647517e7",
+      "sentiment": {
+        "rating": "extreme fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-11-02",
+      "value": 19.5345755693582,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "extreme fear"
       }
@@ -87045,6 +87183,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "35dc78497f7932d036da8f902b3d98085254ce65fab7c36c4fd0d955647517e7",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-11-04",
+      "value": 34.2571428571429,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "fear"
       }
@@ -92759,6 +92920,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-11-09",
+      "value": 31.6,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "kospi",
       "date": "2026-11-09",
       "value": 5018.85,
@@ -94657,6 +94841,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "35dc78497f7932d036da8f902b3d98085254ce65fab7c36c4fd0d955647517e7",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-11-10",
+      "value": 37.4571428571429,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "fear"
       }
@@ -96565,6 +96772,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-11-11",
+      "value": 36,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "kospi",
       "date": "2026-11-11",
       "value": 5375.36,
@@ -98355,6 +98585,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "35dc78497f7932d036da8f902b3d98085254ce65fab7c36c4fd0d955647517e7",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-11-12",
+      "value": 40.4571428571429,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "fear"
       }
@@ -102428,6 +102681,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-11-16",
+      "value": 31.0958904109589,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-11-16",
       "value": -701.89212163,
@@ -104445,6 +104721,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-11-17",
+      "value": 26.0362934362934,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-11-17",
       "value": -380.93637437,
@@ -106426,6 +106725,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-11-18",
+      "value": 30.0285714285714,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-11-18",
       "value": -765.63675949,
@@ -108366,6 +108688,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "35dc78497f7932d036da8f902b3d98085254ce65fab7c36c4fd0d955647517e7",
+      "sentiment": {
+        "rating": "extreme fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-11-19",
+      "value": 16.0105263157895,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "extreme fear"
       }
@@ -112434,6 +112779,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-11-23",
+      "value": 14.9377289377289,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "extreme fear"
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-11-23",
       "value": -289.47879995,
@@ -114207,6 +114575,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "fc6b1e6fd8e1009d0f14d0424a25e3911c784c21174e2ff2ae73b292d479f5cc",
+      "sentiment": {
+        "rating": "extreme fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-11-24",
+      "value": 10.9898734177215,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "extreme fear"
       }
@@ -116205,6 +116596,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "dfe018dc50ae43726621985362f4d4502fcff4abbc2e1a5905bd692d867bab93",
+      "sentiment": {
+        "rating": "extreme fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-11-25",
+      "value": 20.8857142857143,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "extreme fear"
       }
@@ -119570,6 +119984,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-11-27",
+      "value": 29.4857142857143,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-11-27",
       "value": -296.2806664,
@@ -121485,6 +121922,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-11-30",
+      "value": 30.1142857142857,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-11-30",
       "value": 342.5463083,
@@ -123077,6 +123537,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-12-01",
+      "value": 32.4,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-12-01",
       "value": 16.98185646,
@@ -124562,6 +125045,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "11c379e7761e4422210938f9e4a02d289782b08a745194dbb0dcc458d0cce9a8",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-12-02",
+      "value": 43.1714285714286,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "fear"
       }
@@ -126269,6 +126775,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-12-03",
+      "value": 42,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-12-03",
       "value": 343.76843475,
@@ -127918,6 +128447,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "ccf0e7087e5c04b8fb9e3498e3159e9341068936523565ecf97f1c8418b08391",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-12-04",
+      "value": 33.7142857142857,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "fear"
       }
@@ -129657,6 +130209,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-12-07",
+      "value": 31.4285714285714,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-12-07",
       "value": -107.07134361,
@@ -130939,6 +131514,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "3fd50cc9085fb4e6e06aa3692837e15ee3a7abf43577d8ed3b50bf7c1d3acfb7",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-12-08",
+      "value": 29.3142857142857,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "fear"
       }
@@ -133590,6 +134188,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-12-10",
+      "value": 24.5714285714286,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "extreme fear"
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-12-10",
       "value": -82.97817641,
@@ -134761,6 +135382,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "57514cddd447ff5c807fd2ca483134630db98977ea330c0c99666758c2e0bb4e",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-12-11",
+      "value": 27.8857142857143,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "fear"
       }
@@ -136037,6 +136681,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "2d69833187dc1b8f9b23e1180c1f4026853017ef846d23c8ffbfd0f250fbf5e0",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-12-14",
+      "value": 25.8285714285714,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "fear"
       }
@@ -138124,6 +138791,29 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-12-16",
+      "value": 28.2571428571429,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-12-16",
       "value": 0.55664051,
@@ -139021,6 +139711,29 @@
       "sessionStatus": "snapshot",
       "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
       "rawHash": "9ea3d4d632798bad03ae0e0121fff43f61b3a780c47401d3a1567ac8feb28992",
+      "sentiment": {
+        "rating": "fear"
+      }
+    },
+    {
+      "metricId": "fearGreed",
+      "date": "2026-12-17",
+      "value": 37.4285714285714,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
       "sentiment": {
         "rating": "fear"
       }
@@ -140564,6 +141277,31 @@
       }
     },
     {
+      "metricId": "fearGreed",
+      "date": "2026-12-21",
+      "value": 40.1428571428571,
+      "status": "verified",
+      "source": {
+        "name": "CNN Fear & Greed Index",
+        "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.484Z",
+      "publishedAt": null,
+      "unit": "分",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:36.484Z",
+      "method": "official-api",
+      "sessionStatus": "snapshot",
+      "evidence": "CNN 官方 graphdata。歷史午夜 UTC x 為來源日期標記；非午夜時間按紐約觀測日。情緒分類使用來源 rating，前收基準僅採 current.previous_close，不指定未提供的基準日期。",
+      "rawHash": "fb8f774000ee81b539483a893aa6941b641db08f6341701fd0a6c22d79f20e47",
+      "sentiment": {
+        "rating": "fear",
+        "updatedAt": "2026-12-21T23:59:53.000Z",
+        "previousClose": 38.6285714285714
+      }
+    },
+    {
       "metricId": "foreign",
       "date": "2026-12-21",
       "value": 505.586662,
@@ -140622,6 +141360,26 @@
       "rawHash": "d6fa8803aabc5074ba1fbfe8bc4fd1a2de2885e582347888145b5d617b9bd43d"
     },
     {
+      "metricId": "kospi",
+      "date": "2026-12-21",
+      "value": 5290.34,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^KS11",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1784851200&period2=1798070400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-22T03:43:35.856Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "KR",
+      "timezone": "Asia/Seoul",
+      "vintage": "2026-12-22T03:43:35.856Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "183bec4d554c7d31e2a7130cd09a1dfdd5cc4e396ae7c4115e4acfd080ad29d2"
+    },
+    {
       "metricId": "marginOtc",
       "date": "2026-12-21",
       "value": 1315.04,
@@ -140661,6 +141419,26 @@
       "rawHash": "57f97d995206228144ddcea21d9c0d104c0759584d057cb93af9d7b6cee5c678"
     },
     {
+      "metricId": "nasdaq",
+      "date": "2026-12-21",
+      "value": 25017.28,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^IXIC",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1784851200&period2=1798070400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-22T03:43:35.850Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:35.850Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "70bf3844c214635ec562f3db933ff0f17f8eab623f7be9b9696b7e0d2846a519"
+    },
+    {
       "metricId": "nikkei",
       "date": "2026-12-21",
       "value": null,
@@ -140680,6 +141458,66 @@
       "sessionStatus": "close",
       "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
       "rawHash": "560b3d6dc24669b60168c98131e9ba7bf06b2f31c8f035a639908efc02ab2bd7"
+    },
+    {
+      "metricId": "nikkei",
+      "date": "2026-12-21",
+      "value": 61438.76,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^N225",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1784851200&period2=1798070400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-22T03:43:35.887Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "JP",
+      "timezone": "Asia/Tokyo",
+      "vintage": "2026-12-22T03:43:35.887Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "40895b446b2bc21bfd67c274f40161cbce7d6a8c97f34aab2a748cc88e0119c8"
+    },
+    {
+      "metricId": "sox",
+      "date": "2026-12-21",
+      "value": 10125.62,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^SOX",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?period1=1784851200&period2=1798070400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-22T03:43:35.859Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:35.859Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "0aea26389c4c98c57f2fcf3409958008d66b3f3b4d73d8efb87c2ea475613534"
+    },
+    {
+      "metricId": "sp500",
+      "date": "2026-12-21",
+      "value": 7349.16,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^GSPC",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1784851200&period2=1798070400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-22T03:43:35.827Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:35.827Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "8a1df011724255c948f44f83425505de28781bf870e486fbb51b861e724e9fed"
     },
     {
       "metricId": "taiex",
@@ -140755,6 +141593,80 @@
       "rawHash": "9bf69152e2aa48c6ace6eccfa537b3090eb696296302209a4ee51c61c1f0aa1c"
     },
     {
+      "metricId": "us10y",
+      "date": "2026-12-21",
+      "value": 5.02,
+      "status": "verified",
+      "source": {
+        "name": "美國財政部",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      },
+      "retrievedAt": "2026-12-22T03:43:28.405Z",
+      "publishedAt": null,
+      "unit": "%",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:28.405Z",
+      "method": "official-api",
+      "rawHash": "b9c953df0d5e9b42ebbb50f14e7ecf408ab5673caf92833aa07f40c5cc276d8e"
+    },
+    {
+      "metricId": "us2y",
+      "date": "2026-12-21",
+      "value": 4.86,
+      "status": "verified",
+      "source": {
+        "name": "美國財政部",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      },
+      "retrievedAt": "2026-12-22T03:43:28.405Z",
+      "publishedAt": null,
+      "unit": "%",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:28.405Z",
+      "method": "official-api",
+      "rawHash": "b9c953df0d5e9b42ebbb50f14e7ecf408ab5673caf92833aa07f40c5cc276d8e"
+    },
+    {
+      "metricId": "us30y",
+      "date": "2026-12-21",
+      "value": 5.41,
+      "status": "verified",
+      "source": {
+        "name": "美國財政部",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      },
+      "retrievedAt": "2026-12-22T03:43:28.405Z",
+      "publishedAt": null,
+      "unit": "%",
+      "market": "US",
+      "timezone": "America/New_York",
+      "vintage": "2026-12-22T03:43:28.405Z",
+      "method": "official-api",
+      "rawHash": "b9c953df0d5e9b42ebbb50f14e7ecf408ab5673caf92833aa07f40c5cc276d8e"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-12-21",
+      "value": 33.1038,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1784851200&period2=1798070400&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-22T03:43:35.829Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-22T03:43:35.829Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "43e56ff4f1257cc97fc25d2b386da75e9d306861942b887dd92bd8222c9d0a2c"
+    },
+    {
       "metricId": "usdtwdQuote",
       "date": "2026-12-21",
       "value": 33.053,
@@ -140825,6 +141737,33 @@
       "vintage": "2026-12-21T19:19:29.036Z",
       "method": "official-api",
       "rawHash": "9bf69152e2aa48c6ace6eccfa537b3090eb696296302209a4ee51c61c1f0aa1c"
+    },
+    {
+      "metricId": "usdtwdQuote",
+      "date": "2026-12-22",
+      "value": 33.074,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · USD/TWD 主報價",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/USDTWD%3DX?range=5d&interval=1d"
+      },
+      "retrievedAt": "2026-12-22T03:43:36.293Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-22T03:43:36.293Z",
+      "method": "market-data-api",
+      "sessionStatus": "snapshot",
+      "evidence": "採 regularMarketPrice／regularMarketTime／regularMarketChangePercent；漲跌採同源 regularMarketChange 或與主報價相符的 fulldayChange；比較基準由主報價減同源漲跌計算。不使用日線 close 或依查詢範圍改變的 chartPreviousClose。非台北外匯收盤。",
+      "rawHash": "84189745e70c238513782dd2ac89dcc8a304188dd7f7072cbb4feaf9d492535f",
+      "quote": {
+        "symbol": "USDTWD=X",
+        "quotedAt": "2026-12-22T03:43:31.000Z",
+        "referencePrice": 33.012,
+        "change": 0.062,
+        "changePct": 0.1878
+      }
     }
   ],
   "events": [],
@@ -140840,7 +141779,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
       },
       "publishedAt": "2026-12-09T19:00:00.000Z",
-      "retrievedAt": "2026-12-21T19:19:55.990Z",
+      "retrievedAt": "2026-12-22T03:45:45.333Z",
       "confidence": "official"
     },
     {
@@ -140854,7 +141793,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
       },
       "publishedAt": "2026-12-09T19:00:00.000Z",
-      "retrievedAt": "2026-12-21T19:19:55.990Z",
+      "retrievedAt": "2026-12-22T03:45:45.333Z",
       "confidence": "official"
     },
     {
@@ -140868,7 +141807,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
       },
       "publishedAt": "2026-11-18T19:00:00.000Z",
-      "retrievedAt": "2026-12-21T19:19:55.990Z",
+      "retrievedAt": "2026-12-22T03:45:45.333Z",
       "confidence": "official"
     },
     {
@@ -140898,7 +141837,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
       },
       "publishedAt": "2026-11-12T17:45:00.000Z",
-      "retrievedAt": "2026-12-21T19:19:55.990Z",
+      "retrievedAt": "2026-12-22T03:45:45.333Z",
       "confidence": "official"
     },
     {
@@ -140912,7 +141851,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
       },
       "publishedAt": "2026-10-28T18:00:00.000Z",
-      "retrievedAt": "2026-12-21T19:19:55.990Z",
+      "retrievedAt": "2026-12-22T03:45:45.333Z",
       "confidence": "official"
     },
     {
@@ -140926,7 +141865,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm"
       },
       "publishedAt": "2026-10-07T18:00:00.000Z",
-      "retrievedAt": "2026-12-21T19:19:55.990Z",
+      "retrievedAt": "2026-12-22T03:45:45.333Z",
       "confidence": "official"
     },
     {
@@ -140940,7 +141879,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
       },
       "publishedAt": "2026-09-16T18:00:00.000Z",
-      "retrievedAt": "2026-12-21T19:19:55.990Z",
+      "retrievedAt": "2026-12-22T03:45:45.333Z",
       "confidence": "official"
     },
     {
@@ -140954,7 +141893,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm"
       },
       "publishedAt": "2026-09-16T18:00:00.000Z",
-      "retrievedAt": "2026-12-21T19:19:55.990Z",
+      "retrievedAt": "2026-12-22T03:45:45.333Z",
       "confidence": "official"
     },
     {
@@ -140968,7 +141907,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm"
       },
       "publishedAt": "2026-08-19T18:00:00.000Z",
-      "retrievedAt": "2026-12-21T19:19:55.990Z",
+      "retrievedAt": "2026-12-22T03:45:45.333Z",
       "confidence": "official"
     },
     {
@@ -140982,7 +141921,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm"
       },
       "publishedAt": "2026-07-29T18:00:00.000Z",
-      "retrievedAt": "2026-12-21T19:19:55.990Z",
+      "retrievedAt": "2026-12-22T03:45:45.333Z",
       "confidence": "official"
     },
     {
@@ -151886,6 +152825,159 @@
           "name": "Yahoo 收盤 sp500",
           "status": "success",
           "count": 103
+        },
+        {
+          "name": "TAIFEX TX 外資未平倉",
+          "status": "failed",
+          "count": 0,
+          "message": "TAIFEX 缺少 TX 外資資料"
+        },
+        {
+          "name": "Yahoo USD/TWD 主報價",
+          "status": "success",
+          "count": 1
+        },
+        {
+          "name": "CNN Fear & Greed Index",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "Google 期貨報價 brentFutures",
+          "status": "failed",
+          "count": 0,
+          "message": "Google 回應不是指定期貨報價頁"
+        },
+        {
+          "name": "Google 期貨報價 wtiFutures",
+          "status": "failed",
+          "count": 0,
+          "message": "Google 回應不是指定期貨報價頁"
+        },
+        {
+          "name": "TPEX 外資買賣超",
+          "status": "success",
+          "count": 6
+        },
+        {
+          "name": "TPEX 股票市場廣度",
+          "status": "success",
+          "count": 12
+        },
+        {
+          "name": "TPEX 儀表板融資與指數",
+          "status": "success",
+          "count": 84
+        },
+        {
+          "name": "CME FedWatch 精確快照",
+          "status": "failed",
+          "count": 0,
+          "message": "精確機率尚未串接：需官方完整快照。政策報導與 FOMC 公告已另列，不補估百分比。"
+        },
+        {
+          "name": "Fed 官方 FOMC 公告",
+          "status": "success",
+          "count": 10
+        },
+        {
+          "name": "每日雷達核對補充",
+          "status": "success",
+          "count": 0
+        },
+        {
+          "name": "Reuters 政策補充 2026-11-18",
+          "status": "failed",
+          "count": 0,
+          "message": "政策補充報導原文核對失敗"
+        }
+      ]
+    },
+    {
+      "id": "a26beaaa-1336-49fc-b39d-3b2af4281543",
+      "startedAt": "2026-12-22T03:43:28.045Z",
+      "finishedAt": "2026-12-22T03:45:46.072Z",
+      "status": "partial",
+      "providers": [
+        {
+          "name": "Treasury",
+          "status": "success",
+          "count": 306
+        },
+        {
+          "name": "FRED DEXTAUS",
+          "status": "success",
+          "count": 101
+        },
+        {
+          "name": "FRED DCOILWTICO",
+          "status": "success",
+          "count": 100
+        },
+        {
+          "name": "FRED DCOILBRENTEU",
+          "status": "success",
+          "count": 101
+        },
+        {
+          "name": "FRED SP500",
+          "status": "success",
+          "count": 103
+        },
+        {
+          "name": "FRED NASDAQCOM",
+          "status": "success",
+          "count": 103
+        },
+        {
+          "name": "TWSE 月成交",
+          "status": "success",
+          "count": 303
+        },
+        {
+          "name": "TWSE flow",
+          "status": "success",
+          "count": 18
+        },
+        {
+          "name": "TWSE breadth",
+          "status": "success",
+          "count": 12
+        },
+        {
+          "name": "TWSE margin",
+          "status": "success",
+          "count": 6
+        },
+        {
+          "name": "Yahoo 收盤 sp500",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "Yahoo 收盤 usdtwd",
+          "status": "success",
+          "count": 106
+        },
+        {
+          "name": "Yahoo 收盤 nasdaq",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "Yahoo 收盤 kospi",
+          "status": "success",
+          "count": 101
+        },
+        {
+          "name": "Yahoo 收盤 sox",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "Yahoo 收盤 nikkei",
+          "status": "success",
+          "count": 99
         },
         {
           "name": "TAIFEX TX 外資未平倉",
