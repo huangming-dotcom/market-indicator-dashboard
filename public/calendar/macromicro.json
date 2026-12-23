@@ -6,11 +6,11 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-22T17:06:05.664Z",
-  "lastSuccessAt": "2026-12-22T17:06:05.664Z",
+  "lastAttemptAt": "2026-12-23T03:09:59.195Z",
+  "lastSuccessAt": "2026-12-23T03:09:59.195Z",
   "status": "success",
   "message": null,
-  "rawHash": "6cc8d90655e78c46f37e6e85106b99406347fd33823bd8a9b396dd2a3a6ad2fd",
+  "rawHash": "e96c4a78a135395203fedaa4f6538ee97fc15ac6488cbe6b23c547bd87d640ca",
   "coverage": {
     "start": "2026-09-24",
     "end": "2027-12-24"
@@ -2391,7 +2391,7 @@
       "id": "srv410uknbe041vo2issj322hg@google.com:2026-12-17T13:30:00.000Z",
       "uid": "srv410uknbe041vo2issj322hg@google.com",
       "title": "美國-初次申請失業救濟金人數",
-      "description": "市場預期: 195000.0\n前值:  195000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
+      "description": "市場預期: 195000.0\n前值: 181000.0000\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
       "date": "2026-12-17",
       "allDay": false,
       "startAt": "2026-12-17T13:30:00.000Z",
@@ -2399,7 +2399,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-17T19:39:08.000Z",
+      "updatedAt": "2026-12-22T19:48:19.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
@@ -2478,6 +2478,21 @@
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
     },
     {
+      "id": "14gn2tlbrknurquh351t9ktftk@google.com:2026-12-23T13:30:00.000Z",
+      "uid": "14gn2tlbrknurquh351t9ktftk@google.com",
+      "title": "美國-初次申請失業救濟金人數",
+      "description": "前值:  181000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
+      "date": "2026-12-23",
+      "allDay": false,
+      "startAt": "2026-12-23T13:30:00.000Z",
+      "endAt": "2026-12-23T14:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-22T19:48:22.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
       "id": "2n8963d9it8qjlf5l47sq89bgo@google.com:2026-12-23T15:30:00.000Z",
       "uid": "2n8963d9it8qjlf5l47sq89bgo@google.com",
       "title": "美國-原油庫存(週變動)",
@@ -2506,21 +2521,6 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-10T19:39:06.000Z",
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/25/pce-price?utm_medium=calendar"
-    },
-    {
-      "id": "14gn2tlbrknurquh351t9ktftk@google.com:2026-12-24T13:30:00.000Z",
-      "uid": "14gn2tlbrknurquh351t9ktftk@google.com",
-      "title": "美國-初次申請失業救濟金人數",
-      "description": "前值:  181000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
-      "date": "2026-12-24",
-      "allDay": false,
-      "startAt": "2026-12-24T13:30:00.000Z",
-      "endAt": "2026-12-24T14:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-12-17T19:39:12.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
       "id": "l0lnrkuiguv5cel41qm43ntvp8@google.com:2026-12-27T01:30:00.000Z",
@@ -2601,7 +2601,7 @@
       "id": "tht70isidir381t5nphtfhgcck@google.com:2026-12-31T13:30:00.000Z",
       "uid": "tht70isidir381t5nphtfhgcck@google.com",
       "title": "美國-初次申請失業救濟金人數",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
+      "description": "前值:  181000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
       "date": "2026-12-31",
       "allDay": false,
       "startAt": "2026-12-31T13:30:00.000Z",
@@ -2609,7 +2609,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2025-11-11T19:47:18.000Z",
+      "updatedAt": "2026-12-22T19:48:26.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
@@ -2631,7 +2631,7 @@
       "id": "bcbj71tu8rs96rmqk8fjhqbed0@google.com:2027-01-04T08:00:00.000Z",
       "uid": "bcbj71tu8rs96rmqk8fjhqbed0@google.com",
       "title": "台灣-製造業採購經理人指數[PMI]",
-      "description": "前值: 58.6\nMM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
+      "description": "前值:  58.6\nMM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
       "date": "2027-01-04",
       "allDay": false,
       "startAt": "2027-01-04T08:00:00.000Z",
@@ -2639,14 +2639,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-21T19:40:12.000Z",
+      "updatedAt": "2026-12-22T19:51:19.000Z",
       "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
     },
     {
       "id": "d31tuef4221m2he93k22618u14@google.com:2027-01-05T15:00:00.000Z",
       "uid": "d31tuef4221m2he93k22618u14@google.com",
       "title": "美國-ISM製造業指數[PMI]",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar",
+      "description": "前值: 55.4\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar",
       "date": "2027-01-05",
       "allDay": false,
       "startAt": "2027-01-05T15:00:00.000Z",
@@ -2654,7 +2654,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-07T19:40:18.000Z",
+      "updatedAt": "2026-12-22T19:51:16.000Z",
       "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar"
     },
     {
