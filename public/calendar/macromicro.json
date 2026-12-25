@@ -6,11 +6,11 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-24T16:45:23.197Z",
-  "lastSuccessAt": "2026-12-24T16:45:23.197Z",
+  "lastAttemptAt": "2026-12-25T02:56:15.381Z",
+  "lastSuccessAt": "2026-12-25T02:56:15.381Z",
   "status": "success",
   "message": null,
-  "rawHash": "8dc6b9d4f59372092a867ac559752cbe49098d929afdc9559f1d0b59f5bcf1e6",
+  "rawHash": "40855117a6c6f95048089509d2e06b6602d689ff1342cd43c59ce29941c255fa",
   "coverage": {
     "start": "2026-09-26",
     "end": "2027-12-26"
@@ -2511,7 +2511,7 @@
       "id": "2445f9h5ur6rk09o3hkhti16d8@google.com:2026-12-30T15:30:00.000Z",
       "uid": "2445f9h5ur6rk09o3hkhti16d8@google.com",
       "title": "美國-原油庫存(週變動)",
-      "description": "前值: -2074.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
+      "description": "前值:  828.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
       "date": "2026-12-30",
       "allDay": false,
       "startAt": "2026-12-30T15:30:00.000Z",
@@ -2519,7 +2519,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-18T19:39:14.000Z",
+      "updatedAt": "2026-12-24T19:39:05.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
@@ -2631,7 +2631,7 @@
       "id": "bt3ekluvuku96igjen0hagpa4o@google.com:2027-01-06T13:15:00.000Z",
       "uid": "bt3ekluvuku96igjen0hagpa4o@google.com",
       "title": "美國-ADP非農就業人口 (月變動)",
-      "description": "前值: 76,000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar",
+      "description": "前值:  76000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar",
       "date": "2027-01-06",
       "allDay": false,
       "startAt": "2027-01-06T13:15:00.000Z",
@@ -2639,7 +2639,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-23T19:39:28.000Z",
+      "updatedAt": "2026-12-24T19:39:22.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar"
     },
     {
@@ -2661,7 +2661,7 @@
       "id": "9sskg9m55qb632n7306v2rg9ug@google.com:2027-01-07T15:00:00.000Z",
       "uid": "9sskg9m55qb632n7306v2rg9ug@google.com",
       "title": "美國-ISM服務業指數[Services PMI]",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar",
+      "description": "前值: 55.8\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar",
       "date": "2027-01-07",
       "allDay": false,
       "startAt": "2027-01-07T15:00:00.000Z",
@@ -2669,14 +2669,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-07T19:40:50.000Z",
+      "updatedAt": "2026-12-24T19:39:28.000Z",
       "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar"
     },
     {
       "id": "crmlgucub71mv06i6gsi8118pg@google.com:2027-01-07T10:00:00.000Z",
       "uid": "crmlgucub71mv06i6gsi8118pg@google.com",
       "title": "歐元區-經濟信心指數",
-      "description": "前值: 95.8000\nMM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "description": "前值: 95.8\nMM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
       "date": "2027-01-07",
       "allDay": false,
       "startAt": "2027-01-07T10:00:00.000Z",
@@ -2684,7 +2684,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-03T19:40:10.000Z",
+      "updatedAt": "2026-12-24T19:39:08.000Z",
       "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
