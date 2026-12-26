@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T16:46:20.967Z",
+  "generatedAt": "2026-12-26T02:48:35.520Z",
   "observations": [
     {
       "metricId": "brent",
@@ -151139,6 +151139,47 @@
       "rawHash": "f7fde74fc7ddf600359c4726181fc21928ac4d461f7b204df08b98b413f0f18e"
     },
     {
+      "metricId": "nikkei",
+      "date": "2026-12-25",
+      "value": 60245.04,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · ^N225",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1785196800&period2=1798416000&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-26T02:48:03.389Z",
+      "publishedAt": null,
+      "unit": "點",
+      "market": "JP",
+      "timezone": "Asia/Tokyo",
+      "vintage": "2026-12-26T02:48:03.389Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "未調整日線收盤；已按交易日曆排除尚未收盤日",
+      "rawHash": "beed37da21d957417264f6b1351cb7bc398d34cc23d2a5b6a863796d9522e9eb"
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2026-12-25",
+      "value": null,
+      "status": "missing",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1785196800&period2=1798416000&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2026-12-26T02:48:03.383Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "reason": "來源未發布數值；不補值",
+      "vintage": "2026-12-26T02:48:03.383Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "9b1dbfdb18bcff6f02311a39450ba0d79dea5b0a3b3e3a27cc14272e1694a226"
+    },
+    {
       "metricId": "usdtwdQuote",
       "date": "2026-12-25",
       "value": 32.983,
@@ -151191,6 +151232,33 @@
         "change": 0.001,
         "changePct": 0.003
       }
+    },
+    {
+      "metricId": "usdtwdQuote",
+      "date": "2026-12-25",
+      "value": 32.983,
+      "status": "verified",
+      "source": {
+        "name": "Yahoo Finance · USD/TWD 主報價",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/USDTWD%3DX?range=5d&interval=1d"
+      },
+      "retrievedAt": "2026-12-26T02:48:03.913Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "vintage": "2026-12-26T02:48:03.913Z",
+      "method": "market-data-api",
+      "sessionStatus": "snapshot",
+      "evidence": "採 regularMarketPrice／regularMarketTime／regularMarketChangePercent；漲跌採同源 regularMarketChange 或與主報價相符的 fulldayChange；比較基準由主報價減同源漲跌計算。不使用日線 close 或依查詢範圍改變的 chartPreviousClose。非台北外匯收盤。",
+      "rawHash": "d9fce1b9ccdecbbf1db69fd8aaa5286149c13827479f83659d3dcd4e53cb2a26",
+      "quote": {
+        "symbol": "USDTWD=X",
+        "quotedAt": "2026-12-25T21:49:09.000Z",
+        "referencePrice": 32.984,
+        "change": -0.001,
+        "changePct": -0.003
+      }
     }
   ],
   "events": [],
@@ -151206,7 +151274,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
       },
       "publishedAt": "2026-12-09T19:00:00.000Z",
-      "retrievedAt": "2026-12-25T16:46:19.373Z",
+      "retrievedAt": "2026-12-26T02:48:34.845Z",
       "confidence": "official"
     },
     {
@@ -151220,7 +151288,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
       },
       "publishedAt": "2026-12-09T19:00:00.000Z",
-      "retrievedAt": "2026-12-25T16:46:19.373Z",
+      "retrievedAt": "2026-12-26T02:48:34.845Z",
       "confidence": "official"
     },
     {
@@ -151234,7 +151302,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
       },
       "publishedAt": "2026-11-18T19:00:00.000Z",
-      "retrievedAt": "2026-12-25T16:46:19.373Z",
+      "retrievedAt": "2026-12-26T02:48:34.845Z",
       "confidence": "official"
     },
     {
@@ -151264,7 +151332,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
       },
       "publishedAt": "2026-11-12T17:45:00.000Z",
-      "retrievedAt": "2026-12-25T16:46:19.373Z",
+      "retrievedAt": "2026-12-26T02:48:34.845Z",
       "confidence": "official"
     },
     {
@@ -151278,7 +151346,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
       },
       "publishedAt": "2026-10-28T18:00:00.000Z",
-      "retrievedAt": "2026-12-25T16:46:19.373Z",
+      "retrievedAt": "2026-12-26T02:48:34.845Z",
       "confidence": "official"
     },
     {
@@ -151292,7 +151360,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm"
       },
       "publishedAt": "2026-10-07T18:00:00.000Z",
-      "retrievedAt": "2026-12-25T16:46:19.373Z",
+      "retrievedAt": "2026-12-26T02:48:34.845Z",
       "confidence": "official"
     },
     {
@@ -151306,7 +151374,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
       },
       "publishedAt": "2026-09-16T18:00:00.000Z",
-      "retrievedAt": "2026-12-25T16:46:19.373Z",
+      "retrievedAt": "2026-12-26T02:48:34.845Z",
       "confidence": "official"
     },
     {
@@ -151320,7 +151388,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm"
       },
       "publishedAt": "2026-09-16T18:00:00.000Z",
-      "retrievedAt": "2026-12-25T16:46:19.373Z",
+      "retrievedAt": "2026-12-26T02:48:34.845Z",
       "confidence": "official"
     },
     {
@@ -151334,7 +151402,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm"
       },
       "publishedAt": "2026-08-19T18:00:00.000Z",
-      "retrievedAt": "2026-12-25T16:46:19.373Z",
+      "retrievedAt": "2026-12-26T02:48:34.845Z",
       "confidence": "official"
     },
     {
@@ -151348,7 +151416,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm"
       },
       "publishedAt": "2026-07-29T18:00:00.000Z",
-      "retrievedAt": "2026-12-25T16:46:19.373Z",
+      "retrievedAt": "2026-12-26T02:48:34.845Z",
       "confidence": "official"
     },
     {
@@ -163543,6 +163611,159 @@
           "status": "failed",
           "count": 0,
           "message": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "id": "c933508e-ef7a-4fcc-a109-adf5cb790d5d",
+      "startedAt": "2026-12-26T02:47:56.256Z",
+      "finishedAt": "2026-12-26T02:48:35.520Z",
+      "status": "partial",
+      "providers": [
+        {
+          "name": "Treasury",
+          "status": "success",
+          "count": 309
+        },
+        {
+          "name": "FRED DEXTAUS",
+          "status": "success",
+          "count": 99
+        },
+        {
+          "name": "FRED DCOILWTICO",
+          "status": "success",
+          "count": 103
+        },
+        {
+          "name": "FRED DCOILBRENTEU",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "FRED SP500",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "FRED NASDAQCOM",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "TWSE 月成交",
+          "status": "success",
+          "count": 306
+        },
+        {
+          "name": "TWSE flow",
+          "status": "success",
+          "count": 18
+        },
+        {
+          "name": "TWSE breadth",
+          "status": "success",
+          "count": 12
+        },
+        {
+          "name": "TWSE margin",
+          "status": "success",
+          "count": 6
+        },
+        {
+          "name": "Yahoo 收盤 usdtwd",
+          "status": "success",
+          "count": 108
+        },
+        {
+          "name": "Yahoo 收盤 sox",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "Yahoo 收盤 nikkei",
+          "status": "success",
+          "count": 101
+        },
+        {
+          "name": "Yahoo 收盤 kospi",
+          "status": "success",
+          "count": 102
+        },
+        {
+          "name": "Yahoo 收盤 sp500",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "Yahoo 收盤 nasdaq",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "TAIFEX TX 外資未平倉",
+          "status": "failed",
+          "count": 0,
+          "message": "TAIFEX 缺少 TX 外資資料"
+        },
+        {
+          "name": "Yahoo USD/TWD 主報價",
+          "status": "success",
+          "count": 1
+        },
+        {
+          "name": "CNN Fear & Greed Index",
+          "status": "success",
+          "count": 106
+        },
+        {
+          "name": "Google 期貨報價 brentFutures",
+          "status": "failed",
+          "count": 0,
+          "message": "Google 回應不是指定期貨報價頁"
+        },
+        {
+          "name": "Google 期貨報價 wtiFutures",
+          "status": "failed",
+          "count": 0,
+          "message": "Google 回應不是指定期貨報價頁"
+        },
+        {
+          "name": "TPEX 外資買賣超",
+          "status": "success",
+          "count": 6
+        },
+        {
+          "name": "TPEX 股票市場廣度",
+          "status": "success",
+          "count": 12
+        },
+        {
+          "name": "TPEX 儀表板融資與指數",
+          "status": "success",
+          "count": 86
+        },
+        {
+          "name": "CME FedWatch 精確快照",
+          "status": "failed",
+          "count": 0,
+          "message": "精確機率尚未串接：需官方完整快照。政策報導與 FOMC 公告已另列，不補估百分比。"
+        },
+        {
+          "name": "Fed 官方 FOMC 公告",
+          "status": "success",
+          "count": 10
+        },
+        {
+          "name": "每日雷達核對補充",
+          "status": "success",
+          "count": 0
+        },
+        {
+          "name": "Reuters 政策補充 2026-11-18",
+          "status": "failed",
+          "count": 0,
+          "message": "政策補充報導原文核對失敗"
         }
       ]
     }

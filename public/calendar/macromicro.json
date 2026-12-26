@@ -6,11 +6,11 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-25T16:46:21.449Z",
-  "lastSuccessAt": "2026-12-25T16:46:21.449Z",
+  "lastAttemptAt": "2026-12-26T02:48:36.210Z",
+  "lastSuccessAt": "2026-12-26T02:48:36.210Z",
   "status": "success",
   "message": null,
-  "rawHash": "f483a2d14d9adf9398faa12f5db247554f4121f72739e05dcde558409b706bfe",
+  "rawHash": "eee332df22c0e8b156b589a79c223de1c6230ec5c67a97f9ab0268909d02f045",
   "coverage": {
     "start": "2026-09-27",
     "end": "2027-12-27"
@@ -2511,7 +2511,7 @@
       "id": "f3oom8s63mohv78gjt03tiotuc@google.com:2026-12-31T01:30:00.000Z",
       "uid": "f3oom8s63mohv78gjt03tiotuc@google.com",
       "title": "中國-官方製造業採購經理人指數[PMI]",
-      "description": "前值:  49.4\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "description": "市場預期: 49.3\n前值:  49.4\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
       "date": "2026-12-31",
       "allDay": false,
       "startAt": "2026-12-31T01:30:00.000Z",
@@ -2519,14 +2519,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-17T19:39:25.000Z",
+      "updatedAt": "2026-12-25T19:39:12.000Z",
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
     },
     {
       "id": "ihratkj93u9p7mmnghqrsfkl4c@google.com:2026-12-31T01:30:00.000Z",
       "uid": "ihratkj93u9p7mmnghqrsfkl4c@google.com",
       "title": "中國-官方非製造業採購經理人指數[NMI]",
-      "description": "前值:  49.7\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "description": "市場預期: 49.7\n前值:  49.7\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
       "date": "2026-12-31",
       "allDay": false,
       "startAt": "2026-12-31T01:30:00.000Z",
@@ -2534,14 +2534,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-17T19:39:29.000Z",
+      "updatedAt": "2026-12-25T19:39:15.000Z",
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
     },
     {
       "id": "tht70isidir381t5nphtfhgcck@google.com:2026-12-31T13:30:00.000Z",
       "uid": "tht70isidir381t5nphtfhgcck@google.com",
       "title": "美國-初次申請失業救濟金人數",
-      "description": "前值:  181000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
+      "description": "市場預期: 189000.0\n前值:  181000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
       "date": "2026-12-31",
       "allDay": false,
       "startAt": "2026-12-31T13:30:00.000Z",
@@ -2549,7 +2549,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-22T19:48:26.000Z",
+      "updatedAt": "2026-12-25T19:39:03.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
@@ -2601,7 +2601,7 @@
       "id": "7qi000pd7g11qo3dm4kc134l84@google.com:2027-01-06T15:30:00.000Z",
       "uid": "7qi000pd7g11qo3dm4kc134l84@google.com",
       "title": "美國-原油庫存(週變動)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
+      "description": "前值:  828.0k\nMM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
       "date": "2027-01-06",
       "allDay": false,
       "startAt": "2027-01-06T15:30:00.000Z",
@@ -2609,7 +2609,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-04T19:43:34.000Z",
+      "updatedAt": "2026-12-25T19:39:34.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
@@ -2646,7 +2646,7 @@
       "id": "9sskg9m55qb632n7306v2rg9ug@google.com:2027-01-07T15:00:00.000Z",
       "uid": "9sskg9m55qb632n7306v2rg9ug@google.com",
       "title": "美國-ISM服務業指數[Services PMI]",
-      "description": "前值: 55.8\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar",
+      "description": "前值:  55.8\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar",
       "date": "2027-01-07",
       "allDay": false,
       "startAt": "2027-01-07T15:00:00.000Z",
@@ -2654,14 +2654,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-24T19:39:28.000Z",
+      "updatedAt": "2026-12-25T19:39:40.000Z",
       "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar"
     },
     {
       "id": "crmlgucub71mv06i6gsi8118pg@google.com:2027-01-07T10:00:00.000Z",
       "uid": "crmlgucub71mv06i6gsi8118pg@google.com",
       "title": "歐元區-經濟信心指數",
-      "description": "前值: 95.8\nMM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
+      "description": "前值:  95.8\nMM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
       "date": "2027-01-07",
       "allDay": false,
       "startAt": "2027-01-07T10:00:00.000Z",
@@ -2669,14 +2669,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-24T19:39:08.000Z",
+      "updatedAt": "2026-12-25T19:39:09.000Z",
       "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
     },
     {
       "id": "1c10a7jlrp6tss0l5ghld2ksm0@google.com:2027-01-08T13:30:00.000Z",
       "uid": "1c10a7jlrp6tss0l5ghld2ksm0@google.com",
       "title": "美國-失業率",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar",
+      "description": "前值: 4.00%\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar",
       "date": "2027-01-08",
       "allDay": false,
       "startAt": "2027-01-08T13:30:00.000Z",
@@ -2684,14 +2684,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-11T19:40:41.000Z",
+      "updatedAt": "2026-12-25T19:39:25.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
     },
     {
       "id": "dabu3camjn0qsnp9dfbcl5hm3s@google.com:2027-01-08T08:00:00.000Z",
       "uid": "dabu3camjn0qsnp9dfbcl5hm3s@google.com",
       "title": "台灣-出口值(年增率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
+      "description": "前值: 44.80%\nMM圖表連結: https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar",
       "date": "2027-01-08",
       "allDay": false,
       "startAt": "2027-01-08T08:00:00.000Z",
@@ -2699,14 +2699,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-09T19:45:10.000Z",
+      "updatedAt": "2026-12-25T19:39:43.000Z",
       "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
     },
     {
       "id": "lla0dorfdkk0s36jo0tcn1q7l0@google.com:2027-01-08T13:30:00.000Z",
       "uid": "lla0dorfdkk0s36jo0tcn1q7l0@google.com",
       "title": "美國-非農就業人數(月變動)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar",
+      "description": "前值: -6.0k\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar",
       "date": "2027-01-08",
       "allDay": false,
       "startAt": "2027-01-08T13:30:00.000Z",
@@ -2714,14 +2714,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-11T19:40:09.000Z",
+      "updatedAt": "2026-12-25T19:39:22.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
     },
     {
       "id": "ts71m4b5se62fs4ci6c2c8nbr0@google.com:2027-01-08T15:00:00.000Z",
       "uid": "ts71m4b5se62fs4ci6c2c8nbr0@google.com",
       "title": "美國-密大消費者信心指數",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar",
+      "description": "前值: 56.4\nMM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar",
       "date": "2027-01-08",
       "allDay": false,
       "startAt": "2027-01-08T15:00:00.000Z",
@@ -2729,7 +2729,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-11T19:42:17.000Z",
+      "updatedAt": "2026-12-25T19:39:28.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar"
     },
     {
