@@ -6,32 +6,17 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-27T02:19:48.306Z",
-  "lastSuccessAt": "2026-12-27T02:19:48.306Z",
+  "lastAttemptAt": "2026-12-27T16:29:40.832Z",
+  "lastSuccessAt": "2026-12-27T16:29:40.832Z",
   "status": "success",
   "message": null,
-  "rawHash": "24ad4efcaa870a9d2754b460f9b0e20e2f69fd133d9e03f9ea161dff6bff985e",
+  "rawHash": "16c71ee976f7c2f11736c214aafa354de9fbee3fe62c9af5975ebe2f20717a85",
   "coverage": {
-    "start": "2026-09-28",
-    "end": "2027-12-28"
+    "start": "2026-09-29",
+    "end": "2027-12-29"
   },
   "sourceEventCount": 2996,
   "events": [
-    {
-      "id": "connju77h5hpcot63in1iu1qf8@google.com:2026-09-28T01:30:00.000Z",
-      "uid": "connju77h5hpcot63in1iu1qf8@google.com",
-      "title": "中國-工業企業利潤(累計年增率)",
-      "description": "前值:  17.60%\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
-      "date": "2026-09-28",
-      "allDay": false,
-      "startAt": "2026-09-28T01:30:00.000Z",
-      "endAt": "2026-09-28T02:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-14T19:39:54.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
-    },
     {
       "id": "aiairll5ahd6j22407drt7ka60@google.com:2026-09-29T04:30:00.000Z",
       "uid": "aiairll5ahd6j22407drt7ka60@google.com",
@@ -10486,6 +10471,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:48:44.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "2dt0f6lbbf9vkrbdnkgulm4m48@google.com:2027-12-28T08:00:00.000Z",
+      "uid": "2dt0f6lbbf9vkrbdnkgulm4m48@google.com",
+      "title": "台灣-景氣對策信號分數",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
+      "date": "2027-12-28",
+      "allDay": false,
+      "startAt": "2027-12-28T08:00:00.000Z",
+      "endAt": "2027-12-28T08:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-09T19:45:56.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
     }
   ]
 }
