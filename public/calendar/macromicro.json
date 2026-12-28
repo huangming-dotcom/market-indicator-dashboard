@@ -6,92 +6,17 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-28T02:43:33.165Z",
-  "lastSuccessAt": "2026-12-28T02:43:33.165Z",
+  "lastAttemptAt": "2026-12-28T20:16:25.619Z",
+  "lastSuccessAt": "2026-12-28T20:16:25.619Z",
   "status": "success",
   "message": null,
-  "rawHash": "129856edef2d829b96e2e10ef85f08685efffaa6731a4e8a9d9782b885927648",
+  "rawHash": "2c0c9812ab624154e196c633345061204406ce89dd3f7623962b8302fcc6a2ed",
   "coverage": {
-    "start": "2026-09-29",
-    "end": "2027-12-29"
+    "start": "2026-09-30",
+    "end": "2027-12-30"
   },
-  "sourceEventCount": 2996,
+  "sourceEventCount": 3091,
   "events": [
-    {
-      "id": "aiairll5ahd6j22407drt7ka60@google.com:2026-09-29T04:30:00.000Z",
-      "uid": "aiairll5ahd6j22407drt7ka60@google.com",
-      "title": "澳洲-基準利率",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/345/mm-aud/3409/australia-interest-rate?utm_medium=calendar",
-      "date": "2026-09-29",
-      "allDay": false,
-      "startAt": "2026-09-29T04:30:00.000Z",
-      "endAt": "2026-09-29T05:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-12-07T19:44:05.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/345/mm-aud/3409/australia-interest-rate?utm_medium=calendar"
-    },
-    {
-      "id": "eqiqiaan0buav67cm6ptssmj7k@google.com:2026-09-29T09:00:00.000Z",
-      "uid": "eqiqiaan0buav67cm6ptssmj7k@google.com",
-      "title": "歐元區-經濟信心指數",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
-      "date": "2026-09-29",
-      "allDay": false,
-      "startAt": "2026-09-29T09:00:00.000Z",
-      "endAt": "2026-09-29T09:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-12-03T19:40:57.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
-    },
-    {
-      "id": "i3fto9eqbgoh9bmlurk34s1kts@google.com:2026-09-29T04:30:00.000Z",
-      "uid": "i3fto9eqbgoh9bmlurk34s1kts@google.com",
-      "title": "澳洲-基準利率",
-      "description": "市場預期: 4.60%\n前值:  4.35%\nMM圖表連結: https://www.macromicro.me/collections/345/mm-aud/3409/australia-interest-rate?utm_medium=calendar",
-      "date": "2026-09-29",
-      "allDay": false,
-      "startAt": "2026-09-29T04:30:00.000Z",
-      "endAt": "2026-09-29T05:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-26T19:39:53.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/345/mm-aud/3409/australia-interest-rate?utm_medium=calendar"
-    },
-    {
-      "id": "l4776ramgi3to2svgo180r4gvk@google.com:2026-09-29T08:00:00.000Z",
-      "uid": "l4776ramgi3to2svgo180r4gvk@google.com",
-      "title": "台灣-景氣對策信號分數",
-      "description": "前值:  41.0\nMM圖表連結: https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar",
-      "date": "2026-09-29",
-      "allDay": false,
-      "startAt": "2026-09-29T08:00:00.000Z",
-      "endAt": "2026-09-29T08:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-16T19:39:28.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
-    },
-    {
-      "id": "n07o7qrj96lm1agbs02hbbbqfs@google.com:2026-09-29T09:00:00.000Z",
-      "uid": "n07o7qrj96lm1agbs02hbbbqfs@google.com",
-      "title": "歐元區-經濟信心指數",
-      "description": "市場預期: 99.0\n前值:  98.4\nMM圖表連結: https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar",
-      "date": "2026-09-29",
-      "allDay": false,
-      "startAt": "2026-09-29T09:00:00.000Z",
-      "endAt": "2026-09-29T09:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-26T19:39:39.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
-    },
     {
       "id": "3gfbakesfc5qb73lvt8c8lp6lg@google.com:2026-09-30T12:30:00.000Z",
       "uid": "3gfbakesfc5qb73lvt8c8lp6lg@google.com",
@@ -2451,7 +2376,7 @@
       "id": "l0lnrkuiguv5cel41qm43ntvp8@google.com:2026-12-27T01:30:00.000Z",
       "uid": "l0lnrkuiguv5cel41qm43ntvp8@google.com",
       "title": "中國-工業企業利潤(累計年增率)",
-      "description": "前值:  16.00%\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "description": "前值: 14.8000%\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
       "date": "2026-12-27",
       "allDay": false,
       "startAt": "2026-12-27T01:30:00.000Z",
@@ -2459,7 +2384,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-13T19:39:43.000Z",
+      "updatedAt": "2026-12-28T19:39:17.000Z",
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
     },
     {
@@ -2718,6 +2643,21 @@
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar"
     },
     {
+      "id": "jom3a2l3v4j7rmlmfleeb3q8gc@google.com:2027-01-09T01:30:00.000Z",
+      "uid": "jom3a2l3v4j7rmlmfleeb3q8gc@google.com",
+      "title": "中國-消費者物價指數[CPI] (年增率)",
+      "description": "前值:  0.60%\nMM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
+      "date": "2027-01-09",
+      "allDay": false,
+      "startAt": "2027-01-09T01:30:00.000Z",
+      "endAt": "2027-01-09T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:11.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
+    },
+    {
       "id": "5t689sj41cg8v237ft8l7eeu0c@google.com:2027-01-12T17:00:00.000Z",
       "uid": "5t689sj41cg8v237ft8l7eeu0c@google.com",
       "title": "EIA短期能源展望報告",
@@ -2746,6 +2686,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-04T19:43:36.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
+    },
+    {
+      "id": "mj5ijv9jn4irgvt1d872hhi3uo@google.com:2027-01-12T17:00:00.000Z",
+      "uid": "mj5ijv9jn4irgvt1d872hhi3uo@google.com",
+      "title": "美國農業部供需預測報告",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar",
+      "date": "2027-01-13",
+      "allDay": false,
+      "startAt": "2027-01-12T17:00:00.000Z",
+      "endAt": "2027-01-12T17:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:39:38.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
     },
     {
       "id": "v3fmod3289cjogvb2peqh45mfk@google.com:2027-01-13T13:30:00.000Z",
@@ -2866,6 +2821,81 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:45:55.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
+    },
+    {
+      "id": "1aksjij7b9cv9jdoi41bf9gedk@google.com:2027-01-18T02:00:00.000Z",
+      "uid": "1aksjij7b9cv9jdoi41bf9gedk@google.com",
+      "title": "中國-社會消費品零售總額 (年增率)",
+      "description": "前值: 0.5000%\nMM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
+      "date": "2027-01-18",
+      "allDay": false,
+      "startAt": "2027-01-18T02:00:00.000Z",
+      "endAt": "2027-01-18T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:46.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
+    },
+    {
+      "id": "6jmjanpnn3re7gmsb17eih5u38@google.com:2027-01-18T02:00:00.000Z",
+      "uid": "6jmjanpnn3re7gmsb17eih5u38@google.com",
+      "title": "中國-房地產開發投資(累計年增率)",
+      "description": "前值: -22.1000%\nMM圖表連結: https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar",
+      "date": "2027-01-18",
+      "allDay": false,
+      "startAt": "2027-01-18T02:00:00.000Z",
+      "endAt": "2027-01-18T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:30.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
+    },
+    {
+      "id": "9f5pbjv63fblg5ma0upig8upcc@google.com:2027-01-18T02:00:00.000Z",
+      "uid": "9f5pbjv63fblg5ma0upig8upcc@google.com",
+      "title": "中國-工業增加值 (年增率)",
+      "description": "前值: 4.6000%\nMM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
+      "date": "2027-01-18",
+      "allDay": false,
+      "startAt": "2027-01-18T02:00:00.000Z",
+      "endAt": "2027-01-18T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:21.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "ik54dj6e5ejls3v6ls7eh49o3g@google.com:2027-01-18T02:00:00.000Z",
+      "uid": "ik54dj6e5ejls3v6ls7eh49o3g@google.com",
+      "title": "中國-實質國內生產總值[GDP] (年增率)",
+      "description": "前值: 4.5000%\nMM圖表連結: https://www.macromicro.me/collections/22/cn-gdp-relative/224/cn-gdp-growth-rate?utm_medium=calendar",
+      "date": "2027-01-18",
+      "allDay": false,
+      "startAt": "2027-01-18T02:00:00.000Z",
+      "endAt": "2027-01-18T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:43:05.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/22/cn-gdp-relative/224/cn-gdp-growth-rate?utm_medium=calendar"
+    },
+    {
+      "id": "lpa6feqa0hju203lf4j51b7kr4@google.com:2027-01-18T02:00:00.000Z",
+      "uid": "lpa6feqa0hju203lf4j51b7kr4@google.com",
+      "title": "中國-固定資產投資完成額(累計年增率)",
+      "description": "前值: -8.9000%\nMM圖表連結: https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar",
+      "date": "2027-01-18",
+      "allDay": false,
+      "startAt": "2027-01-18T02:00:00.000Z",
+      "endAt": "2027-01-18T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:56.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar"
     },
     {
       "id": "p54n76qapjn08mcpkq4i62pjak@google.com:2027-01-18T10:00:00.000Z",
@@ -3093,6 +3123,21 @@
       "chartUrl": "https://www.macromicro.me/collections/400/mm-cad/4331/ca-overnight-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "u9a3rbeilqpa2pjj4psfiatj40@google.com:2027-01-27T01:30:00.000Z",
+      "uid": "u9a3rbeilqpa2pjj4psfiatj40@google.com",
+      "title": "中國-工業企業利潤(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "date": "2027-01-27",
+      "allDay": false,
+      "startAt": "2027-01-27T01:30:00.000Z",
+      "endAt": "2027-01-27T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:06.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
+    },
+    {
       "id": "81utovp8euov5as0s68dk7v890@google.com:2027-01-28T13:30:00.000Z",
       "uid": "81utovp8euov5as0s68dk7v890@google.com",
       "title": "美國-個人消費支出物價指數[PCE]-(年增率)",
@@ -3241,6 +3286,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-14T19:40:17.000Z",
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
+    },
+    {
+      "id": "vrib9dqm7oji3nmrbpmms5em70@google.com:2027-01-31T01:30:00.000Z",
+      "uid": "vrib9dqm7oji3nmrbpmms5em70@google.com",
+      "title": "中國-官方非製造業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "date": "2027-01-31",
+      "allDay": false,
+      "startAt": "2027-01-31T01:30:00.000Z",
+      "endAt": "2027-01-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:37.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
     },
     {
       "id": "ot49uleo6vts6scoq48op6fsd0@google.com:2027-02-01T15:00:00.000Z",
@@ -3453,6 +3513,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "1egl7g9bqa625tom7uipmthbk4@google.com:2027-02-10T17:00:00.000Z",
+      "uid": "1egl7g9bqa625tom7uipmthbk4@google.com",
+      "title": "美國農業部供需預測報告",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar",
+      "date": "2027-02-11",
+      "allDay": false,
+      "startAt": "2027-02-10T17:00:00.000Z",
+      "endAt": "2027-02-10T17:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:39:40.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
+    },
+    {
       "id": "91hnudl151bomht20vhc9gemuc@google.com:2027-02-11T13:30:00.000Z",
       "uid": "91hnudl151bomht20vhc9gemuc@google.com",
       "title": "美國-初次申請失業救濟金人數",
@@ -3571,6 +3646,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-07T19:42:16.000Z",
       "chartUrl": "https://www.macromicro.me/collections/47/jp-gdp-relative/648/jp-real-gdp?utm_medium=calendar"
+    },
+    {
+      "id": "j0i17q7jrpjm4abuhe73htecvc@google.com:2027-02-16T01:30:00.000Z",
+      "uid": "j0i17q7jrpjm4abuhe73htecvc@google.com",
+      "title": "中國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
+      "date": "2027-02-16",
+      "allDay": false,
+      "startAt": "2027-02-16T01:30:00.000Z",
+      "endAt": "2027-02-16T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:13.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
     },
     {
       "id": "vaigeueh249nk3urphmto57km4@google.com:2027-02-16T08:00:00.000Z",
@@ -3918,6 +4008,21 @@
       "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar"
     },
     {
+      "id": "hts2cvlu9kt8gj5p82f006bvus@google.com:2027-03-01T01:30:00.000Z",
+      "uid": "hts2cvlu9kt8gj5p82f006bvus@google.com",
+      "title": "中國-官方非製造業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "date": "2027-03-01",
+      "allDay": false,
+      "startAt": "2027-03-01T01:30:00.000Z",
+      "endAt": "2027-03-01T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:40.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
+    },
+    {
       "id": "o99ot45s8adade30q1t3q8vuas@google.com:2027-03-03T14:45:00.000Z",
       "uid": "o99ot45s8adade30q1t3q8vuas@google.com",
       "title": "加拿大-基準利率",
@@ -4113,6 +4218,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/125269/major-economies-petroleum-and-liquid-fuels-supply-annual-chg-eia-estimate?utm_medium=calendar"
     },
     {
+      "id": "c35ph9bdr834j4941c4rmj1i74@google.com:2027-03-10T01:30:00.000Z",
+      "uid": "c35ph9bdr834j4941c4rmj1i74@google.com",
+      "title": "中國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
+      "date": "2027-03-10",
+      "allDay": false,
+      "startAt": "2027-03-10T01:30:00.000Z",
+      "endAt": "2027-03-10T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:15.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
+    },
+    {
       "id": "iopdo343c0v703p5eflq9q11pg@google.com:2027-03-10T13:30:00.000Z",
       "uid": "iopdo343c0v703p5eflq9q11pg@google.com",
       "title": "美國-消費者物價指數[CPI] (NSA,年增率)",
@@ -4156,6 +4276,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:46:52.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "ufllk5kggjcli3j78jomcnodr0@google.com:2027-03-10T17:00:00.000Z",
+      "uid": "ufllk5kggjcli3j78jomcnodr0@google.com",
+      "title": "美國農業部供需預測報告",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar",
+      "date": "2027-03-11",
+      "allDay": false,
+      "startAt": "2027-03-10T17:00:00.000Z",
+      "endAt": "2027-03-10T17:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:39:42.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
     },
     {
       "id": "0us4bicbn459b79h564n7nj27s@google.com:2027-03-12T15:00:00.000Z",
@@ -4218,6 +4353,21 @@
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
     },
     {
+      "id": "4qj0hberb1cl3juj5vpm88qcbg@google.com:2027-03-16T02:00:00.000Z",
+      "uid": "4qj0hberb1cl3juj5vpm88qcbg@google.com",
+      "title": "中國-固定資產投資完成額(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar",
+      "date": "2027-03-16",
+      "allDay": false,
+      "startAt": "2027-03-16T02:00:00.000Z",
+      "endAt": "2027-03-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:58.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar"
+    },
+    {
       "id": "fuo168bb57s3v3olf7fc7c78gk@google.com:2027-03-16T09:00:00.000Z",
       "uid": "fuo168bb57s3v3olf7fc7c78gk@google.com",
       "title": "IEA月報",
@@ -4231,6 +4381,51 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-04T19:39:10.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar"
+    },
+    {
+      "id": "golvpkgv9iusg6tjlqc09vgqtk@google.com:2027-03-16T02:00:00.000Z",
+      "uid": "golvpkgv9iusg6tjlqc09vgqtk@google.com",
+      "title": "中國-房地產開發投資(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar",
+      "date": "2027-03-16",
+      "allDay": false,
+      "startAt": "2027-03-16T02:00:00.000Z",
+      "endAt": "2027-03-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:33.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
+    },
+    {
+      "id": "n5t7vq83j19fc943i9amf7qr9o@google.com:2027-03-16T02:00:00.000Z",
+      "uid": "n5t7vq83j19fc943i9amf7qr9o@google.com",
+      "title": "中國-工業增加值 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
+      "date": "2027-03-16",
+      "allDay": false,
+      "startAt": "2027-03-16T02:00:00.000Z",
+      "endAt": "2027-03-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:23.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "tat6g7bnbj9l885ll38cfpit2s@google.com:2027-03-16T02:00:00.000Z",
+      "uid": "tat6g7bnbj9l885ll38cfpit2s@google.com",
+      "title": "中國-社會消費品零售總額 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
+      "date": "2027-03-16",
+      "allDay": false,
+      "startAt": "2027-03-16T02:00:00.000Z",
+      "endAt": "2027-03-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:48.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
     },
     {
       "id": "mfi8p4s1kqrnc7upfnri8ceia0@google.com:2027-03-17T14:30:00.000Z",
@@ -4533,6 +4728,21 @@
       "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
     },
     {
+      "id": "k24gu0q9i2kic74iqc3871ouok@google.com:2027-03-27T01:30:00.000Z",
+      "uid": "k24gu0q9i2kic74iqc3871ouok@google.com",
+      "title": "中國-工業企業利潤(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "date": "2027-03-27",
+      "allDay": false,
+      "startAt": "2027-03-27T01:30:00.000Z",
+      "endAt": "2027-03-27T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:08.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
+    },
+    {
       "id": "vftt4s0djo5j2uaeoe6v7hgls8@google.com:2027-03-30T09:00:00.000Z",
       "uid": "vftt4s0djo5j2uaeoe6v7hgls8@google.com",
       "title": "歐元區-經濟信心指數",
@@ -4576,6 +4786,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-14T19:40:22.000Z",
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
+    },
+    {
+      "id": "963jp1ve51cn61gokg18m1cqf0@google.com:2027-03-31T01:30:00.000Z",
+      "uid": "963jp1ve51cn61gokg18m1cqf0@google.com",
+      "title": "中國-官方非製造業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "date": "2027-03-31",
+      "allDay": false,
+      "startAt": "2027-03-31T01:30:00.000Z",
+      "endAt": "2027-03-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:42.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
     },
     {
       "id": "abfuae7sn37d4vmjk13ub6ppg4@google.com:2027-03-31T14:30:00.000Z",
@@ -4848,6 +5073,36 @@
       "chartUrl": "https://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "r6062ao8vd6dbdrags1jugepl4@google.com:2027-04-09T01:30:00.000Z",
+      "uid": "r6062ao8vd6dbdrags1jugepl4@google.com",
+      "title": "中國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
+      "date": "2027-04-09",
+      "allDay": false,
+      "startAt": "2027-04-09T01:30:00.000Z",
+      "endAt": "2027-04-09T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:17.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
+    },
+    {
+      "id": "11d7aibvsgajbaim4pujr8s0nk@google.com:2027-04-09T16:00:00.000Z",
+      "uid": "11d7aibvsgajbaim4pujr8s0nk@google.com",
+      "title": "美國農業部供需預測報告",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar",
+      "date": "2027-04-10",
+      "allDay": false,
+      "startAt": "2027-04-09T16:00:00.000Z",
+      "endAt": "2027-04-09T16:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:39:45.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
+    },
+    {
       "id": "fbkjqtfaq58f6g99r7c5bpljek@google.com:2027-04-13T12:30:00.000Z",
       "uid": "fbkjqtfaq58f6g99r7c5bpljek@google.com",
       "title": "美國-消費者物價指數[CPI] (NSA,年增率)",
@@ -4968,6 +5223,21 @@
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative?utm_medium=calendar"
     },
     {
+      "id": "4a2vn8ir0ep03ec79hom3kdepo@google.com:2027-04-16T02:00:00.000Z",
+      "uid": "4a2vn8ir0ep03ec79hom3kdepo@google.com",
+      "title": "中國-工業增加值 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
+      "date": "2027-04-16",
+      "allDay": false,
+      "startAt": "2027-04-16T02:00:00.000Z",
+      "endAt": "2027-04-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:25.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
+    },
+    {
       "id": "6r85robf5gejqqn6376kvh3uck@google.com:2027-04-16T12:30:00.000Z",
       "uid": "6r85robf5gejqqn6376kvh3uck@google.com",
       "title": "美國-零售銷售(年增率)",
@@ -4981,6 +5251,66 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:46:04.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
+    },
+    {
+      "id": "amdkjhrpkmqctdgqr0v6q5utpg@google.com:2027-04-16T02:00:00.000Z",
+      "uid": "amdkjhrpkmqctdgqr0v6q5utpg@google.com",
+      "title": "中國-社會消費品零售總額 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
+      "date": "2027-04-16",
+      "allDay": false,
+      "startAt": "2027-04-16T02:00:00.000Z",
+      "endAt": "2027-04-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:50.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
+    },
+    {
+      "id": "g327fbib2a2ht6eqp9vojvv1ko@google.com:2027-04-16T02:00:00.000Z",
+      "uid": "g327fbib2a2ht6eqp9vojvv1ko@google.com",
+      "title": "中國-實質國內生產總值[GDP] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/22/cn-gdp-relative/224/cn-gdp-growth-rate?utm_medium=calendar",
+      "date": "2027-04-16",
+      "allDay": false,
+      "startAt": "2027-04-16T02:00:00.000Z",
+      "endAt": "2027-04-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:43:07.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/22/cn-gdp-relative/224/cn-gdp-growth-rate?utm_medium=calendar"
+    },
+    {
+      "id": "j7tdsq1rrc95clo8rnd2aeg9mg@google.com:2027-04-16T02:00:00.000Z",
+      "uid": "j7tdsq1rrc95clo8rnd2aeg9mg@google.com",
+      "title": "中國-房地產開發投資(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar",
+      "date": "2027-04-16",
+      "allDay": false,
+      "startAt": "2027-04-16T02:00:00.000Z",
+      "endAt": "2027-04-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:35.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
+    },
+    {
+      "id": "jcn0ukvram66o4nd0eecuss4r0@google.com:2027-04-16T02:00:00.000Z",
+      "uid": "jcn0ukvram66o4nd0eecuss4r0@google.com",
+      "title": "中國-固定資產投資完成額(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar",
+      "date": "2027-04-16",
+      "allDay": false,
+      "startAt": "2027-04-16T02:00:00.000Z",
+      "endAt": "2027-04-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:00.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar"
     },
     {
       "id": "ddd3u2sm4lsponnc7ta26bth8g@google.com:2027-04-20T01:00:00.000Z",
@@ -5116,6 +5446,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-08T19:47:03.000Z",
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/499/eu-ea19-euro-area-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "ae14sn821vvnh2l7lr7vtk8rec@google.com:2027-04-27T01:30:00.000Z",
+      "uid": "ae14sn821vvnh2l7lr7vtk8rec@google.com",
+      "title": "中國-工業企業利潤(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "date": "2027-04-27",
+      "allDay": false,
+      "startAt": "2027-04-27T01:30:00.000Z",
+      "endAt": "2027-04-27T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:10.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
     },
     {
       "id": "8t0pct4a5vda0a3t7rrqu885go@google.com:2027-04-28T13:45:00.000Z",
@@ -5328,6 +5673,21 @@
       "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/390/eu-ea19-euro-area-real-gdp?utm_medium=calendar"
     },
     {
+      "id": "g2920ruc17jnfe1kvf46qpf0pg@google.com:2027-04-30T01:30:00.000Z",
+      "uid": "g2920ruc17jnfe1kvf46qpf0pg@google.com",
+      "title": "中國-官方非製造業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "date": "2027-04-30",
+      "allDay": false,
+      "startAt": "2027-04-30T01:30:00.000Z",
+      "endAt": "2027-04-30T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:44.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
+    },
+    {
       "id": "n4dlvksj6irmckf5kihunt91a8@google.com:2027-04-30T01:30:00.000Z",
       "uid": "n4dlvksj6irmckf5kihunt91a8@google.com",
       "title": "中國-官方製造業採購經理人指數[PMI]",
@@ -5538,6 +5898,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/125269/major-economies-petroleum-and-liquid-fuels-supply-annual-chg-eia-estimate?utm_medium=calendar"
     },
     {
+      "id": "dehu8c3r44balllgdt4djpuaqk@google.com:2027-05-12T01:30:00.000Z",
+      "uid": "dehu8c3r44balllgdt4djpuaqk@google.com",
+      "title": "中國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
+      "date": "2027-05-12",
+      "allDay": false,
+      "startAt": "2027-05-12T01:30:00.000Z",
+      "endAt": "2027-05-12T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:20.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
+    },
+    {
       "id": "p9g9fe3cqr4o7oavu5ug2q63jc@google.com:2027-05-12T14:30:00.000Z",
       "uid": "p9g9fe3cqr4o7oavu5ug2q63jc@google.com",
       "title": "美國-原油庫存(週變動)",
@@ -5598,6 +5973,21 @@
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar"
     },
     {
+      "id": "kqrvfvq2h916buukc9ma529ku0@google.com:2027-05-12T16:00:00.000Z",
+      "uid": "kqrvfvq2h916buukc9ma529ku0@google.com",
+      "title": "美國農業部供需預測報告",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar",
+      "date": "2027-05-13",
+      "allDay": false,
+      "startAt": "2027-05-12T16:00:00.000Z",
+      "endAt": "2027-05-12T16:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:39:47.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
+    },
+    {
       "id": "le99rhgq55eia2sjtp56d68pjg@google.com:2027-05-13T10:00:00.000Z",
       "uid": "le99rhgq55eia2sjtp56d68pjg@google.com",
       "title": "OPEC 月報",
@@ -5656,6 +6046,66 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-03T19:43:01.000Z",
       "chartUrl": "https://www.macromicro.me/collections/35/eu-gdp-relative/411/eu-uk-united-kingdom-real-gdp?utm_medium=calendar"
+    },
+    {
+      "id": "1mlic55t19cqeun0sr26ip36ls@google.com:2027-05-18T02:00:00.000Z",
+      "uid": "1mlic55t19cqeun0sr26ip36ls@google.com",
+      "title": "中國-社會消費品零售總額 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
+      "date": "2027-05-18",
+      "allDay": false,
+      "startAt": "2027-05-18T02:00:00.000Z",
+      "endAt": "2027-05-18T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:52.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
+    },
+    {
+      "id": "9df5o6es9hgsldu29kgt1p6ec0@google.com:2027-05-18T02:00:00.000Z",
+      "uid": "9df5o6es9hgsldu29kgt1p6ec0@google.com",
+      "title": "中國-房地產開發投資(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar",
+      "date": "2027-05-18",
+      "allDay": false,
+      "startAt": "2027-05-18T02:00:00.000Z",
+      "endAt": "2027-05-18T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:37.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
+    },
+    {
+      "id": "cihmc5ki593bo0vqsvi1l0qu84@google.com:2027-05-18T02:00:00.000Z",
+      "uid": "cihmc5ki593bo0vqsvi1l0qu84@google.com",
+      "title": "中國-固定資產投資完成額(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar",
+      "date": "2027-05-18",
+      "allDay": false,
+      "startAt": "2027-05-18T02:00:00.000Z",
+      "endAt": "2027-05-18T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:03.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar"
+    },
+    {
+      "id": "gdj1lk961mdasqbbk44lfc7l4o@google.com:2027-05-18T02:00:00.000Z",
+      "uid": "gdj1lk961mdasqbbk44lfc7l4o@google.com",
+      "title": "中國-工業增加值 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
+      "date": "2027-05-18",
+      "allDay": false,
+      "startAt": "2027-05-18T02:00:00.000Z",
+      "endAt": "2027-05-18T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:28.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
     },
     {
       "id": "54jj0d9qes95u7plsgdehbe9a4@google.com:2027-05-19T06:00:00.000Z",
@@ -5838,6 +6288,21 @@
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/25/pce-price?utm_medium=calendar"
     },
     {
+      "id": "am1umdhobrd2ja2ouj26jk70vc@google.com:2027-05-27T01:30:00.000Z",
+      "uid": "am1umdhobrd2ja2ouj26jk70vc@google.com",
+      "title": "中國-工業企業利潤(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "date": "2027-05-27",
+      "allDay": false,
+      "startAt": "2027-05-27T01:30:00.000Z",
+      "endAt": "2027-05-27T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:13.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
+    },
+    {
       "id": "d86t5elj6scgd7ntm5v2gnlrdc@google.com:2027-05-27T08:00:00.000Z",
       "uid": "d86t5elj6scgd7ntm5v2gnlrdc@google.com",
       "title": "台灣-景氣對策信號分數",
@@ -5941,6 +6406,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-03T19:41:15.000Z",
       "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
+    },
+    {
+      "id": "5fr3dt49srqvq2njrl4ese99nk@google.com:2027-05-31T01:30:00.000Z",
+      "uid": "5fr3dt49srqvq2njrl4ese99nk@google.com",
+      "title": "中國-官方非製造業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "date": "2027-05-31",
+      "allDay": false,
+      "startAt": "2027-05-31T01:30:00.000Z",
+      "endAt": "2027-05-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:47.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
     },
     {
       "id": "a9rn3vrpr6svqo1m8onjljhe64@google.com:2027-05-31T08:00:00.000Z",
@@ -6168,6 +6648,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "vvtkid8kgda6csmc5i3ukkskug@google.com:2027-06-09T01:30:00.000Z",
+      "uid": "vvtkid8kgda6csmc5i3ukkskug@google.com",
+      "title": "中國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
+      "date": "2027-06-09",
+      "allDay": false,
+      "startAt": "2027-06-09T01:30:00.000Z",
+      "endAt": "2027-06-09T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:22.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
+    },
+    {
       "id": "1c1fb4vb9nvrjfd8qt6q23ihh0@google.com:2027-06-10T12:15:00.000Z",
       "uid": "1c1fb4vb9nvrjfd8qt6q23ihh0@google.com",
       "title": "歐洲-主要再融資利率",
@@ -6273,6 +6768,21 @@
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar"
     },
     {
+      "id": "4kfsvpnpkvqosa93tvtmilnot8@google.com:2027-06-11T16:00:00.000Z",
+      "uid": "4kfsvpnpkvqosa93tvtmilnot8@google.com",
+      "title": "美國農業部供需預測報告",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar",
+      "date": "2027-06-12",
+      "allDay": false,
+      "startAt": "2027-06-11T16:00:00.000Z",
+      "endAt": "2027-06-11T16:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:39:49.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
+    },
+    {
       "id": "amj9iddks2j55euud8s58ssh58@google.com:2027-06-14T10:00:00.000Z",
       "uid": "amj9iddks2j55euud8s58ssh58@google.com",
       "title": "OPEC 月報",
@@ -6301,6 +6811,66 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-04T19:45:57.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar"
+    },
+    {
+      "id": "laoh96n99l3acmv2042oh5pe0o@google.com:2027-06-15T02:00:00.000Z",
+      "uid": "laoh96n99l3acmv2042oh5pe0o@google.com",
+      "title": "中國-工業增加值 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
+      "date": "2027-06-15",
+      "allDay": false,
+      "startAt": "2027-06-15T02:00:00.000Z",
+      "endAt": "2027-06-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:30.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "q5kf2tecthh63bf0p9d4qinncs@google.com:2027-06-15T02:00:00.000Z",
+      "uid": "q5kf2tecthh63bf0p9d4qinncs@google.com",
+      "title": "中國-固定資產投資完成額(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar",
+      "date": "2027-06-15",
+      "allDay": false,
+      "startAt": "2027-06-15T02:00:00.000Z",
+      "endAt": "2027-06-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:05.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar"
+    },
+    {
+      "id": "riidohn6pl5mag9n4arepht1qo@google.com:2027-06-15T02:00:00.000Z",
+      "uid": "riidohn6pl5mag9n4arepht1qo@google.com",
+      "title": "中國-社會消費品零售總額 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
+      "date": "2027-06-15",
+      "allDay": false,
+      "startAt": "2027-06-15T02:00:00.000Z",
+      "endAt": "2027-06-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:54.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
+    },
+    {
+      "id": "tsqhhidmpjj9kegkrdvcekp4r4@google.com:2027-06-15T02:00:00.000Z",
+      "uid": "tsqhhidmpjj9kegkrdvcekp4r4@google.com",
+      "title": "中國-房地產開發投資(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar",
+      "date": "2027-06-15",
+      "allDay": false,
+      "startAt": "2027-06-15T02:00:00.000Z",
+      "endAt": "2027-06-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:39.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
     },
     {
       "id": "73e048enaj2am4r1nt8ub1h4u4@google.com:2027-06-16T14:30:00.000Z",
@@ -6573,6 +7143,21 @@
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative/12/real-gdp-growth?utm_medium=calendar"
     },
     {
+      "id": "i1q3amkfujiffd29v0mfl851rs@google.com:2027-06-27T01:30:00.000Z",
+      "uid": "i1q3amkfujiffd29v0mfl851rs@google.com",
+      "title": "中國-工業企業利潤(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "date": "2027-06-27",
+      "allDay": false,
+      "startAt": "2027-06-27T01:30:00.000Z",
+      "endAt": "2027-06-27T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:15.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
+    },
+    {
       "id": "ord69pog0tu0rpvauql8o7110g@google.com:2027-06-28T08:00:00.000Z",
       "uid": "ord69pog0tu0rpvauql8o7110g@google.com",
       "title": "台灣-景氣對策信號分數",
@@ -6601,6 +7186,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-03T19:41:18.000Z",
       "chartUrl": "https://www.macromicro.me/collections/36/eu-economic-sentiment-relative/420/eu-ea19-euro-area-economic-sentiment?utm_medium=calendar"
+    },
+    {
+      "id": "9a7pknakcit2n47gfm5nrcnqns@google.com:2027-06-30T01:30:00.000Z",
+      "uid": "9a7pknakcit2n47gfm5nrcnqns@google.com",
+      "title": "中國-官方非製造業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "date": "2027-06-30",
+      "allDay": false,
+      "startAt": "2027-06-30T01:30:00.000Z",
+      "endAt": "2027-06-30T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:49.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
     },
     {
       "id": "am5egnqfeidms1s8njgg0vlq0k@google.com:2027-06-30T12:15:00.000Z",
@@ -6813,6 +7413,36 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "db46sbfb1lcn8ieavholn98s0s@google.com:2027-07-09T01:30:00.000Z",
+      "uid": "db46sbfb1lcn8ieavholn98s0s@google.com",
+      "title": "中國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
+      "date": "2027-07-09",
+      "allDay": false,
+      "startAt": "2027-07-09T01:30:00.000Z",
+      "endAt": "2027-07-09T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:24.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
+    },
+    {
+      "id": "jnbua8je2gqka3ofdch48cdtfs@google.com:2027-07-09T16:00:00.000Z",
+      "uid": "jnbua8je2gqka3ofdch48cdtfs@google.com",
+      "title": "美國農業部供需預測報告",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar",
+      "date": "2027-07-10",
+      "allDay": false,
+      "startAt": "2027-07-09T16:00:00.000Z",
+      "endAt": "2027-07-09T16:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:39:51.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
+    },
+    {
       "id": "5ik2ofqcj0ip1hrmeje8bd3rm4@google.com:2027-07-14T10:00:00.000Z",
       "uid": "5ik2ofqcj0ip1hrmeje8bd3rm4@google.com",
       "title": "OPEC 月報",
@@ -6873,6 +7503,51 @@
       "chartUrl": "https://www.macromicro.me/collections/27/cn-trade-finance-relative/279/cn-china-trade-export-growth-rate?utm_medium=calendar"
     },
     {
+      "id": "6703g01r53oo6pd0o25uh5h1dc@google.com:2027-07-15T02:00:00.000Z",
+      "uid": "6703g01r53oo6pd0o25uh5h1dc@google.com",
+      "title": "中國-社會消費品零售總額 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
+      "date": "2027-07-15",
+      "allDay": false,
+      "startAt": "2027-07-15T02:00:00.000Z",
+      "endAt": "2027-07-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:57.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
+    },
+    {
+      "id": "7vk4ksphhkudcbsn0514jlehek@google.com:2027-07-15T02:00:00.000Z",
+      "uid": "7vk4ksphhkudcbsn0514jlehek@google.com",
+      "title": "中國-固定資產投資完成額(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar",
+      "date": "2027-07-15",
+      "allDay": false,
+      "startAt": "2027-07-15T02:00:00.000Z",
+      "endAt": "2027-07-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:07.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar"
+    },
+    {
+      "id": "ekp6e0jebttntsra6hbs7fopnc@google.com:2027-07-15T02:00:00.000Z",
+      "uid": "ekp6e0jebttntsra6hbs7fopnc@google.com",
+      "title": "中國-實質國內生產總值[GDP] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/22/cn-gdp-relative/224/cn-gdp-growth-rate?utm_medium=calendar",
+      "date": "2027-07-15",
+      "allDay": false,
+      "startAt": "2027-07-15T02:00:00.000Z",
+      "endAt": "2027-07-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:43:09.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/22/cn-gdp-relative/224/cn-gdp-growth-rate?utm_medium=calendar"
+    },
+    {
       "id": "ifqj2ubpenpcpmpsfn546c9rio@google.com:2027-07-15T12:30:00.000Z",
       "uid": "ifqj2ubpenpcpmpsfn546c9rio@google.com",
       "title": "美國-生產者物價指數[PPI] (NSA,年增率)",
@@ -6918,6 +7593,21 @@
       "chartUrl": "https://www.macromicro.me/collections/28246/south-korea-market-relative/38080/south-korea-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "netcnd4m6hp952c93f8sacb3ac@google.com:2027-07-15T02:00:00.000Z",
+      "uid": "netcnd4m6hp952c93f8sacb3ac@google.com",
+      "title": "中國-工業增加值 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
+      "date": "2027-07-15",
+      "allDay": false,
+      "startAt": "2027-07-15T02:00:00.000Z",
+      "endAt": "2027-07-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:32.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
+    },
+    {
       "id": "p60l5udek707pj3gtkveqdtllo@google.com:2027-07-15T12:30:00.000Z",
       "uid": "p60l5udek707pj3gtkveqdtllo@google.com",
       "title": "美國-初次申請失業救濟金人數",
@@ -6931,6 +7621,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:47:41.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "p796hmfhfvmpgf3bsp609oaqp4@google.com:2027-07-15T02:00:00.000Z",
+      "uid": "p796hmfhfvmpgf3bsp609oaqp4@google.com",
+      "title": "中國-房地產開發投資(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar",
+      "date": "2027-07-15",
+      "allDay": false,
+      "startAt": "2027-07-15T02:00:00.000Z",
+      "endAt": "2027-07-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:42.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
     },
     {
       "id": "vlnsh2lprr6h73nkvqb74uk8bc@google.com:2027-07-15T06:00:00.000Z",
@@ -7173,6 +7878,21 @@
       "chartUrl": "https://www.macromicro.me/collections/42/eu-industry-relative/500/eu-de-germany-pmi?utm_medium=calendar"
     },
     {
+      "id": "2p7lvssrmkffsuj6rdueirlspc@google.com:2027-07-27T01:30:00.000Z",
+      "uid": "2p7lvssrmkffsuj6rdueirlspc@google.com",
+      "title": "中國-工業企業利潤(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "date": "2027-07-27",
+      "allDay": false,
+      "startAt": "2027-07-27T01:30:00.000Z",
+      "endAt": "2027-07-27T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:17.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
+    },
+    {
       "id": "tv9csbumu56ksl7b3kehbhofrc@google.com:2027-07-27T08:00:00.000Z",
       "uid": "tv9csbumu56ksl7b3kehbhofrc@google.com",
       "title": "台灣-景氣對策信號分數",
@@ -7338,6 +8058,21 @@
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
     },
     {
+      "id": "p9fep6nqs811lrm9n1gork0j0s@google.com:2027-07-31T01:30:00.000Z",
+      "uid": "p9fep6nqs811lrm9n1gork0j0s@google.com",
+      "title": "中國-官方非製造業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "date": "2027-07-31",
+      "allDay": false,
+      "startAt": "2027-07-31T01:30:00.000Z",
+      "endAt": "2027-07-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:51.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
+    },
+    {
       "id": "n18e6poikb79seetagpfrd9ob4@google.com:2027-08-02T14:00:00.000Z",
       "uid": "n18e6poikb79seetagpfrd9ob4@google.com",
       "title": "美國-ISM製造業指數[PMI]",
@@ -7488,6 +8223,21 @@
       "chartUrl": "https://www.macromicro.me/collections/13/tw-trade-relative/118/tw-exports-yoy?utm_medium=calendar"
     },
     {
+      "id": "sdl2i4qoa3l25s31vlcvtl9e24@google.com:2027-08-09T01:30:00.000Z",
+      "uid": "sdl2i4qoa3l25s31vlcvtl9e24@google.com",
+      "title": "中國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
+      "date": "2027-08-09",
+      "allDay": false,
+      "startAt": "2027-08-09T01:30:00.000Z",
+      "endAt": "2027-08-09T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:26.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
+    },
+    {
       "id": "5u50qp9lae570u93m9svf9pslo@google.com:2027-08-10T04:30:00.000Z",
       "uid": "5u50qp9lae570u93m9svf9pslo@google.com",
       "title": "澳洲-基準利率",
@@ -7623,6 +8373,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar"
     },
     {
+      "id": "9rs95rqf8qaj3b9avthk92um3o@google.com:2027-08-12T16:00:00.000Z",
+      "uid": "9rs95rqf8qaj3b9avthk92um3o@google.com",
+      "title": "美國農業部供需預測報告",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar",
+      "date": "2027-08-13",
+      "allDay": false,
+      "startAt": "2027-08-12T16:00:00.000Z",
+      "endAt": "2027-08-12T16:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:39:54.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
+    },
+    {
       "id": "ak4auvu3ila22udlavq0as8lq8@google.com:2027-08-13T06:00:00.000Z",
       "uid": "ak4auvu3ila22udlavq0as8lq8@google.com",
       "title": "英國-實質國內生產毛額[GDP] (年增率)",
@@ -7666,6 +8431,66 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:46:15.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
+    },
+    {
+      "id": "76ip2c0rsbqm4kdhut34fpll4g@google.com:2027-08-16T02:00:00.000Z",
+      "uid": "76ip2c0rsbqm4kdhut34fpll4g@google.com",
+      "title": "中國-社會消費品零售總額 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
+      "date": "2027-08-16",
+      "allDay": false,
+      "startAt": "2027-08-16T02:00:00.000Z",
+      "endAt": "2027-08-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:59.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
+    },
+    {
+      "id": "fon83smoqujq38o0n27694pvf4@google.com:2027-08-16T02:00:00.000Z",
+      "uid": "fon83smoqujq38o0n27694pvf4@google.com",
+      "title": "中國-工業增加值 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
+      "date": "2027-08-16",
+      "allDay": false,
+      "startAt": "2027-08-16T02:00:00.000Z",
+      "endAt": "2027-08-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:35.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "q33ie1769ounruu03gc1h1g220@google.com:2027-08-16T02:00:00.000Z",
+      "uid": "q33ie1769ounruu03gc1h1g220@google.com",
+      "title": "中國-固定資產投資完成額(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar",
+      "date": "2027-08-16",
+      "allDay": false,
+      "startAt": "2027-08-16T02:00:00.000Z",
+      "endAt": "2027-08-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:10.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar"
+    },
+    {
+      "id": "qk0cu1rf2ul82i4i89pmu6cahk@google.com:2027-08-16T02:00:00.000Z",
+      "uid": "qk0cu1rf2ul82i4i89pmu6cahk@google.com",
+      "title": "中國-房地產開發投資(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar",
+      "date": "2027-08-16",
+      "allDay": false,
+      "startAt": "2027-08-16T02:00:00.000Z",
+      "endAt": "2027-08-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:44.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
     },
     {
       "id": "7rde49t28rhormk537bh3etbu4@google.com:2027-08-18T14:30:00.000Z",
@@ -7923,6 +8748,21 @@
       "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
     },
     {
+      "id": "reqtddcaserb8kjc55jqv0g8s8@google.com:2027-08-27T01:30:00.000Z",
+      "uid": "reqtddcaserb8kjc55jqv0g8s8@google.com",
+      "title": "中國-工業企業利潤(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "date": "2027-08-27",
+      "allDay": false,
+      "startAt": "2027-08-27T01:30:00.000Z",
+      "endAt": "2027-08-27T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:19.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
+    },
+    {
       "id": "6gipgrtgeabqsn6b5ghhdedts4@google.com:2027-08-30T09:00:00.000Z",
       "uid": "6gipgrtgeabqsn6b5ghhdedts4@google.com",
       "title": "歐元區-經濟信心指數",
@@ -7951,6 +8791,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-09T19:45:07.000Z",
       "chartUrl": "https://www.macromicro.me/collections/11/tw-gdp-relative/98/tw-real-gdp?utm_medium=calendar"
+    },
+    {
+      "id": "avn9ggbbpqrf8kf116t38cvofk@google.com:2027-08-31T01:30:00.000Z",
+      "uid": "avn9ggbbpqrf8kf116t38cvofk@google.com",
+      "title": "中國-官方非製造業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "date": "2027-08-31",
+      "allDay": false,
+      "startAt": "2027-08-31T01:30:00.000Z",
+      "endAt": "2027-08-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:53.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
     },
     {
       "id": "sd410goeifld54tg04g4eva220@google.com:2027-08-31T01:30:00.000Z",
@@ -8193,6 +9048,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/125269/major-economies-petroleum-and-liquid-fuels-supply-annual-chg-eia-estimate?utm_medium=calendar"
     },
     {
+      "id": "vddiouefaf1dno7upeqrqo5e6s@google.com:2027-09-09T01:30:00.000Z",
+      "uid": "vddiouefaf1dno7upeqrqo5e6s@google.com",
+      "title": "中國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
+      "date": "2027-09-09",
+      "allDay": false,
+      "startAt": "2027-09-09T01:30:00.000Z",
+      "endAt": "2027-09-09T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:28.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
+    },
+    {
       "id": "5nmo76j736dk7hetf6gtldpd5g@google.com:2027-09-10T12:30:00.000Z",
       "uid": "5nmo76j736dk7hetf6gtldpd5g@google.com",
       "title": "美國-生產者物價指數[PPI] (NSA,年增率)",
@@ -8236,6 +9106,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:42:37.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar"
+    },
+    {
+      "id": "1dddqcvo1cm5ksr36t805viulg@google.com:2027-09-10T16:00:00.000Z",
+      "uid": "1dddqcvo1cm5ksr36t805viulg@google.com",
+      "title": "美國農業部供需預測報告",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar",
+      "date": "2027-09-11",
+      "allDay": false,
+      "startAt": "2027-09-10T16:00:00.000Z",
+      "endAt": "2027-09-10T16:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:39:56.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
     },
     {
       "id": "0mste8net09tuf98nf89h1753c@google.com:2027-09-13T10:00:00.000Z",
@@ -8343,6 +9228,51 @@
       "chartUrl": "https://www.macromicro.me/collections/6509/uk-market-relative/593/uk-base-interest-rate?utm_medium=calendar"
     },
     {
+      "id": "dapdd4d6d4pk4jgr68dntiphag@google.com:2027-09-16T02:00:00.000Z",
+      "uid": "dapdd4d6d4pk4jgr68dntiphag@google.com",
+      "title": "中國-固定資產投資完成額(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar",
+      "date": "2027-09-16",
+      "allDay": false,
+      "startAt": "2027-09-16T02:00:00.000Z",
+      "endAt": "2027-09-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:12.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar"
+    },
+    {
+      "id": "g02tsnobt337sg1nfahte7r76c@google.com:2027-09-16T02:00:00.000Z",
+      "uid": "g02tsnobt337sg1nfahte7r76c@google.com",
+      "title": "中國-工業增加值 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
+      "date": "2027-09-16",
+      "allDay": false,
+      "startAt": "2027-09-16T02:00:00.000Z",
+      "endAt": "2027-09-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:37.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "oaoe0gspt5bklv1pulsj954b8g@google.com:2027-09-16T02:00:00.000Z",
+      "uid": "oaoe0gspt5bklv1pulsj954b8g@google.com",
+      "title": "中國-房地產開發投資(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar",
+      "date": "2027-09-16",
+      "allDay": false,
+      "startAt": "2027-09-16T02:00:00.000Z",
+      "endAt": "2027-09-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:46.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
+    },
+    {
       "id": "s1mrfr4h8hlib845kin0nt9qpk@google.com:2027-09-16T12:30:00.000Z",
       "uid": "s1mrfr4h8hlib845kin0nt9qpk@google.com",
       "title": "美國-初次申請失業救濟金人數",
@@ -8371,6 +9301,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:46:17.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
+    },
+    {
+      "id": "uf35ha1ukbihu68grhdghmq4ic@google.com:2027-09-16T02:00:00.000Z",
+      "uid": "uf35ha1ukbihu68grhdghmq4ic@google.com",
+      "title": "中國-社會消費品零售總額 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
+      "date": "2027-09-16",
+      "allDay": false,
+      "startAt": "2027-09-16T02:00:00.000Z",
+      "endAt": "2027-09-16T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:01.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
     },
     {
       "id": "7573joqjf0vhe5offfp8lllc9c@google.com:2027-09-20T01:00:00.000Z",
@@ -8553,6 +9498,21 @@
       "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
     },
     {
+      "id": "vgnt0gtcg51e1jovk1h56e0iq8@google.com:2027-09-27T01:30:00.000Z",
+      "uid": "vgnt0gtcg51e1jovk1h56e0iq8@google.com",
+      "title": "中國-工業企業利潤(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "date": "2027-09-27",
+      "allDay": false,
+      "startAt": "2027-09-27T01:30:00.000Z",
+      "endAt": "2027-09-27T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:21.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
+    },
+    {
       "id": "rhh9p3d82cohm8qrns8oc6jim4@google.com:2027-09-28T04:30:00.000Z",
       "uid": "rhh9p3d82cohm8qrns8oc6jim4@google.com",
       "title": "澳洲-基準利率",
@@ -8596,6 +9556,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-04T19:45:17.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
+    },
+    {
+      "id": "0a1vijtjvddt8nnpadvf70q9n0@google.com:2027-09-30T01:30:00.000Z",
+      "uid": "0a1vijtjvddt8nnpadvf70q9n0@google.com",
+      "title": "中國-官方非製造業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "date": "2027-09-30",
+      "allDay": false,
+      "startAt": "2027-09-30T01:30:00.000Z",
+      "endAt": "2027-09-30T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:56.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
     },
     {
       "id": "3rb6oqn01ikpku5b401grp11to@google.com:2027-09-30T12:30:00.000Z",
@@ -8823,6 +9798,21 @@
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/22/consumer-confidence?utm_medium=calendar"
     },
     {
+      "id": "o1mel78ugljrcadonoj3m8fhl4@google.com:2027-10-08T16:00:00.000Z",
+      "uid": "o1mel78ugljrcadonoj3m8fhl4@google.com",
+      "title": "美國農業部供需預測報告",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar",
+      "date": "2027-10-09",
+      "allDay": false,
+      "startAt": "2027-10-08T16:00:00.000Z",
+      "endAt": "2027-10-08T16:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:39:58.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
+    },
+    {
       "id": "0aubp1g90kpp8qmbebmlidshms@google.com:2027-10-13T10:00:00.000Z",
       "uid": "0aubp1g90kpp8qmbebmlidshms@google.com",
       "title": "OPEC 月報",
@@ -8928,6 +9918,21 @@
       "chartUrl": "https://www.macromicro.me/collections/2/us-gdp-relative?utm_medium=calendar"
     },
     {
+      "id": "s76urd8kfq5mebip6g9avl44vc@google.com:2027-10-14T01:30:00.000Z",
+      "uid": "s76urd8kfq5mebip6g9avl44vc@google.com",
+      "title": "中國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
+      "date": "2027-10-14",
+      "allDay": false,
+      "startAt": "2027-10-14T01:30:00.000Z",
+      "endAt": "2027-10-14T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:31.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
+    },
+    {
       "id": "69183nm3ccm65ujordvih25aao@google.com:2027-10-15T06:00:00.000Z",
       "uid": "69183nm3ccm65ujordvih25aao@google.com",
       "title": "南韓-基準利率",
@@ -9003,6 +10008,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "2g9qecsqrth163j0fe24uod9no@google.com:2027-10-20T02:00:00.000Z",
+      "uid": "2g9qecsqrth163j0fe24uod9no@google.com",
+      "title": "中國-工業增加值 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
+      "date": "2027-10-20",
+      "allDay": false,
+      "startAt": "2027-10-20T02:00:00.000Z",
+      "endAt": "2027-10-20T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:39.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
+    },
+    {
       "id": "4pf1i8junhfnmdvnfp2l9n2v6g@google.com:2027-10-20T01:00:00.000Z",
       "uid": "4pf1i8junhfnmdvnfp2l9n2v6g@google.com",
       "title": "中國-貸款市場報價利率[LPR]-1年期",
@@ -9018,6 +10038,21 @@
       "chartUrl": "https://www.macromicro.me/collections/31/cn-finance-relative/13442/cn-loan-prime-rate?utm_medium=calendar"
     },
     {
+      "id": "5t66fm25fcpbp587df74fcrf50@google.com:2027-10-20T02:00:00.000Z",
+      "uid": "5t66fm25fcpbp587df74fcrf50@google.com",
+      "title": "中國-房地產開發投資(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar",
+      "date": "2027-10-20",
+      "allDay": false,
+      "startAt": "2027-10-20T02:00:00.000Z",
+      "endAt": "2027-10-20T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:49.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
+    },
+    {
       "id": "7e6bg2mg2auklickvjgl9dafq4@google.com:2027-10-20T06:00:00.000Z",
       "uid": "7e6bg2mg2auklickvjgl9dafq4@google.com",
       "title": "英國-消費者物價指數[CPI] (年增率)",
@@ -9031,6 +10066,36 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-08T19:49:06.000Z",
       "chartUrl": "https://www.macromicro.me/collections/38/eu-price-relative/1018/uk-cpi?utm_medium=calendar"
+    },
+    {
+      "id": "c537j4rom4j06hukgd4mbbtk7k@google.com:2027-10-20T02:00:00.000Z",
+      "uid": "c537j4rom4j06hukgd4mbbtk7k@google.com",
+      "title": "中國-社會消費品零售總額 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
+      "date": "2027-10-20",
+      "allDay": false,
+      "startAt": "2027-10-20T02:00:00.000Z",
+      "endAt": "2027-10-20T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:04.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
+    },
+    {
+      "id": "ervqgae8nflq4dr8ncgjbc5n6k@google.com:2027-10-20T02:00:00.000Z",
+      "uid": "ervqgae8nflq4dr8ncgjbc5n6k@google.com",
+      "title": "中國-固定資產投資完成額(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar",
+      "date": "2027-10-20",
+      "allDay": false,
+      "startAt": "2027-10-20T02:00:00.000Z",
+      "endAt": "2027-10-20T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:14.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar"
     },
     {
       "id": "h8t6kr9tvst6m0aqecrm5t5d98@google.com:2027-10-20T08:00:00.000Z",
@@ -9061,6 +10126,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-04T19:45:25.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
+    },
+    {
+      "id": "lbcu24gm31hnil4n6vvf8sgb88@google.com:2027-10-20T02:00:00.000Z",
+      "uid": "lbcu24gm31hnil4n6vvf8sgb88@google.com",
+      "title": "中國-實質國內生產總值[GDP] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/22/cn-gdp-relative/224/cn-gdp-growth-rate?utm_medium=calendar",
+      "date": "2027-10-20",
+      "allDay": false,
+      "startAt": "2027-10-20T02:00:00.000Z",
+      "endAt": "2027-10-20T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:43:11.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/22/cn-gdp-relative/224/cn-gdp-growth-rate?utm_medium=calendar"
     },
     {
       "id": "0b45umv0nocn6k74gdb3r615fo@google.com:2027-10-21T12:30:00.000Z",
@@ -9136,6 +10216,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-07T19:43:27.000Z",
       "chartUrl": "https://www.macromicro.me/collections/58/jp-manufacturing-service/797/jp-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "44hngn9b6s88rsnrmbrmlav88o@google.com:2027-10-27T01:30:00.000Z",
+      "uid": "44hngn9b6s88rsnrmbrmlav88o@google.com",
+      "title": "中國-工業企業利潤(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "date": "2027-10-27",
+      "allDay": false,
+      "startAt": "2027-10-27T01:30:00.000Z",
+      "endAt": "2027-10-27T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:24.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
     },
     {
       "id": "ci2dqrdnk9c0hojllkad0tho98@google.com:2027-10-27T13:45:00.000Z",
@@ -9331,6 +10426,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-14T19:40:39.000Z",
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
+    },
+    {
+      "id": "vrda94ncprriq16mbdsm7dlb64@google.com:2027-10-31T01:30:00.000Z",
+      "uid": "vrda94ncprriq16mbdsm7dlb64@google.com",
+      "title": "中國-官方非製造業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "date": "2027-10-31",
+      "allDay": false,
+      "startAt": "2027-10-31T01:30:00.000Z",
+      "endAt": "2027-10-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:58.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
     },
     {
       "id": "gmt05iel6cvaf3ovdebb9r4adg@google.com:2027-11-01T14:00:00.000Z",
@@ -9573,6 +10683,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
+      "id": "71l1fea9lj2g18apokkbg1plpg@google.com:2027-11-10T01:30:00.000Z",
+      "uid": "71l1fea9lj2g18apokkbg1plpg@google.com",
+      "title": "中國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
+      "date": "2027-11-10",
+      "allDay": false,
+      "startAt": "2027-11-10T01:30:00.000Z",
+      "endAt": "2027-11-10T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:33.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
+    },
+    {
       "id": "apotd76sobionjeja6gl2kjk6g@google.com:2027-11-10T15:30:00.000Z",
       "uid": "apotd76sobionjeja6gl2kjk6g@google.com",
       "title": "美國-原油庫存(週變動)",
@@ -9603,6 +10728,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/125269/major-economies-petroleum-and-liquid-fuels-supply-annual-chg-eia-estimate?utm_medium=calendar"
     },
     {
+      "id": "6ft3qk3q2v69bsbisspaqasjh8@google.com:2027-11-10T17:00:00.000Z",
+      "uid": "6ft3qk3q2v69bsbisspaqasjh8@google.com",
+      "title": "美國農業部供需預測報告",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar",
+      "date": "2027-11-11",
+      "allDay": false,
+      "startAt": "2027-11-10T17:00:00.000Z",
+      "endAt": "2027-11-10T17:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:01.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
+    },
+    {
       "id": "2v1qmjtv9b0n5ih5304mk8tv18@google.com:2027-11-12T07:00:00.000Z",
       "uid": "2v1qmjtv9b0n5ih5304mk8tv18@google.com",
       "title": "英國-實質國內生產毛額[GDP] (年增率)",
@@ -9631,6 +10771,66 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:42:11.000Z",
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar"
+    },
+    {
+      "id": "5cmupu2iok71el6hqp17tujno4@google.com:2027-11-15T02:00:00.000Z",
+      "uid": "5cmupu2iok71el6hqp17tujno4@google.com",
+      "title": "中國-社會消費品零售總額 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
+      "date": "2027-11-15",
+      "allDay": false,
+      "startAt": "2027-11-15T02:00:00.000Z",
+      "endAt": "2027-11-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:06.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
+    },
+    {
+      "id": "7ihk6imbn28bmotst1lcguij80@google.com:2027-11-15T02:00:00.000Z",
+      "uid": "7ihk6imbn28bmotst1lcguij80@google.com",
+      "title": "中國-固定資產投資完成額(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar",
+      "date": "2027-11-15",
+      "allDay": false,
+      "startAt": "2027-11-15T02:00:00.000Z",
+      "endAt": "2027-11-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:16.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar"
+    },
+    {
+      "id": "jlvvhhjmp5l3bqh4m9ep6oi4ps@google.com:2027-11-15T02:00:00.000Z",
+      "uid": "jlvvhhjmp5l3bqh4m9ep6oi4ps@google.com",
+      "title": "中國-工業增加值 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
+      "date": "2027-11-15",
+      "allDay": false,
+      "startAt": "2027-11-15T02:00:00.000Z",
+      "endAt": "2027-11-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:41.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
+    },
+    {
+      "id": "olonmajk55uglfir3h8r2rkgjs@google.com:2027-11-15T02:00:00.000Z",
+      "uid": "olonmajk55uglfir3h8r2rkgjs@google.com",
+      "title": "中國-房地產開發投資(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar",
+      "date": "2027-11-15",
+      "allDay": false,
+      "startAt": "2027-11-15T02:00:00.000Z",
+      "endAt": "2027-11-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:51.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
     },
     {
       "id": "tv9o7peoqtrrr1va5o1m60rgc8@google.com:2027-11-15T10:00:00.000Z",
@@ -9948,6 +11148,21 @@
       "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
     },
     {
+      "id": "1q7ml0br5iqg6i7s1f4o5barto@google.com:2027-11-27T01:30:00.000Z",
+      "uid": "1q7ml0br5iqg6i7s1f4o5barto@google.com",
+      "title": "中國-工業企業利潤(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "date": "2027-11-27",
+      "allDay": false,
+      "startAt": "2027-11-27T01:30:00.000Z",
+      "endAt": "2027-11-27T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:26.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
+    },
+    {
       "id": "6k8mtqhifebkse5oqniuvc6m0o@google.com:2027-11-29T10:00:00.000Z",
       "uid": "6k8mtqhifebkse5oqniuvc6m0o@google.com",
       "title": "歐元區-經濟信心指數",
@@ -9976,6 +11191,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-14T19:40:41.000Z",
       "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
+    },
+    {
+      "id": "9fm05l3bsten8mncon32cpvr60@google.com:2027-11-30T01:30:00.000Z",
+      "uid": "9fm05l3bsten8mncon32cpvr60@google.com",
+      "title": "中國-官方非製造業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "date": "2027-11-30",
+      "allDay": false,
+      "startAt": "2027-11-30T01:30:00.000Z",
+      "endAt": "2027-11-30T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:43:00.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
     },
     {
       "id": "tvdi68fpobvu607jlvrl1i4n4k@google.com:2027-11-30T08:00:00.000Z",
@@ -10218,6 +11448,21 @@
       "chartUrl": "https://www.macromicro.me/collections/9/us-market-relative/48/target-rate?utm_medium=calendar"
     },
     {
+      "id": "3t063hm7472rgsqvbfp0dcqtc4@google.com:2027-12-09T01:30:00.000Z",
+      "uid": "3t063hm7472rgsqvbfp0dcqtc4@google.com",
+      "title": "中國-消費者物價指數[CPI] (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar",
+      "date": "2027-12-09",
+      "allDay": false,
+      "startAt": "2027-12-09T01:30:00.000Z",
+      "endAt": "2027-12-09T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:35.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/24/cn-price-relative/225/cn-cpi?utm_medium=calendar"
+    },
+    {
       "id": "stuvp1iakhk2k321v2scf7q7rg@google.com:2027-12-09T09:30:00.000Z",
       "uid": "stuvp1iakhk2k321v2scf7q7rg@google.com",
       "title": "巴西-基準利率",
@@ -10261,6 +11506,51 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-11T19:41:41.000Z",
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/10/cpi?utm_medium=calendar"
+    },
+    {
+      "id": "r8t2lgua2j0uubs07r1242vps8@google.com:2027-12-10T17:00:00.000Z",
+      "uid": "r8t2lgua2j0uubs07r1242vps8@google.com",
+      "title": "美國農業部供需預測報告",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar",
+      "date": "2027-12-11",
+      "allDay": false,
+      "startAt": "2027-12-10T17:00:00.000Z",
+      "endAt": "2027-12-10T17:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:04.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/52/agri-soybean?utm_medium=calendar"
+    },
+    {
+      "id": "5cmfgtffqe4050dsieu7r186n8@google.com:2027-12-15T02:00:00.000Z",
+      "uid": "5cmfgtffqe4050dsieu7r186n8@google.com",
+      "title": "中國-房地產開發投資(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar",
+      "date": "2027-12-15",
+      "allDay": false,
+      "startAt": "2027-12-15T02:00:00.000Z",
+      "endAt": "2027-12-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:53.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/26/cn-house-relative/237/cn-housing-investment-yoy?utm_medium=calendar"
+    },
+    {
+      "id": "7qumbghiq8ue7feiper9m2g32g@google.com:2027-12-15T02:00:00.000Z",
+      "uid": "7qumbghiq8ue7feiper9m2g32g@google.com",
+      "title": "中國-工業增加值 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar",
+      "date": "2027-12-15",
+      "allDay": false,
+      "startAt": "2027-12-15T02:00:00.000Z",
+      "endAt": "2027-12-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:44.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/229/cn-value-added-of-industry-pmi?utm_medium=calendar"
     },
     {
       "id": "a5rclpfckgo45kq279v04utu4s@google.com:2027-12-15T13:30:00.000Z",
@@ -10308,6 +11598,21 @@
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     },
     {
+      "id": "p89ibm7nnckrldog5bo2b16tng@google.com:2027-12-15T02:00:00.000Z",
+      "uid": "p89ibm7nnckrldog5bo2b16tng@google.com",
+      "title": "中國-固定資產投資完成額(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar",
+      "date": "2027-12-15",
+      "allDay": false,
+      "startAt": "2027-12-15T02:00:00.000Z",
+      "endAt": "2027-12-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:41:18.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/30/cn-investment-relative/230/cn-china-investment-completed-fixed-assets?utm_medium=calendar"
+    },
+    {
       "id": "psoakv05scegnqsje8r78ahqj4@google.com:2027-12-15T10:00:00.000Z",
       "uid": "psoakv05scegnqsje8r78ahqj4@google.com",
       "title": "OPEC 月報",
@@ -10321,6 +11626,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-21T19:39:48.000Z",
       "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price?utm_medium=calendar"
+    },
+    {
+      "id": "qp7evuq5ore11h2m1g3h6p7fqg@google.com:2027-12-15T02:00:00.000Z",
+      "uid": "qp7evuq5ore11h2m1g3h6p7fqg@google.com",
+      "title": "中國-社會消費品零售總額 (年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar",
+      "date": "2027-12-15",
+      "allDay": false,
+      "startAt": "2027-12-15T02:00:00.000Z",
+      "endAt": "2027-12-15T02:30:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:42:09.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/23/cn-consumption/228/cn-china-total-retail-sales-of-consumer-goods?utm_medium=calendar"
     },
     {
       "id": "uv53cp98hvlps3t2pg7u1h798s@google.com:2027-12-15T09:00:00.000Z",
@@ -10473,6 +11793,21 @@
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
+      "id": "rm8ucmklqfvl5lf8v2713v15eo@google.com:2027-12-27T01:30:00.000Z",
+      "uid": "rm8ucmklqfvl5lf8v2713v15eo@google.com",
+      "title": "中國-工業企業利潤(累計年增率)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar",
+      "date": "2027-12-27",
+      "allDay": false,
+      "startAt": "2027-12-27T01:30:00.000Z",
+      "endAt": "2027-12-27T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:40:28.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/259/cn-industrial-enterprises-total-profits?utm_medium=calendar"
+    },
+    {
       "id": "2dt0f6lbbf9vkrbdnkgulm4m48@google.com:2027-12-28T08:00:00.000Z",
       "uid": "2dt0f6lbbf9vkrbdnkgulm4m48@google.com",
       "title": "台灣-景氣對策信號分數",
@@ -10486,6 +11821,21 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-12-09T19:45:56.000Z",
       "chartUrl": "https://www.macromicro.me/collections/10/tw-monitoring-indicators-relative/79/tw-monitoring-indicators?utm_medium=calendar"
+    },
+    {
+      "id": "9gfbdc74ia974djl8e8qnsavbk@google.com:2027-12-29T15:30:00.000Z",
+      "uid": "9gfbdc74ia974djl8e8qnsavbk@google.com",
+      "title": "美國-原油庫存(週變動)",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar",
+      "date": "2027-12-29",
+      "allDay": false,
+      "startAt": "2027-12-29T15:30:00.000Z",
+      "endAt": "2027-12-29T16:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-04T19:45:52.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/19/mm-oil-price/178/us-oil-inventory?utm_medium=calendar"
     }
   ]
 }
