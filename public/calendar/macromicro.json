@@ -6,77 +6,17 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-30T03:17:48.006Z",
-  "lastSuccessAt": "2026-12-30T03:17:48.006Z",
+  "lastAttemptAt": "2026-12-30T17:14:29.685Z",
+  "lastSuccessAt": "2026-12-30T17:14:29.685Z",
   "status": "success",
   "message": null,
-  "rawHash": "b2c47ad7acd3c4bc043c4167aa8a0d15e1d5abfdb1b6e5d077006f1b2a8cd3f9",
+  "rawHash": "f45d967be695145421e1feedac31be337747614132b0ff94c899142feb52421e",
   "coverage": {
-    "start": "2026-10-01",
-    "end": "2027-12-31"
+    "start": "2026-10-02",
+    "end": "2028-01-01"
   },
   "sourceEventCount": 3091,
   "events": [
-    {
-      "id": "hgtljg9h9e1ds9bd0lrksefmc8@google.com:2026-10-01T12:30:00.000Z",
-      "uid": "hgtljg9h9e1ds9bd0lrksefmc8@google.com",
-      "title": "美國-初次申請失業救濟金人數",
-      "description": "市場預期: 201000.0\n前值:  198000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
-      "date": "2026-10-01",
-      "allDay": false,
-      "startAt": "2026-10-01T12:30:00.000Z",
-      "endAt": "2026-10-01T13:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-10-01T19:39:11.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
-    },
-    {
-      "id": "nqo96efoqidol415cr7odi4bp8@google.com:2026-10-01T08:00:00.000Z",
-      "uid": "nqo96efoqidol415cr7odi4bp8@google.com",
-      "title": "台灣-製造業採購經理人指數[PMI]",
-      "description": "前值:  62.5\nMM圖表連結: https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar",
-      "date": "2026-10-01",
-      "allDay": false,
-      "startAt": "2026-10-01T08:00:00.000Z",
-      "endAt": "2026-10-01T08:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-18T19:39:32.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/16/tw-industry-relative/126/tw-pmi?utm_medium=calendar"
-    },
-    {
-      "id": "o1fuec0v23bkushnm4flg09ims@google.com:2026-10-01T14:00:00.000Z",
-      "uid": "o1fuec0v23bkushnm4flg09ims@google.com",
-      "title": "美國-ISM製造業指數[PMI]",
-      "description": "市場預期: 54.8\n前值:  54.6\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar",
-      "date": "2026-10-01",
-      "allDay": false,
-      "startAt": "2026-10-01T14:00:00.000Z",
-      "endAt": "2026-10-01T14:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-30T19:41:00.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar"
-    },
-    {
-      "id": "qj2b2u7enbgnuu54rn9c7qano4@google.com:2026-10-01T00:00:00.000Z",
-      "uid": "qj2b2u7enbgnuu54rn9c7qano4@google.com",
-      "title": "日本-短觀調查-大型製造業信心",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/48/jp-tankan-survey/666/jp-tankan-manufacturing-business-conditions?utm_medium=calendar",
-      "date": "2026-10-01",
-      "allDay": false,
-      "startAt": "2026-10-01T00:00:00.000Z",
-      "endAt": "2026-10-01T00:30:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-12-07T19:42:26.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/48/jp-tankan-survey/666/jp-tankan-manufacturing-business-conditions?utm_medium=calendar"
-    },
     {
       "id": "gijqqn3kfdd9vinh4bnjf68jqg@google.com:2026-10-02T12:30:00.000Z",
       "uid": "gijqqn3kfdd9vinh4bnjf68jqg@google.com",
@@ -11776,6 +11716,36 @@
       "status": "CONFIRMED",
       "updatedAt": "2026-11-12T19:48:47.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
+    },
+    {
+      "id": "bqrj2353obotl973tnr0br4s3k@google.com:2027-12-31T01:30:00.000Z",
+      "uid": "bqrj2353obotl973tnr0br4s3k@google.com",
+      "title": "中國-官方製造業採購經理人指數[PMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar",
+      "date": "2027-12-31",
+      "allDay": false,
+      "startAt": "2027-12-31T01:30:00.000Z",
+      "endAt": "2027-12-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-14T19:40:44.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/232/cn-pmi-caixin?utm_medium=calendar"
+    },
+    {
+      "id": "d45gojql8h6mqq0rqcu27m1c6g@google.com:2027-12-31T01:30:00.000Z",
+      "uid": "d45gojql8h6mqq0rqcu27m1c6g@google.com",
+      "title": "中國-官方非製造業採購經理人指數[NMI]",
+      "description": "MM圖表連結: https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar",
+      "date": "2027-12-31",
+      "allDay": false,
+      "startAt": "2027-12-31T01:30:00.000Z",
+      "endAt": "2027-12-31T02:00:00.000Z",
+      "endDate": null,
+      "sourceTimezone": "Etc/UTC",
+      "status": "CONFIRMED",
+      "updatedAt": "2026-12-28T19:43:03.000Z",
+      "chartUrl": "https://www.macromicro.me/collections/25/cn-industry-relative/233/cn-nmi-caixin?utm_medium=calendar"
     }
   ]
 }
