@@ -6,47 +6,17 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2026-12-31T03:30:06.478Z",
-  "lastSuccessAt": "2026-12-31T03:30:06.478Z",
+  "lastAttemptAt": "2026-12-31T17:26:47.057Z",
+  "lastSuccessAt": "2026-12-31T17:26:47.057Z",
   "status": "success",
   "message": null,
-  "rawHash": "f8ad044d9a8e1ff87fc3703e3edbf9a1bc12f8d2da963c9886710aaafac942ae",
+  "rawHash": "cabd75a0e28af687f24ab9660317933d75b0097d9d771e03582cdbd9723bebf3",
   "coverage": {
-    "start": "2026-10-02",
-    "end": "2028-01-01"
+    "start": "2026-10-03",
+    "end": "2028-01-02"
   },
   "sourceEventCount": 3091,
   "events": [
-    {
-      "id": "gijqqn3kfdd9vinh4bnjf68jqg@google.com:2026-10-02T12:30:00.000Z",
-      "uid": "gijqqn3kfdd9vinh4bnjf68jqg@google.com",
-      "title": "美國-失業率",
-      "description": "市場預期: 4.10%\n前值:  4.10%\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar",
-      "date": "2026-10-02",
-      "allDay": false,
-      "startAt": "2026-10-02T12:30:00.000Z",
-      "endAt": "2026-10-02T13:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-09-26T19:39:32.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
-    },
-    {
-      "id": "tmo2n1m48e0r9223e2bl1pnl38@google.com:2026-10-02T12:30:00.000Z",
-      "uid": "tmo2n1m48e0r9223e2bl1pnl38@google.com",
-      "title": "美國-非農就業人數(月變動)",
-      "description": "市場預期: 89.0\n前值:  133.0k\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar",
-      "date": "2026-10-02",
-      "allDay": false,
-      "startAt": "2026-10-02T12:30:00.000Z",
-      "endAt": "2026-10-02T13:00:00.000Z",
-      "endDate": null,
-      "sourceTimezone": "Etc/UTC",
-      "status": "CONFIRMED",
-      "updatedAt": "2026-10-02T19:39:18.000Z",
-      "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/6/employment-condition?utm_medium=calendar"
-    },
     {
       "id": "aippsib1h18bd55luelk7orags@google.com:2026-10-05T14:00:00.000Z",
       "uid": "aippsib1h18bd55luelk7orags@google.com",
