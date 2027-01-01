@@ -6,14 +6,14 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2027-01-01T03:35:12.800Z",
-  "lastSuccessAt": "2027-01-01T03:35:12.800Z",
+  "lastAttemptAt": "2027-01-01T17:39:05.683Z",
+  "lastSuccessAt": "2027-01-01T17:39:05.683Z",
   "status": "success",
   "message": null,
-  "rawHash": "de2be325ce787c1ab6c9ae069bbd213e510bf5d307be9a279153a95b2d68e34f",
+  "rawHash": "9c88a7bd162416257f21ddb9476ff00a168903801d5c7599bfc961af50395136",
   "coverage": {
-    "start": "2026-10-03",
-    "end": "2028-01-02"
+    "start": "2026-10-04",
+    "end": "2028-01-03"
   },
   "sourceEventCount": 3091,
   "events": [
