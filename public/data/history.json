@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T17:39:04.965Z",
+  "generatedAt": "2027-01-02T03:09:17.555Z",
   "observations": [
     {
       "metricId": "brent",
@@ -165178,6 +165178,27 @@
         "change": 0,
         "changePct": 0
       }
+    },
+    {
+      "metricId": "usdtwd",
+      "date": "2027-01-01",
+      "value": null,
+      "status": "missing",
+      "source": {
+        "name": "Yahoo Finance · TWD=X",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1785801600&period2=1799020800&interval=1d&events=history&includePrePost=false"
+      },
+      "retrievedAt": "2027-01-02T03:09:13.736Z",
+      "publishedAt": null,
+      "unit": "TWD",
+      "market": "FX",
+      "timezone": "Europe/London",
+      "reason": "來源未發布數值；不補值",
+      "vintage": "2027-01-02T03:09:13.736Z",
+      "method": "market-data-api",
+      "sessionStatus": "close",
+      "evidence": "Yahoo USD/TWD 來源時區已結束日線；1 USD 對應 TWD，非台北外匯收盤；不使用盤中 regularMarketPrice",
+      "rawHash": "357b4400dc447c86132e50ebbd4a8e384d5c9585b848096a19557c70fb25f28e"
     }
   ],
   "events": [],
@@ -165193,7 +165214,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
       },
       "publishedAt": "2026-12-30T19:00:00.000Z",
-      "retrievedAt": "2027-01-01T17:39:04.074Z",
+      "retrievedAt": "2027-01-02T03:09:16.777Z",
       "confidence": "official"
     },
     {
@@ -165207,7 +165228,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
       },
       "publishedAt": "2026-12-09T19:00:00.000Z",
-      "retrievedAt": "2027-01-01T17:39:04.074Z",
+      "retrievedAt": "2027-01-02T03:09:16.777Z",
       "confidence": "official"
     },
     {
@@ -165221,7 +165242,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
       },
       "publishedAt": "2026-12-09T19:00:00.000Z",
-      "retrievedAt": "2027-01-01T17:39:04.074Z",
+      "retrievedAt": "2027-01-02T03:09:16.777Z",
       "confidence": "official"
     },
     {
@@ -165235,7 +165256,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
       },
       "publishedAt": "2026-11-18T19:00:00.000Z",
-      "retrievedAt": "2027-01-01T17:39:04.074Z",
+      "retrievedAt": "2027-01-02T03:09:16.777Z",
       "confidence": "official"
     },
     {
@@ -165265,7 +165286,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
       },
       "publishedAt": "2026-11-12T17:45:00.000Z",
-      "retrievedAt": "2027-01-01T17:39:04.074Z",
+      "retrievedAt": "2027-01-02T03:09:16.777Z",
       "confidence": "official"
     },
     {
@@ -165279,7 +165300,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
       },
       "publishedAt": "2026-10-28T18:00:00.000Z",
-      "retrievedAt": "2027-01-01T17:39:04.074Z",
+      "retrievedAt": "2027-01-02T03:09:16.777Z",
       "confidence": "official"
     },
     {
@@ -165293,7 +165314,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm"
       },
       "publishedAt": "2026-10-07T18:00:00.000Z",
-      "retrievedAt": "2027-01-01T17:39:04.074Z",
+      "retrievedAt": "2027-01-02T03:09:16.777Z",
       "confidence": "official"
     },
     {
@@ -165307,7 +165328,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
       },
       "publishedAt": "2026-09-16T18:00:00.000Z",
-      "retrievedAt": "2027-01-01T17:39:04.074Z",
+      "retrievedAt": "2027-01-02T03:09:16.777Z",
       "confidence": "official"
     },
     {
@@ -165321,7 +165342,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm"
       },
       "publishedAt": "2026-09-16T18:00:00.000Z",
-      "retrievedAt": "2027-01-01T17:39:04.074Z",
+      "retrievedAt": "2027-01-02T03:09:16.777Z",
       "confidence": "official"
     },
     {
@@ -165335,7 +165356,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm"
       },
       "publishedAt": "2026-08-19T18:00:00.000Z",
-      "retrievedAt": "2027-01-01T17:39:04.074Z",
+      "retrievedAt": "2027-01-02T03:09:16.777Z",
       "confidence": "official"
     },
     {
@@ -165349,7 +165370,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm"
       },
       "publishedAt": "2026-07-29T18:00:00.000Z",
-      "retrievedAt": "2027-01-01T17:39:04.074Z",
+      "retrievedAt": "2027-01-02T03:09:16.777Z",
       "confidence": "official"
     },
     {
@@ -179605,6 +179626,141 @@
         },
         {
           "name": "Google 期貨報價 wtiFutures",
+          "status": "failed",
+          "count": 0,
+          "message": "Google 回應不是指定期貨報價頁"
+        },
+        {
+          "name": "TPEX 外資買賣超",
+          "status": "success",
+          "count": 1
+        },
+        {
+          "name": "TPEX 儀表板融資與指數",
+          "status": "success",
+          "count": 86
+        },
+        {
+          "name": "CME FedWatch 精確快照",
+          "status": "failed",
+          "count": 0,
+          "message": "精確機率尚未串接：需官方完整快照。政策報導與 FOMC 公告已另列，不補估百分比。"
+        },
+        {
+          "name": "Fed 官方 FOMC 公告",
+          "status": "success",
+          "count": 11
+        },
+        {
+          "name": "每日雷達核對補充",
+          "status": "success",
+          "count": 0
+        },
+        {
+          "name": "Reuters 政策補充 2026-11-18",
+          "status": "failed",
+          "count": 0,
+          "message": "政策補充報導原文核對失敗"
+        }
+      ]
+    },
+    {
+      "id": "51328a7c-22e0-4ee3-8408-ff260e2c4b6c",
+      "startedAt": "2027-01-02T03:09:08.014Z",
+      "finishedAt": "2027-01-02T03:09:17.555Z",
+      "status": "partial",
+      "providers": [
+        {
+          "name": "Treasury",
+          "status": "failed",
+          "count": 0,
+          "message": "HTTP 404"
+        },
+        {
+          "name": "FRED DEXTAUS",
+          "status": "success",
+          "count": 98
+        },
+        {
+          "name": "FRED DCOILWTICO",
+          "status": "success",
+          "count": 102
+        },
+        {
+          "name": "FRED DCOILBRENTEU",
+          "status": "success",
+          "count": 102
+        },
+        {
+          "name": "FRED SP500",
+          "status": "success",
+          "count": 103
+        },
+        {
+          "name": "FRED NASDAQCOM",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "TWSE 月成交",
+          "status": "failed",
+          "count": 0,
+          "message": "TWSE 月資料格式變動／未發布"
+        },
+        {
+          "name": "Yahoo 收盤 nasdaq",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "Yahoo 收盤 kospi",
+          "status": "success",
+          "count": 100
+        },
+        {
+          "name": "Yahoo 收盤 sox",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "Yahoo 收盤 sp500",
+          "status": "success",
+          "count": 104
+        },
+        {
+          "name": "Yahoo 收盤 usdtwd",
+          "status": "success",
+          "count": 108
+        },
+        {
+          "name": "Yahoo 收盤 nikkei",
+          "status": "success",
+          "count": 99
+        },
+        {
+          "name": "TAIFEX TX 外資未平倉",
+          "status": "failed",
+          "count": 0,
+          "message": "HTTP 403"
+        },
+        {
+          "name": "Yahoo USD/TWD 主報價",
+          "status": "success",
+          "count": 1
+        },
+        {
+          "name": "CNN Fear & Greed Index",
+          "status": "success",
+          "count": 105
+        },
+        {
+          "name": "Google 期貨報價 wtiFutures",
+          "status": "failed",
+          "count": 0,
+          "message": "Google 回應不是指定期貨報價頁"
+        },
+        {
+          "name": "Google 期貨報價 brentFutures",
           "status": "failed",
           "count": 0,
           "message": "Google 回應不是指定期貨報價頁"

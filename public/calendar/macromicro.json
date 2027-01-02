@@ -6,11 +6,11 @@
     "url": "https://calendar.google.com/calendar/embed?src=c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com&ctz=Asia%2FTaipei",
     "feedUrl": "https://calendar.google.com/calendar/ical/c_597b99efc6b2429fff1bf02863b61b7b08a176d17fb6ad0b1d6ba1f3fa3ac9c9%40group.calendar.google.com/public/basic.ics"
   },
-  "lastAttemptAt": "2027-01-01T17:39:05.683Z",
-  "lastSuccessAt": "2027-01-01T17:39:05.683Z",
+  "lastAttemptAt": "2027-01-02T03:09:17.973Z",
+  "lastSuccessAt": "2027-01-02T03:09:17.973Z",
   "status": "success",
   "message": null,
-  "rawHash": "9c88a7bd162416257f21ddb9476ff00a168903801d5c7599bfc961af50395136",
+  "rawHash": "034656acaf255f78ac38f4dd8706eacdaf2c13c2fa07745a9688faa0e7f12fea",
   "coverage": {
     "start": "2026-10-04",
     "end": "2028-01-03"
@@ -2331,7 +2331,7 @@
       "id": "d31tuef4221m2he93k22618u14@google.com:2027-01-05T15:00:00.000Z",
       "uid": "d31tuef4221m2he93k22618u14@google.com",
       "title": "美國-ISM製造業指數[PMI]",
-      "description": "前值:  55.4\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar",
+      "description": "市場預期: 55.1\n前值:  55.4\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar",
       "date": "2027-01-05",
       "allDay": false,
       "startAt": "2027-01-05T15:00:00.000Z",
@@ -2339,7 +2339,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-23T19:39:32.000Z",
+      "updatedAt": "2027-01-01T19:39:29.000Z",
       "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/54/ism?utm_medium=calendar"
     },
     {
@@ -2361,7 +2361,7 @@
       "id": "bt3ekluvuku96igjen0hagpa4o@google.com:2027-01-06T13:15:00.000Z",
       "uid": "bt3ekluvuku96igjen0hagpa4o@google.com",
       "title": "美國-ADP非農就業人口 (月變動)",
-      "description": "前值:  76000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar",
+      "description": "市場預期: 40000.0\n前值:  76000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar",
       "date": "2027-01-06",
       "allDay": false,
       "startAt": "2027-01-06T13:15:00.000Z",
@@ -2369,14 +2369,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-24T19:39:22.000Z",
+      "updatedAt": "2027-01-01T19:39:17.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/36/adp?utm_medium=calendar"
     },
     {
       "id": "9ok82qcf7ihspof627mmassrm4@google.com:2027-01-07T13:30:00.000Z",
       "uid": "9ok82qcf7ihspof627mmassrm4@google.com",
       "title": "美國-初次申請失業救濟金人數",
-      "description": "前值:  188000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
+      "description": "市場預期: 185000.0\n前值:  188000.0\nMM圖表連結: https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar",
       "date": "2027-01-07",
       "allDay": false,
       "startAt": "2027-01-07T13:30:00.000Z",
@@ -2384,14 +2384,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-31T19:39:29.000Z",
+      "updatedAt": "2027-01-01T19:39:23.000Z",
       "chartUrl": "https://www.macromicro.me/collections/4/us-employ-relative/19/initial-jobless-claims?utm_medium=calendar"
     },
     {
       "id": "9sskg9m55qb632n7306v2rg9ug@google.com:2027-01-07T15:00:00.000Z",
       "uid": "9sskg9m55qb632n7306v2rg9ug@google.com",
       "title": "美國-ISM服務業指數[Services PMI]",
-      "description": "前值:  55.8\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar",
+      "description": "市場預期: 55.2\n前值:  55.8\nMM圖表連結: https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar",
       "date": "2027-01-07",
       "allDay": false,
       "startAt": "2027-01-07T15:00:00.000Z",
@@ -2399,7 +2399,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-25T19:39:40.000Z",
+      "updatedAt": "2027-01-01T19:39:32.000Z",
       "chartUrl": "https://www.macromicro.me/collections/8/us-industry-relative/55/ism-nonmanu?utm_medium=calendar"
     },
     {
@@ -2631,7 +2631,7 @@
       "id": "s7d2kjovjq4u1krs6a13pgdlo8@google.com:2027-01-14T13:30:00.000Z",
       "uid": "s7d2kjovjq4u1krs6a13pgdlo8@google.com",
       "title": "美國-生產者物價指數[PPI] (NSA,年增率)",
-      "description": "前值: 5.71%\nMM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar",
+      "description": "前值:  5.71%\nMM圖表連結: https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar",
       "date": "2027-01-14",
       "allDay": false,
       "startAt": "2027-01-14T13:30:00.000Z",
@@ -2639,14 +2639,14 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-12-31T19:39:20.000Z",
+      "updatedAt": "2027-01-01T19:39:11.000Z",
       "chartUrl": "https://www.macromicro.me/collections/5/us-price-relative/26/price-index?utm_medium=calendar"
     },
     {
       "id": "n6b9ngi3t2p0pn63p7eco4jlqg@google.com:2027-01-15T13:30:00.000Z",
       "uid": "n6b9ngi3t2p0pn63p7eco4jlqg@google.com",
       "title": "美國-零售銷售(年增率)",
-      "description": "MM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar",
+      "description": "前值: 6.25%\nMM圖表連結: https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar",
       "date": "2027-01-15",
       "allDay": false,
       "startAt": "2027-01-15T13:30:00.000Z",
@@ -2654,7 +2654,7 @@
       "endDate": null,
       "sourceTimezone": "Etc/UTC",
       "status": "CONFIRMED",
-      "updatedAt": "2026-11-12T19:45:55.000Z",
+      "updatedAt": "2027-01-01T19:39:20.000Z",
       "chartUrl": "https://www.macromicro.me/collections/3/us-consumption-relative/86/retail-sales?utm_medium=calendar"
     },
     {
